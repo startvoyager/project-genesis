@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>GENESIS · Minds, live</title>
+<meta name="description" content="Watch 80-weight neural brains evolve in your browser. Nobody tells them to flee. A live meter shows fear appearing." />
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #08090a; color: #efe6d8; font: 15px/1.45 Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width: 1500px; margin: 0 auto; padding: 28px; display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 32px; }
+  header { grid-column: 1 / -1; display: flex; justify-content: space-between; color: #8a877f; }
+  header b { color: #efe6d8; font-weight: 600; }
+  header a { color: #8a877f; }
+  h1 { grid-column: 1 / -1; font-size: clamp(30px, 4.4vw, 56px); line-height: 1.05; margin: 6px 0 0; color: #fff; font-weight: 600; letter-spacing: -0.02em; }
+  p.lead { grid-column: 1 / -1; max-width: 760px; color: #c9c4b8; margin: 0 0 8px; font-size: 17px; }
+  canvas#pool { width: 100%; border-radius: 16px; background: #0a0d0e; display: block; }
+  .tools { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+  button { background: none; color: #efe6d8; border: 1px solid #2a2a2e; border-radius: 999px; padding: 9px 18px; font: inherit; cursor: pointer; }
+  button:hover, button.on { border-color: #ff5827; color: #fff; }
+  aside h2 { font-size: 13px; font-weight: 500; color: #8a877f; margin: 0 0 6px; }
+  .big { font-size: 64px; font-weight: 600; line-height: 1; letter-spacing: -0.03em; color: #ff5827; }
+  .row { display: flex; justify-content: space-between; border-top: 1px solid #1c1c20; padding: 10px 0; color: #8a877f; }
+  .row span { color: #efe6d8; }
+  canvas#polar { width: 100%; margin: 6px 0 14px; }
+  small { color: #8a877f; display: block; margin-top: 16px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+</style>
+<main>
+  <header><span><b>GENESIS</b> &nbsp;·&nbsp; <a href="./">Live pool</a> &nbsp;·&nbsp; <a href="tree.html">Tree of life</a></span><span>Minds, live in your browser</span></header>
+  <h1>Nobody told them to run.</h1>
+  <p class="lead">Each cell steers with a neural network of 80 weights, inherited with mutations. The code has no rule for seeking food and none for fleeing. Watch the fear meter: it starts at zero.</p>
+  <section>
+    <canvas id="pool" width="1600" height="1040"></canvas>
+    <div class="tools">
+      <button id="pause">Pause</button><button id="speed">Speed ×8</button><button id="lev" class="on">Leviathans on</button><button id="reset">New world</button>
+    </div>
+  </section>
+  <aside>
+    <h2>Fear of leviathans</h2>
+    <div class="big" id="fear">0.00</div>
+    <canvas id="polar" width="680" height="520"></canvas>
+    <div class="row">Pull toward food<span id="food">0.00</span></div>
+    <div class="row">Tick<span id="tick">0</span></div>
+    <div class="row">Alive<span id="alive">64</span></div>
+    <div class="row">Deepest generation<span id="gen">0</span></div>
+    <div class="row">Caught by leviathans<span id="bites">0</span></div>
+    <small>Fear is measured by showing every living brain a lone leviathan at 36 bearings and reading the turn it orders. 0 is indifference, 1 is always turning fully away. The shape shows which directions trigger it. In the archived study it reached 0.39 on average after 30,000 ticks, and stayed near zero without leviathans.</small>
+  </aside>
+</main>
+<script type="module">
+  import { MindWorld, probe, FOOD, LEVIATHAN } from "./mind.mjs";
+  import { W, H } from "./world.mjs";
+  const $ = (id) => document.getElementById(id);
+  const g = $("pool").getContext("2d"), pg = $("polar").getContext("2d");
+  const s = 1600 / W;
+  let w, paused = false, speed = 8, saved = [];
+  const fresh = () => { w = new MindWorld((Math.random() * 2 ** 31) | 0); saved = []; $("lev").textContent = "Leviathans on"; $("lev").className = "on"; };
+  fresh();
+  $("pause").onclick = () => { paused = !paused; $("pause").textContent = paused ? "Play" : "Pause"; };
+  $("speed").onclick = () => { speed = speed === 8 ? 40 : speed === 40 ? 1 : 8; $("speed").textContent = "Speed ×" + speed; };
+  $("reset").onclick = fresh;
+  $("lev").onclick = () => {
+    if (w.leviathans.length) { saved = w.leviathans; w.leviathans = []; } else { w.leviathans = saved; }
+    $("lev").textContent = w.leviathans.length ? "Leviathans on" : "Leviathans off"; $("lev").className = w.leviathans.length ? "on" : "";
+  };
+  function draw() {
+    g.fillStyle = "rgba(10,13,14,.35)"; g.fillRect(0, 0, 1600, 1040);
+    g.fillStyle = "rgba(239,230,216,.45)";
+    for (const f of w.food) g.fillRect(f.x * s - 1.5, f.y * s - 1.5, 3, 3);
+    for (const c of w.cells) {
+      g.save(); g.translate(c.x * s, c.y * s); g.rotate(c.angle); g.fillStyle = "#aef2e3"; g.shadowColor = "#9beedd"; g.shadowBlur = 10;
+      g.beginPath(); g.ellipse(0, 0, 9, 5, 0, 0, 7); g.fill(); g.restore();
+    }
+    for (const L of w.leviathans) {
+      g.save(); g.translate(L.x * s, L.y * s); g.rotate(L.angle); g.globalAlpha = L.rest ? 0.5 : 1; g.strokeStyle = "#ff5827"; g.lineWidth = 3; g.shadowColor = "#ff5827"; g.shadowBlur = 22;
+      g.beginPath(); g.arc(0, 0, 14, 0, 7); for (let q = 0; q < 12; q++) { const b = q * Math.PI / 6; g.moveTo(14 * Math.cos(b), 14 * Math.sin(b)); g.lineTo(21 * Math.cos(b), 21 * Math.sin(b)); } g.stroke(); g.restore();
+    }
+  }
+  function meters() {
+    const fears = w.cells.map((c) => probe(c.brain, LEVIATHAN));
+    const mean = (a) => (a.length ? a.reduce((x, y) => x + y, 0) / a.length : 0);
+    const fear = -mean(fears.map((f) => f.score));
+    $("fear").textContent = fear.toFixed(2);
+    $("food").textContent = mean(w.cells.map((c) => probe(c.brain, FOOD).score)).toFixed(2);
+    $("tick").textContent = w.tick.toLocaleString("en"); $("alive").textContent = w.cells.length;
+    $("gen").textContent = Math.max(0, ...w.cells.map((c) => c.generation)); $("bites").textContent = w.bites.toLocaleString("en");
+    pg.clearRect(0, 0, 680, 520);
+    const cx = 340, cy = 260, R = 210;
+    pg.strokeStyle = "#26262a"; pg.lineWidth = 2;
+    for (const r of [R, R / 2]) { pg.beginPath(); pg.arc(cx, cy, r, 0, 7); pg.stroke(); }
+    pg.beginPath(); pg.moveTo(cx - R, cy); pg.lineTo(cx + R, cy); pg.moveTo(cx, cy - R); pg.lineTo(cx, cy + R); pg.stroke();
+    pg.fillStyle = "#8a877f"; pg.font = "22px Inter, sans-serif"; pg.textAlign = "center"; pg.fillText("ahead", cx, cy - R - 12); pg.fillText("behind", cx, cy + R + 30);
+    if (!fears.length) return;
+    pg.beginPath();
+    for (let k = 0; k <= 36; k++) {
+      const i = k % 36, b = -Math.PI + ((i + 0.5) * 2 * Math.PI) / 36;
+      const away = Math.max(0, -mean(fears.map((f) => f.curve[i])) * Math.sign(Math.sin(b)));
+      const x = cx + Math.sin(b) * away * R / 0.75, y = cy - Math.cos(b) * away * R / 0.75;
+      k ? pg.lineTo(x, y) : pg.moveTo(x, y);
+    }
+    pg.closePath(); pg.fillStyle = "rgba(255,88,39,.2)"; pg.fill(); pg.strokeStyle = "#ff5827"; pg.lineWidth = 4; pg.stroke();
+  }
+  let frame = 0;
+  (function loop() {
+    if (!paused) { for (let i = 0; i < speed && w.cells.length; i++) w.step(); draw(); if (frame++ % 20 === 0) meters(); }
+    requestAnimationFrame(loop);
+  })();
+</script>
+</html>
