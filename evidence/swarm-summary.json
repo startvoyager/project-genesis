@@ -1,0 +1,98 @@
+{
+  "development": {
+    "seeds": 16,
+    "resolved": 16,
+    "extinct": {
+      "leviathans": 0,
+      "control": 0
+    },
+    "flock": {
+      "leviathans": 0.142,
+      "control": 0.0212
+    },
+    "order": {
+      "leviathans": 0.8636,
+      "control": 0.6364
+    },
+    "higherFlock": 14,
+    "signTest": 0.0021,
+    "meanDifference": 0.1209,
+    "bootstrap95": [
+      0.0711,
+      0.1733
+    ],
+    "higherOrder": 14
+  },
+  "first": {
+    "seeds": 16,
+    "resolved": 15,
+    "extinct": {
+      "leviathans": 1,
+      "control": 0
+    },
+    "flock": {
+      "leviathans": 0.0461,
+      "control": 0.0387
+    },
+    "order": {
+      "leviathans": 0.7721,
+      "control": 0.6049
+    },
+    "higherFlock": 8,
+    "signTest": 0.5,
+    "meanDifference": 0.0074,
+    "bootstrap95": [
+      -0.0246,
+      0.0407
+    ],
+    "higherOrder": 12
+  },
+  "extended": {
+    "seeds": 64,
+    "resolved": 56,
+    "extinct": {
+      "leviathans": 8,
+      "control": 0
+    },
+    "flock": {
+      "leviathans": 0.1094,
+      "control": 0.0301
+    },
+    "order": {
+      "leviathans": 0.7594,
+      "control": 0.6488
+    },
+    "higherFlock": 40,
+    "signTest": 0.0009,
+    "meanDifference": 0.0793,
+    "bootstrap95": [
+      0.0516,
+      0.1079
+    ],
+    "higherOrder": 43
+  },
+  "held-out": {
+    "seeds": 80,
+    "resolved": 71,
+    "extinct": {
+      "leviathans": 9,
+      "control": 0
+    },
+    "flock": {
+      "leviathans": 0.096,
+      "control": 0.0319
+    },
+    "order": {
+      "leviathans": 0.7621,
+      "control": 0.6395
+    },
+    "higherFlock": 48,
+    "signTest": 0.002,
+    "meanDifference": 0.0641,
+    "bootstrap95": [
+      0.0402,
+      0.0885
+    ],
+    "higherOrder": 55
+  }
+}
