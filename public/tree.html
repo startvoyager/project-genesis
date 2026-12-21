@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>GENESIS · Tree of life, world 735</title>
+<meta name="description" content="Every cell born in GENESIS world 735 as a 3D tree. Drag to orbit, scrub time, select a life." />
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #0b0d0c; color: #efe6d8; font: 14px ui-monospace, "DejaVu Sans Mono", monospace; overflow: hidden; }
+  canvas { display: block; }
+  .hud { position: fixed; pointer-events: none; }
+  .top { top: 24px; left: 28px; right: 28px; display: flex; justify-content: space-between; letter-spacing: 1px; }
+  .top a { pointer-events: auto; color: #efe6d8; }
+  h1 { font: 700 clamp(28px, 4vw, 48px)/1.05 Inter, Arial, sans-serif; margin: 0; color: #fff; }
+  .title { top: 70px; left: 28px; max-width: 420px; }
+  .title p { color: #c9c4b8; font: 15px/1.45 Inter, Arial, sans-serif; }
+  .legend span { display: block; margin: 6px 0; }
+  .card { bottom: 96px; right: 28px; width: 300px; border-top: 1px solid #2a2a27; padding-top: 12px; }
+  .card div { display: flex; justify-content: space-between; margin: 5px 0; color: #8a877f; }
+  .card b { color: #efe6d8; font-weight: 400; }
+  .bar { position: fixed; left: 28px; right: 28px; bottom: 28px; display: flex; gap: 16px; align-items: center; }
+  button { background: none; color: #efe6d8; border: 1px solid #2a2a27; padding: 8px 14px; font: inherit; cursor: pointer; }
+  button:hover { border-color: #ff5827; }
+  input[type="range"] { flex: 1; accent-color: #ff5827; }
+  #tick { width: 210px; text-align: right; color: #8a877f; }
+</style>
+<div class="hud top"><span>GENESIS / 03 · <a href="./">Live pool</a></span><span>WORLD 735 + TREE OF LIFE</span></div>
+<div class="hud title">
+  <h1>485 lives.<br />One family tree.</h1>
+  <p>Time rises. Each step outward is a generation. Drag to orbit, scroll to zoom, select a life to read its genome.</p>
+  <div class="legend">
+    <span style="color:#9beedd">● Grazer</span>
+    <span style="color:#ff5827">● Hunter (diet above 0.72)</span>
+    <span style="color:#ffb38a">● Eaten at this moment</span>
+  </div>
+</div>
+<div class="hud card" id="card"><div>Select a lifeline</div></div>
+<div class="bar">
+  <button id="play">Play</button>
+  <input id="time" type="range" min="0" max="10000" step="10" value="10000" aria-label="Tick" />
+  <span id="tick">T 10,000</span>
+</div>
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+                 "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+<script type="module">
+  import * as THREE from "three";
+  import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+
+  // [id, parent, family, generation, born, died, angle, diet, speed, size, sense, cause]
+  const rows = await (await fetch("tree-735.json")).json();
+  const cells = new Map(rows.map((r) => [r[0], { id: r[0], parent: r[1], family: r[2], gen: r[3], born: r[4], died: r[5], angle: r[6], diet: r[7], speed: r[8], size: r[9], sense: r[10], cause: r[11] }]));
+  const R = (g) => 14 + 7 * g, Z = (t) => t * 0.012 - 60;
+  const at = (c, t) => new THREE.Vector3(R(c.gen) * Math.cos(c.angle), Z(t), R(c.gen) * Math.sin(c.angle));
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.setSize(innerWidth, innerHeight);
+  document.body.prepend(renderer.domElement);
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x0b0d0c);
+  scene.fog = new THREE.Fog(0x0b0d0c, 260, 520);
+  const camera = new THREE.PerspectiveCamera(42, innerWidth / innerHeight, 1, 2000);
+  camera.position.set(200, 95, 200);
+  const controls = new OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+  controls.autoRotate = true;
+  controls.autoRotateSpeed = 0.6;
+
+  // One segment for each life, one for each birth bridge.
+  const pos = [], owner = [];
+  for (const c of cells.values()) {
+    pos.push(...at(c, c.born), ...at(c, c.died)); owner.push(c, c);
+    if (c.parent) { pos.push(...at(cells.get(c.parent), c.born), ...at(c, c.born)); owner.push(c, c); }
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+  const col = new Float32Array(pos.length);
+  geo.setAttribute("color", new THREE.BufferAttribute(col, 3));
+  const lines = new THREE.LineSegments(geo, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true }));
+  scene.add(lines);
+
+  const eaten = [...cells.values()].filter((c) => c.cause === "e");
+  const sparkGeo = new THREE.BufferGeometry().setFromPoints(eaten.map((c) => at(c, c.died)));
+  const sparks = new THREE.Points(sparkGeo, new THREE.PointsMaterial({ color: 0xffb38a, size: 3.2, sizeAttenuation: true }));
+  scene.add(sparks);
+
+  // The plane of "now".
+  const now = new THREE.Mesh(new THREE.RingGeometry(0.99, 1, 160), new THREE.MeshBasicMaterial({ color: 0xff5827, transparent: true, opacity: 0.35, side: THREE.DoubleSide }));
+  now.rotation.x = -Math.PI / 2;
+  scene.add(now);
+
+  const mint = new THREE.Color(0x9beedd), hot = new THREE.Color(0xff5827), dim = new THREE.Color(0x24302e), white = new THREE.Color(0xffffff);
+  let selected = null;
+  function paint(t) {
+    owner.forEach((c, i) => {
+      const k = c.diet > 0.72 ? hot : mint;
+      let color = c.born > t ? null : c.died >= t ? k.clone().lerp(white, 0.15) : k.clone().lerp(dim, 0.7);
+      if (selected && selected.family !== c.family) color = color && color.clone().lerp(dim, 0.8);
+      if (c === selected) color = white;
+      const v = color ?? new THREE.Color(0x0b0d0c);
+      col[i * 3] = v.r; col[i * 3 + 1] = v.g; col[i * 3 + 2] = v.b;
+    });
+    geo.attributes.color.needsUpdate = true;
+    sparkGeo.setDrawRange(0, eaten.filter((c) => c.died <= t).length);
+    now.position.y = Z(t);
+    const living = [...cells.values()].filter((c) => c.born <= t && (c.died > t || c.cause === "l"));
+    const alive = living.length;
+    const rim = Math.max(20, ...living.map((c) => R(c.gen))) + 6;
+    now.scale.set(rim, rim, 1);
+    document.getElementById("tick").textContent = "T " + t.toLocaleString("en") + " · " + alive + " alive";
+  }
+  eaten.sort((a, b) => a.died - b.died);
+  sparkGeo.setFromPoints(eaten.map((c) => at(c, c.died)));
+
+  const slider = document.getElementById("time");
+  let t = 10000, playing = false;
+  slider.oninput = () => { t = +slider.value; playing = false; play.textContent = "Play"; paint(t); };
+  const play = document.getElementById("play");
+  play.onclick = () => { playing = !playing; if (playing && t >= 10000) t = 0; play.textContent = playing ? "Pause" : "Play"; };
+
+  const ray = new THREE.Raycaster();
+  ray.params.Line.threshold = 2.5;
+  renderer.domElement.addEventListener("click", (e) => {
+    const m = new THREE.Vector2((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+    ray.setFromCamera(m, camera);
+    const hit = ray.intersectObject(lines)[0];
+    selected = hit ? owner[hit.index] : null;
+    controls.autoRotate = !selected;
+    const c = selected;
+    const cause = { s: "starved", o: "died of age", e: "eaten", l: "alive at tick 10,000" }[c?.cause];
+    document.getElementById("card").innerHTML = c
+      ? `<div><b>Cell ${c.id}</b><span>family ${c.family}</span></div><div>Generation<b>${c.gen}</b></div><div>Born · ended<b>${c.born} · ${c.cause === "l" ? "—" : c.died}</b></div><div>Fate<b>${cause}</b></div>` +
+        ["speed", "sense", "size", "diet"].map((k) => `<div>${k}<b>${c[k].toFixed(4)}</b></div>`).join("") +
+        `<div>Parent<b>${c.parent || "founder"}</b></div>`
+      : "<div>Select a lifeline</div>";
+    paint(t);
+  });
+
+  addEventListener("resize", () => {
+    camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight);
+  });
+  paint(t);
+  renderer.setAnimationLoop(() => {
+    if (playing) { t = Math.min(10000, t + 20); slider.value = t; paint(t); if (t >= 10000) { playing = false; play.textContent = "Play"; } }
+    controls.update();
+    renderer.render(scene, camera);
+  });
+</script>
+</html>

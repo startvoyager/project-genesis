@@ -1,0 +1,8257 @@
+{
+ "world": 735,
+ "end": 10000,
+ "fates": {
+  "starved": 228,
+  "age": 148,
+  "eaten": 76,
+  "alive": 33
+ },
+ "cells": [
+  {
+   "id": 1,
+   "parent": null,
+   "family": 1,
+   "generation": 0,
+   "born": 0,
+   "died": 1432,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.3222,
+    "sense": 0.0232,
+    "size": 0.0118,
+    "diet": 0.235
+   },
+   "angle": 0.01296
+  },
+  {
+   "id": 2,
+   "parent": null,
+   "family": 2,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.4396,
+    "sense": 0.2686,
+    "size": 0.1709,
+    "diet": 0.4036
+   },
+   "angle": 0.07773
+  },
+  {
+   "id": 3,
+   "parent": null,
+   "family": 3,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.3498,
+    "sense": 0.0386,
+    "size": 0.078,
+    "diet": 0.1889
+   },
+   "angle": 0.13603
+  },
+  {
+   "id": 4,
+   "parent": null,
+   "family": 4,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.5068,
+    "sense": 0.7376,
+    "size": 0.0873,
+    "diet": 0.65
+   },
+   "angle": 0.15546
+  },
+  {
+   "id": 5,
+   "parent": null,
+   "family": 5,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.1199,
+    "sense": 0.5051,
+    "size": 0.0072,
+    "diet": 0.02
+   },
+   "angle": 0.17489
+  },
+  {
+   "id": 6,
+   "parent": null,
+   "family": 6,
+   "generation": 0,
+   "born": 0,
+   "died": 1633,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.0934,
+    "sense": 0.5161,
+    "size": 0.731,
+    "diet": 0.3653
+   },
+   "angle": 0.18785
+  },
+  {
+   "id": 7,
+   "parent": null,
+   "family": 7,
+   "generation": 0,
+   "born": 0,
+   "died": 1428,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.4724,
+    "sense": 0.4753,
+    "size": 0.7129,
+    "diet": 0.3507
+   },
+   "angle": 0.2008
+  },
+  {
+   "id": 8,
+   "parent": null,
+   "family": 8,
+   "generation": 0,
+   "born": 0,
+   "died": 1076,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.0538,
+    "sense": 0.2427,
+    "size": 0.8961,
+    "diet": 0.2197
+   },
+   "angle": 0.21376
+  },
+  {
+   "id": 9,
+   "parent": null,
+   "family": 9,
+   "generation": 0,
+   "born": 0,
+   "died": 602,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8834,
+    "sense": 0.3399,
+    "size": 0.8846,
+    "diet": 0.6069
+   },
+   "angle": 0.23319
+  },
+  {
+   "id": 10,
+   "parent": null,
+   "family": 10,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.3924,
+    "sense": 0.4532,
+    "size": 0.1149,
+    "diet": 0.255
+   },
+   "angle": 0.27853
+  },
+  {
+   "id": 11,
+   "parent": null,
+   "family": 11,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8813,
+    "sense": 0.4027,
+    "size": 0.2097,
+    "diet": 0.5272
+   },
+   "angle": 0.33683
+  },
+  {
+   "id": 12,
+   "parent": null,
+   "family": 12,
+   "generation": 0,
+   "born": 0,
+   "died": 1596,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.2164,
+    "sense": 0.6688,
+    "size": 0.5068,
+    "diet": 0.3845
+   },
+   "angle": 0.3757
+  },
+  {
+   "id": 13,
+   "parent": null,
+   "family": 13,
+   "generation": 0,
+   "born": 0,
+   "died": 912,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7808,
+    "sense": 0.1823,
+    "size": 0.6558,
+    "diet": 0.0931
+   },
+   "angle": 0.39513
+  },
+  {
+   "id": 14,
+   "parent": null,
+   "family": 14,
+   "generation": 0,
+   "born": 0,
+   "died": 1115,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.3288,
+    "sense": 0.9942,
+    "size": 0.5991,
+    "diet": 0.1662
+   },
+   "angle": 0.40808
+  },
+  {
+   "id": 15,
+   "parent": null,
+   "family": 15,
+   "generation": 0,
+   "born": 0,
+   "died": 1077,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.878,
+    "sense": 0.86,
+    "size": 0.5954,
+    "diet": 0.2099
+   },
+   "angle": 0.44047
+  },
+  {
+   "id": 16,
+   "parent": null,
+   "family": 16,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.9442,
+    "size": 0.0039,
+    "diet": 0.6038
+   },
+   "angle": 0.58945
+  },
+  {
+   "id": 17,
+   "parent": null,
+   "family": 17,
+   "generation": 0,
+   "born": 0,
+   "died": 1055,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.2204,
+    "sense": 0.4034,
+    "size": 0.4404,
+    "diet": 0.7033
+   },
+   "angle": 0.719
+  },
+  {
+   "id": 18,
+   "parent": null,
+   "family": 18,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.5947,
+    "sense": 0.215,
+    "size": 0.3498,
+    "diet": 0.0481
+   },
+   "angle": 0.73844
+  },
+  {
+   "id": 19,
+   "parent": null,
+   "family": 19,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7436,
+    "sense": 0.2391,
+    "size": 0.4845,
+    "diet": 0.052
+   },
+   "angle": 0.79026
+  },
+  {
+   "id": 20,
+   "parent": null,
+   "family": 20,
+   "generation": 0,
+   "born": 0,
+   "died": 1709,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9167,
+    "sense": 0.5818,
+    "size": 0.3725,
+    "diet": 0.0791
+   },
+   "angle": 0.84855
+  },
+  {
+   "id": 21,
+   "parent": null,
+   "family": 21,
+   "generation": 0,
+   "born": 0,
+   "died": 1128,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.5236,
+    "sense": 0.2558,
+    "size": 0.8947,
+    "diet": 0.3191
+   },
+   "angle": 0.87446
+  },
+  {
+   "id": 22,
+   "parent": null,
+   "family": 22,
+   "generation": 0,
+   "born": 0,
+   "died": 812,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.3676,
+    "sense": 0.5875,
+    "size": 0.8754,
+    "diet": 0.5426
+   },
+   "angle": 0.8939
+  },
+  {
+   "id": 23,
+   "parent": null,
+   "family": 23,
+   "generation": 0,
+   "born": 0,
+   "died": 1003,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.1809,
+    "sense": 0.1853,
+    "size": 0.8117,
+    "diet": 0.3764
+   },
+   "angle": 0.91981
+  },
+  {
+   "id": 24,
+   "parent": null,
+   "family": 24,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.0386,
+    "sense": 0.2592,
+    "size": 0.2013,
+    "diet": 0.0357
+   },
+   "angle": 0.93924
+  },
+  {
+   "id": 25,
+   "parent": null,
+   "family": 25,
+   "generation": 0,
+   "born": 0,
+   "died": 1150,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.663,
+    "sense": 0.364,
+    "size": 0.3684,
+    "diet": 0.5374
+   },
+   "angle": 0.95867
+  },
+  {
+   "id": 26,
+   "parent": null,
+   "family": 26,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7554,
+    "sense": 0.3088,
+    "size": 0.2102,
+    "diet": 0.2262
+   },
+   "angle": 0.9781
+  },
+  {
+   "id": 27,
+   "parent": null,
+   "family": 27,
+   "generation": 0,
+   "born": 0,
+   "died": 693,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7807,
+    "sense": 0.3144,
+    "size": 0.69,
+    "diet": 0.5021
+   },
+   "angle": 0.99754
+  },
+  {
+   "id": 28,
+   "parent": null,
+   "family": 28,
+   "generation": 0,
+   "born": 0,
+   "died": 1404,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.6299,
+    "sense": 0.2053,
+    "size": 0.3584,
+    "diet": 0.3565
+   },
+   "angle": 1.02345
+  },
+  {
+   "id": 29,
+   "parent": null,
+   "family": 29,
+   "generation": 0,
+   "born": 0,
+   "died": 492,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.5466,
+    "sense": 0.8373,
+    "size": 0.6481,
+    "diet": 0.4234
+   },
+   "angle": 1.04936
+  },
+  {
+   "id": 30,
+   "parent": null,
+   "family": 30,
+   "generation": 0,
+   "born": 0,
+   "died": 1067,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8263,
+    "sense": 0.7093,
+    "size": 0.6265,
+    "diet": 0.3187
+   },
+   "angle": 1.07527
+  },
+  {
+   "id": 31,
+   "parent": null,
+   "family": 31,
+   "generation": 0,
+   "born": 0,
+   "died": 1224,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.6216,
+    "sense": 0.1694,
+    "size": 0.8793,
+    "diet": 0.5436
+   },
+   "angle": 1.10118
+  },
+  {
+   "id": 32,
+   "parent": null,
+   "family": 32,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.6434,
+    "sense": 0.0014,
+    "size": 0.5642,
+    "diet": 0.6378
+   },
+   "angle": 1.14004
+  },
+  {
+   "id": 33,
+   "parent": null,
+   "family": 33,
+   "generation": 0,
+   "born": 0,
+   "died": 728,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.5858,
+    "sense": 0.5507,
+    "size": 0.3973,
+    "diet": 0.0204
+   },
+   "angle": 1.17891
+  },
+  {
+   "id": 34,
+   "parent": null,
+   "family": 34,
+   "generation": 0,
+   "born": 0,
+   "died": 1181,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.3922,
+    "sense": 0.9741,
+    "size": 0.922,
+    "diet": 0.0139
+   },
+   "angle": 1.19834
+  },
+  {
+   "id": 35,
+   "parent": null,
+   "family": 35,
+   "generation": 0,
+   "born": 0,
+   "died": 861,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.3636,
+    "sense": 0.0887,
+    "size": 0.6001,
+    "diet": 0.3168
+   },
+   "angle": 1.21129
+  },
+  {
+   "id": 36,
+   "parent": null,
+   "family": 36,
+   "generation": 0,
+   "born": 0,
+   "died": 1094,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.2374,
+    "sense": 0.6564,
+    "size": 0.0296,
+    "diet": 0.0764
+   },
+   "angle": 1.2372
+  },
+  {
+   "id": 37,
+   "parent": null,
+   "family": 37,
+   "generation": 0,
+   "born": 0,
+   "died": 1711,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.5292,
+    "sense": 0.3922,
+    "size": 0.6519,
+    "diet": 0.42
+   },
+   "angle": 1.26311
+  },
+  {
+   "id": 38,
+   "parent": null,
+   "family": 38,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9693,
+    "sense": 0.6627,
+    "size": 0.579,
+    "diet": 0.3341
+   },
+   "angle": 1.30198
+  },
+  {
+   "id": 39,
+   "parent": null,
+   "family": 39,
+   "generation": 0,
+   "born": 0,
+   "died": 792,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.4433,
+    "sense": 0.9068,
+    "size": 0.6758,
+    "diet": 0.2458
+   },
+   "angle": 1.3538
+  },
+  {
+   "id": 40,
+   "parent": null,
+   "family": 40,
+   "generation": 0,
+   "born": 0,
+   "died": 789,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.904,
+    "sense": 0.067,
+    "size": 0.5857,
+    "diet": 0.1356
+   },
+   "angle": 1.38619
+  },
+  {
+   "id": 41,
+   "parent": null,
+   "family": 41,
+   "generation": 0,
+   "born": 0,
+   "died": 1211,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7973,
+    "sense": 0.5233,
+    "size": 0.9809,
+    "diet": 0.3385
+   },
+   "angle": 1.41857
+  },
+  {
+   "id": 42,
+   "parent": null,
+   "family": 42,
+   "generation": 0,
+   "born": 0,
+   "died": 702,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.5875,
+    "sense": 0.7607,
+    "size": 0.3429,
+    "diet": 0.0255
+   },
+   "angle": 1.45096
+  },
+  {
+   "id": 43,
+   "parent": null,
+   "family": 43,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.232,
+    "sense": 0.6596,
+    "size": 0.2388,
+    "diet": 0.7031
+   },
+   "angle": 1.47687
+  },
+  {
+   "id": 44,
+   "parent": null,
+   "family": 44,
+   "generation": 0,
+   "born": 0,
+   "died": 1346,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.0017,
+    "sense": 0.2196,
+    "size": 0.9727,
+    "diet": 0.4397
+   },
+   "angle": 1.4963
+  },
+  {
+   "id": 45,
+   "parent": null,
+   "family": 45,
+   "generation": 0,
+   "born": 0,
+   "died": 786,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8027,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.8137
+  },
+  {
+   "id": 46,
+   "parent": null,
+   "family": 46,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.3705,
+    "sense": 0.248,
+    "size": 0.0161,
+    "diet": 0.3138
+   },
+   "angle": 2.15053
+  },
+  {
+   "id": 47,
+   "parent": null,
+   "family": 47,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.2644,
+    "sense": 0.7178,
+    "size": 0.4844,
+    "diet": 0.7187
+   },
+   "angle": 2.18292
+  },
+  {
+   "id": 48,
+   "parent": null,
+   "family": 48,
+   "generation": 0,
+   "born": 0,
+   "died": 982,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.738,
+    "sense": 0.7456,
+    "size": 0.2133,
+    "diet": 0.1253
+   },
+   "angle": 2.21531
+  },
+  {
+   "id": 49,
+   "parent": null,
+   "family": 49,
+   "generation": 0,
+   "born": 0,
+   "died": 864,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.5464,
+    "diet": 0.5148
+   },
+   "angle": 3.23228
+  },
+  {
+   "id": 50,
+   "parent": null,
+   "family": 50,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.0571,
+    "sense": 0.418,
+    "size": 0.5149,
+    "diet": 0.2386
+   },
+   "angle": 4.22981
+  },
+  {
+   "id": 51,
+   "parent": null,
+   "family": 51,
+   "generation": 0,
+   "born": 0,
+   "died": 1672,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8985,
+    "sense": 0.0171,
+    "size": 0.2065,
+    "diet": 0.0494
+   },
+   "angle": 4.26868
+  },
+  {
+   "id": 52,
+   "parent": null,
+   "family": 52,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8994,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.4986
+   },
+   "angle": 4.81927
+  },
+  {
+   "id": 53,
+   "parent": null,
+   "family": 53,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.5819,
+    "sense": 0.1158,
+    "size": 0.2789,
+    "diet": 0.3081
+   },
+   "angle": 5.35042
+  },
+  {
+   "id": 54,
+   "parent": null,
+   "family": 54,
+   "generation": 0,
+   "born": 0,
+   "died": 558,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8885,
+    "sense": 0.4325,
+    "size": 0.4861,
+    "diet": 0.4652
+   },
+   "angle": 5.4152
+  },
+  {
+   "id": 55,
+   "parent": null,
+   "family": 55,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.0148,
+    "sense": 0.3108,
+    "size": 0.1009,
+    "diet": 0.1451
+   },
+   "angle": 5.47997
+  },
+  {
+   "id": 56,
+   "parent": null,
+   "family": 56,
+   "generation": 0,
+   "born": 0,
+   "died": 818,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8744,
+    "sense": 0.5929,
+    "size": 0.1986,
+    "diet": 0.7065
+   },
+   "angle": 5.60305
+  },
+  {
+   "id": 57,
+   "parent": null,
+   "family": 57,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.2571,
+    "sense": 0.2274,
+    "size": 0.3045,
+    "diet": 0.6757
+   },
+   "angle": 5.71964
+  },
+  {
+   "id": 58,
+   "parent": null,
+   "family": 58,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.5304,
+    "sense": 0.8456,
+    "size": 0.0296,
+    "diet": 0.533
+   },
+   "angle": 5.77794
+  },
+  {
+   "id": 59,
+   "parent": null,
+   "family": 59,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.6157,
+    "sense": 0.6128,
+    "size": 0.0683,
+    "diet": 0.4429
+   },
+   "angle": 5.84271
+  },
+  {
+   "id": 60,
+   "parent": null,
+   "family": 60,
+   "generation": 0,
+   "born": 0,
+   "died": 1800,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1036,
+    "diet": 0.6316
+   },
+   "angle": 6.02408
+  },
+  {
+   "id": 61,
+   "parent": null,
+   "family": 61,
+   "generation": 0,
+   "born": 0,
+   "died": 877,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.2605,
+    "sense": 0.925,
+    "size": 0.6984,
+    "diet": 0.5378
+   },
+   "angle": 6.19898
+  },
+  {
+   "id": 62,
+   "parent": null,
+   "family": 62,
+   "generation": 0,
+   "born": 0,
+   "died": 504,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9536,
+    "sense": 0.0829,
+    "size": 0.3246,
+    "diet": 0.5988
+   },
+   "angle": 6.21841
+  },
+  {
+   "id": 63,
+   "parent": null,
+   "family": 63,
+   "generation": 0,
+   "born": 0,
+   "died": 1106,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.4332,
+    "sense": 0.2568,
+    "size": 0.0038,
+    "diet": 0.285
+   },
+   "angle": 6.24432
+  },
+  {
+   "id": 64,
+   "parent": null,
+   "family": 64,
+   "generation": 0,
+   "born": 0,
+   "died": 748,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.6563,
+    "sense": 0.866,
+    "size": 0.7592,
+    "diet": 0.1989
+   },
+   "angle": 6.27023
+  },
+  {
+   "id": 65,
+   "parent": 22,
+   "family": 22,
+   "generation": 1,
+   "born": 11,
+   "died": 1554,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.3676,
+    "sense": 0.5875,
+    "size": 0.8722,
+    "diet": 0.3739
+   },
+   "angle": 0.90037
+  },
+  {
+   "id": 66,
+   "parent": 62,
+   "family": 62,
+   "generation": 1,
+   "born": 12,
+   "died": 724,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9536,
+    "sense": 0.0829,
+    "size": 0.3246,
+    "diet": 0.5988
+   },
+   "angle": 6.22489
+  },
+  {
+   "id": 67,
+   "parent": 52,
+   "family": 52,
+   "generation": 1,
+   "born": 16,
+   "died": 770,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8994,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.4986
+   },
+   "angle": 4.3205
+  },
+  {
+   "id": 68,
+   "parent": 25,
+   "family": 25,
+   "generation": 1,
+   "born": 20,
+   "died": 1150,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.663,
+    "sense": 0.364,
+    "size": 0.3684,
+    "diet": 0.5374
+   },
+   "angle": 0.96515
+  },
+  {
+   "id": 69,
+   "parent": 19,
+   "family": 19,
+   "generation": 1,
+   "born": 23,
+   "died": 569,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7436,
+    "sense": 0.2391,
+    "size": 0.4845,
+    "diet": 0.052
+   },
+   "angle": 0.77082
+  },
+  {
+   "id": 70,
+   "parent": 12,
+   "family": 12,
+   "generation": 1,
+   "born": 25,
+   "died": 995,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.2164,
+    "sense": 0.6688,
+    "size": 0.5068,
+    "diet": 0.3845
+   },
+   "angle": 0.38217
+  },
+  {
+   "id": 71,
+   "parent": 20,
+   "family": 20,
+   "generation": 1,
+   "born": 28,
+   "died": 704,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9167,
+    "sense": 0.5818,
+    "size": 0.3725,
+    "diet": 0.0791
+   },
+   "angle": 0.84855
+  },
+  {
+   "id": 72,
+   "parent": 43,
+   "family": 43,
+   "generation": 1,
+   "born": 30,
+   "died": 1182,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.232,
+    "sense": 0.5854,
+    "size": 0.2388,
+    "diet": 0.7031
+   },
+   "angle": 1.48335
+  },
+  {
+   "id": 73,
+   "parent": 48,
+   "family": 48,
+   "generation": 1,
+   "born": 32,
+   "died": 627,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.738,
+    "sense": 0.7456,
+    "size": 0.2133,
+    "diet": 0.1253
+   },
+   "angle": 2.21531
+  },
+  {
+   "id": 74,
+   "parent": 10,
+   "family": 10,
+   "generation": 1,
+   "born": 34,
+   "died": 1834,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.3924,
+    "sense": 0.4532,
+    "size": 0.1149,
+    "diet": 0.255
+   },
+   "angle": 0.28501
+  },
+  {
+   "id": 75,
+   "parent": 32,
+   "family": 32,
+   "generation": 1,
+   "born": 34,
+   "died": 1834,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.6434,
+    "sense": 0.1339,
+    "size": 0.518,
+    "diet": 0.5621
+   },
+   "angle": 1.14652
+  },
+  {
+   "id": 76,
+   "parent": 15,
+   "family": 15,
+   "generation": 1,
+   "born": 35,
+   "died": 641,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.878,
+    "sense": 0.86,
+    "size": 0.5954,
+    "diet": 0.2099
+   },
+   "angle": 0.43399
+  },
+  {
+   "id": 77,
+   "parent": 49,
+   "family": 49,
+   "generation": 1,
+   "born": 36,
+   "died": 1836,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.5464,
+    "diet": 0.6348
+   },
+   "angle": 3.23228
+  },
+  {
+   "id": 78,
+   "parent": 41,
+   "family": 41,
+   "generation": 1,
+   "born": 38,
+   "died": 1153,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7973,
+    "sense": 0.5233,
+    "size": 0.9809,
+    "diet": 0.3385
+   },
+   "angle": 1.42505
+  },
+  {
+   "id": 79,
+   "parent": 16,
+   "family": 16,
+   "generation": 1,
+   "born": 39,
+   "died": 1839,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.9442,
+    "size": 0.0039,
+    "diet": 0.6038
+   },
+   "angle": 0.57002
+  },
+  {
+   "id": 80,
+   "parent": 31,
+   "family": 31,
+   "generation": 1,
+   "born": 45,
+   "died": 1583,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.6216,
+    "sense": 0.1694,
+    "size": 0.8793,
+    "diet": 0.5436
+   },
+   "angle": 1.10765
+  },
+  {
+   "id": 81,
+   "parent": 53,
+   "family": 53,
+   "generation": 1,
+   "born": 50,
+   "died": 1850,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.5819,
+    "sense": 0.1158,
+    "size": 0.2789,
+    "diet": 0.3081
+   },
+   "angle": 5.3569
+  },
+  {
+   "id": 82,
+   "parent": 39,
+   "family": 39,
+   "generation": 1,
+   "born": 55,
+   "died": 739,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.4433,
+    "sense": 0.9068,
+    "size": 0.6319,
+    "diet": 0.175
+   },
+   "angle": 1.3538
+  },
+  {
+   "id": 83,
+   "parent": 38,
+   "family": 38,
+   "generation": 1,
+   "born": 58,
+   "died": 932,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9693,
+    "sense": 0.6627,
+    "size": 0.579,
+    "diet": 0.3213
+   },
+   "angle": 1.30198
+  },
+  {
+   "id": 84,
+   "parent": 59,
+   "family": 59,
+   "generation": 1,
+   "born": 58,
+   "died": 1641,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.6157,
+    "sense": 0.6128,
+    "size": 0.0683,
+    "diet": 0.4429
+   },
+   "angle": 5.84919
+  },
+  {
+   "id": 85,
+   "parent": 63,
+   "family": 63,
+   "generation": 1,
+   "born": 62,
+   "died": 1276,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.4332,
+    "sense": 0.3257,
+    "size": 0,
+    "diet": 0.285
+   },
+   "angle": 6.2508
+  },
+  {
+   "id": 86,
+   "parent": 20,
+   "family": 20,
+   "generation": 1,
+   "born": 68,
+   "died": 1121,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9167,
+    "sense": 0.5818,
+    "size": 0.3725,
+    "diet": 0.0791
+   },
+   "angle": 0.86151
+  },
+  {
+   "id": 87,
+   "parent": 36,
+   "family": 36,
+   "generation": 1,
+   "born": 71,
+   "died": 838,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.2374,
+    "sense": 0.6564,
+    "size": 0,
+    "diet": 0.0764
+   },
+   "angle": 1.2372
+  },
+  {
+   "id": 88,
+   "parent": 48,
+   "family": 48,
+   "generation": 1,
+   "born": 71,
+   "died": 1871,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.738,
+    "sense": 0.7456,
+    "size": 0.2133,
+    "diet": 0.1253
+   },
+   "angle": 2.23474
+  },
+  {
+   "id": 89,
+   "parent": 11,
+   "family": 11,
+   "generation": 1,
+   "born": 72,
+   "died": 1872,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7916,
+    "sense": 0.4027,
+    "size": 0.2097,
+    "diet": 0.5272
+   },
+   "angle": 0.33035
+  },
+  {
+   "id": 90,
+   "parent": 29,
+   "family": 29,
+   "generation": 1,
+   "born": 77,
+   "died": 605,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.5466,
+    "sense": 0.8373,
+    "size": 0.6481,
+    "diet": 0.4234
+   },
+   "angle": 1.05583
+  },
+  {
+   "id": 91,
+   "parent": 4,
+   "family": 4,
+   "generation": 1,
+   "born": 79,
+   "died": 956,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.5068,
+    "sense": 0.7376,
+    "size": 0.0873,
+    "diet": 0.65
+   },
+   "angle": 0.16194
+  },
+  {
+   "id": 92,
+   "parent": 40,
+   "family": 40,
+   "generation": 1,
+   "born": 84,
+   "died": 1884,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.904,
+    "sense": 0.067,
+    "size": 0.6673,
+    "diet": 0.1356
+   },
+   "angle": 1.39266
+  },
+  {
+   "id": 93,
+   "parent": 45,
+   "family": 45,
+   "generation": 1,
+   "born": 86,
+   "died": 1886,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.82018
+  },
+  {
+   "id": 94,
+   "parent": 23,
+   "family": 23,
+   "generation": 1,
+   "born": 89,
+   "died": 844,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.1809,
+    "sense": 0.1853,
+    "size": 0.8117,
+    "diet": 0.3764
+   },
+   "angle": 0.92628
+  },
+  {
+   "id": 95,
+   "parent": 78,
+   "family": 41,
+   "generation": 2,
+   "born": 90,
+   "died": 727,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7316,
+    "sense": 0.5233,
+    "size": 0.9809,
+    "diet": 0.3385
+   },
+   "angle": 1.43153
+  },
+  {
+   "id": 96,
+   "parent": 58,
+   "family": 58,
+   "generation": 1,
+   "born": 92,
+   "died": 1892,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.6646,
+    "sense": 0.8456,
+    "size": 0.0296,
+    "diet": 0.533
+   },
+   "angle": 5.74555
+  },
+  {
+   "id": 97,
+   "parent": 60,
+   "family": 60,
+   "generation": 1,
+   "born": 95,
+   "died": 1341,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.0383,
+    "diet": 0.7128
+   },
+   "angle": 5.8751
+  },
+  {
+   "id": 98,
+   "parent": 9,
+   "family": 9,
+   "generation": 1,
+   "born": 98,
+   "died": 969,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8834,
+    "sense": 0.3399,
+    "size": 0.8846,
+    "diet": 0.6069
+   },
+   "angle": 0.23967
+  },
+  {
+   "id": 99,
+   "parent": 54,
+   "family": 54,
+   "generation": 1,
+   "born": 99,
+   "died": 1899,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8885,
+    "sense": 0.4325,
+    "size": 0.4861,
+    "diet": 0.4652
+   },
+   "angle": 5.42168
+  },
+  {
+   "id": 100,
+   "parent": 18,
+   "family": 18,
+   "generation": 1,
+   "born": 100,
+   "died": 815,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.5947,
+    "sense": 0.215,
+    "size": 0.3498,
+    "diet": 0.0914
+   },
+   "angle": 0.74491
+  },
+  {
+   "id": 101,
+   "parent": 49,
+   "family": 49,
+   "generation": 1,
+   "born": 101,
+   "died": 382,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.5464,
+    "diet": 0.5148
+   },
+   "angle": 4.21686
+  },
+  {
+   "id": 102,
+   "parent": 46,
+   "family": 46,
+   "generation": 1,
+   "born": 102,
+   "died": 1902,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.3705,
+    "sense": 0.248,
+    "size": 0.0161,
+    "diet": 0.3138
+   },
+   "angle": 2.15701
+  },
+  {
+   "id": 103,
+   "parent": 1,
+   "family": 1,
+   "generation": 1,
+   "born": 106,
+   "died": 1906,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.3222,
+    "sense": 0.0232,
+    "size": 0.1466,
+    "diet": 0.2942
+   },
+   "angle": 0.01943
+  },
+  {
+   "id": 104,
+   "parent": 11,
+   "family": 11,
+   "generation": 1,
+   "born": 113,
+   "died": 1444,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8813,
+    "sense": 0.4027,
+    "size": 0.2097,
+    "diet": 0.5563
+   },
+   "angle": 0.34979
+  },
+  {
+   "id": 105,
+   "parent": 38,
+   "family": 38,
+   "generation": 1,
+   "born": 115,
+   "died": 531,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8945,
+    "sense": 0.6627,
+    "size": 0.579,
+    "diet": 0.3341
+   },
+   "angle": 1.32789
+  },
+  {
+   "id": 106,
+   "parent": 56,
+   "family": 56,
+   "generation": 1,
+   "born": 117,
+   "died": 1917,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8744,
+    "sense": 0.5929,
+    "size": 0.1986,
+    "diet": 0.7065
+   },
+   "angle": 5.60952
+  },
+  {
+   "id": 107,
+   "parent": 33,
+   "family": 33,
+   "generation": 1,
+   "born": 124,
+   "died": 1125,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.5858,
+    "sense": 0.5507,
+    "size": 0.3973,
+    "diet": 0.0204
+   },
+   "angle": 1.18538
+  },
+  {
+   "id": 108,
+   "parent": 30,
+   "family": 30,
+   "generation": 1,
+   "born": 132,
+   "died": 687,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8263,
+    "sense": 0.7093,
+    "size": 0.6265,
+    "diet": 0.3965
+   },
+   "angle": 1.08174
+  },
+  {
+   "id": 109,
+   "parent": 42,
+   "family": 42,
+   "generation": 1,
+   "born": 136,
+   "died": 1331,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.5875,
+    "sense": 0.7607,
+    "size": 0.3429,
+    "diet": 0.0255
+   },
+   "angle": 1.45744
+  },
+  {
+   "id": 110,
+   "parent": 51,
+   "family": 51,
+   "generation": 1,
+   "born": 158,
+   "died": 1958,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8985,
+    "sense": 0.0171,
+    "size": 0.0924,
+    "diet": 0.0494
+   },
+   "angle": 4.26868
+  },
+  {
+   "id": 111,
+   "parent": 39,
+   "family": 39,
+   "generation": 1,
+   "born": 159,
+   "died": 676,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.4433,
+    "sense": 0.9068,
+    "size": 0.6758,
+    "diet": 0.2458
+   },
+   "angle": 1.36675
+  },
+  {
+   "id": 112,
+   "parent": 75,
+   "family": 32,
+   "generation": 2,
+   "born": 166,
+   "died": 1477,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.6434,
+    "sense": 0.1339,
+    "size": 0.518,
+    "diet": 0.5621
+   },
+   "angle": 1.14652
+  },
+  {
+   "id": 113,
+   "parent": 73,
+   "family": 48,
+   "generation": 2,
+   "born": 179,
+   "died": 1100,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.738,
+    "sense": 0.7456,
+    "size": 0.1982,
+    "diet": 0.1253
+   },
+   "angle": 2.22179
+  },
+  {
+   "id": 114,
+   "parent": 36,
+   "family": 36,
+   "generation": 1,
+   "born": 191,
+   "died": 1680,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.2374,
+    "sense": 0.6564,
+    "size": 0.0296,
+    "diet": 0.0764
+   },
+   "angle": 1.25016
+  },
+  {
+   "id": 115,
+   "parent": 64,
+   "family": 64,
+   "generation": 1,
+   "born": 193,
+   "died": 649,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.6563,
+    "sense": 0.866,
+    "size": 0.7592,
+    "diet": 0.2403
+   },
+   "angle": 6.27671
+  },
+  {
+   "id": 116,
+   "parent": 83,
+   "family": 38,
+   "generation": 2,
+   "born": 195,
+   "died": 713,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9693,
+    "sense": 0.6627,
+    "size": 0.579,
+    "diet": 0.3213
+   },
+   "angle": 1.30846
+  },
+  {
+   "id": 117,
+   "parent": 2,
+   "family": 2,
+   "generation": 1,
+   "born": 200,
+   "died": 2000,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.4396,
+    "sense": 0.2686,
+    "size": 0.1709,
+    "diet": 0.4036
+   },
+   "angle": 0.0583
+  },
+  {
+   "id": 118,
+   "parent": 51,
+   "family": 51,
+   "generation": 1,
+   "born": 200,
+   "died": 673,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8985,
+    "sense": 0.0171,
+    "size": 0.2065,
+    "diet": 0.0551
+   },
+   "angle": 4.29459
+  },
+  {
+   "id": 119,
+   "parent": 116,
+   "family": 38,
+   "generation": 3,
+   "born": 235,
+   "died": 799,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9693,
+    "sense": 0.6627,
+    "size": 0.579,
+    "diet": 0.4986
+   },
+   "angle": 1.31493
+  },
+  {
+   "id": 120,
+   "parent": 93,
+   "family": 45,
+   "generation": 2,
+   "born": 240,
+   "died": 2040,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.972,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.69711
+  },
+  {
+   "id": 121,
+   "parent": 110,
+   "family": 51,
+   "generation": 2,
+   "born": 245,
+   "died": 2045,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8985,
+    "sense": 0.0171,
+    "size": 0.0924,
+    "diet": 0.0494
+   },
+   "angle": 4.27516
+  },
+  {
+   "id": 122,
+   "parent": 102,
+   "family": 46,
+   "generation": 2,
+   "born": 265,
+   "died": 2065,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.3705,
+    "sense": 0.248,
+    "size": 0.0161,
+    "diet": 0.3138
+   },
+   "angle": 2.15701
+  },
+  {
+   "id": 123,
+   "parent": 15,
+   "family": 15,
+   "generation": 1,
+   "born": 281,
+   "died": 948,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.878,
+    "sense": 0.86,
+    "size": 0.5954,
+    "diet": 0.2099
+   },
+   "angle": 0.44695
+  },
+  {
+   "id": 124,
+   "parent": 28,
+   "family": 28,
+   "generation": 1,
+   "born": 302,
+   "died": 817,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.6299,
+    "sense": 0.2053,
+    "size": 0.3584,
+    "diet": 0.3565
+   },
+   "angle": 1.02992
+  },
+  {
+   "id": 125,
+   "parent": 27,
+   "family": 27,
+   "generation": 1,
+   "born": 303,
+   "died": 800,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7807,
+    "sense": 0.3144,
+    "size": 0.69,
+    "diet": 0.5021
+   },
+   "angle": 1.00401
+  },
+  {
+   "id": 126,
+   "parent": 121,
+   "family": 51,
+   "generation": 3,
+   "born": 337,
+   "died": 1776,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.0171,
+    "size": 0.0924,
+    "diet": 0.0494
+   },
+   "angle": 4.28163
+  },
+  {
+   "id": 127,
+   "parent": 102,
+   "family": 46,
+   "generation": 2,
+   "born": 364,
+   "died": 2164,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.3705,
+    "sense": 0.248,
+    "size": 0.0161,
+    "diet": 0.3138
+   },
+   "angle": 2.16997
+  },
+  {
+   "id": 128,
+   "parent": 16,
+   "family": 16,
+   "generation": 1,
+   "born": 554,
+   "died": 2354,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.9442,
+    "size": 0.0039,
+    "diet": 0.6038
+   },
+   "angle": 0.68662
+  },
+  {
+   "id": 129,
+   "parent": 104,
+   "family": 11,
+   "generation": 2,
+   "born": 554,
+   "died": 2354,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8813,
+    "sense": 0.4027,
+    "size": 0.2097,
+    "diet": 0.5563
+   },
+   "angle": 0.35626
+  },
+  {
+   "id": 130,
+   "parent": 52,
+   "family": 52,
+   "generation": 1,
+   "born": 604,
+   "died": 2404,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.4986
+   },
+   "angle": 4.83222
+  },
+  {
+   "id": 131,
+   "parent": 19,
+   "family": 19,
+   "generation": 1,
+   "born": 627,
+   "died": 2427,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7436,
+    "sense": 0.2391,
+    "size": 0.4845,
+    "diet": 0.052
+   },
+   "angle": 0.80321
+  },
+  {
+   "id": 132,
+   "parent": 15,
+   "family": 15,
+   "generation": 1,
+   "born": 673,
+   "died": 988,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.878,
+    "sense": 0.86,
+    "size": 0.5954,
+    "diet": 0.2099
+   },
+   "angle": 0.4599
+  },
+  {
+   "id": 133,
+   "parent": 55,
+   "family": 55,
+   "generation": 1,
+   "born": 845,
+   "died": 2645,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.0148,
+    "sense": 0.3108,
+    "size": 0.1009,
+    "diet": 0.1451
+   },
+   "angle": 5.48645
+  },
+  {
+   "id": 134,
+   "parent": 60,
+   "family": 60,
+   "generation": 1,
+   "born": 899,
+   "died": 2699,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1036,
+    "diet": 0.6316
+   },
+   "angle": 6.03056
+  },
+  {
+   "id": 135,
+   "parent": 106,
+   "family": 56,
+   "generation": 2,
+   "born": 928,
+   "died": 1305,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8744,
+    "sense": 0.5929,
+    "size": 0.1986,
+    "diet": 0.7065
+   },
+   "angle": 5.52532
+  },
+  {
+   "id": 136,
+   "parent": 79,
+   "family": 16,
+   "generation": 2,
+   "born": 948,
+   "died": 2748,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.9442,
+    "size": 0.0039,
+    "diet": 0.6038
+   },
+   "angle": 0.5765
+  },
+  {
+   "id": 137,
+   "parent": 2,
+   "family": 2,
+   "generation": 1,
+   "born": 1009,
+   "died": 2809,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.4396,
+    "sense": 0.2686,
+    "size": 0.1709,
+    "diet": 0.4036
+   },
+   "angle": 0.09716
+  },
+  {
+   "id": 138,
+   "parent": 130,
+   "family": 52,
+   "generation": 2,
+   "born": 1037,
+   "died": 1373,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5666,
+    "size": 0.2398,
+    "diet": 0.4558
+   },
+   "angle": 4.34641
+  },
+  {
+   "id": 139,
+   "parent": 120,
+   "family": 45,
+   "generation": 3,
+   "born": 1089,
+   "died": 2889,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.972,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.6129
+  },
+  {
+   "id": 140,
+   "parent": 93,
+   "family": 45,
+   "generation": 2,
+   "born": 1095,
+   "died": 2895,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.9148,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.87848
+  },
+  {
+   "id": 141,
+   "parent": 60,
+   "family": 60,
+   "generation": 1,
+   "born": 1179,
+   "died": 2481,
+   "cause": "eaten",
+   "by": 176,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0,
+    "diet": 0.6316
+   },
+   "angle": 6.18602
+  },
+  {
+   "id": 142,
+   "parent": 75,
+   "family": 32,
+   "generation": 2,
+   "born": 1349,
+   "died": 3149,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.6434,
+    "sense": 0.1339,
+    "size": 0.518,
+    "diet": 0.5621
+   },
+   "angle": 1.15947
+  },
+  {
+   "id": 143,
+   "parent": 58,
+   "family": 58,
+   "generation": 1,
+   "born": 1350,
+   "died": 3150,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.5761,
+    "sense": 0.8456,
+    "size": 0.0296,
+    "diet": 0.533
+   },
+   "angle": 5.79089
+  },
+  {
+   "id": 144,
+   "parent": 139,
+   "family": 45,
+   "generation": 4,
+   "born": 1555,
+   "died": 2334,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.972,
+    "size": 0.1711,
+    "diet": 0.0334
+   },
+   "angle": 1.56108
+  },
+  {
+   "id": 145,
+   "parent": 77,
+   "family": 49,
+   "generation": 2,
+   "born": 1567,
+   "died": 3367,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.5464,
+    "diet": 0.6348
+   },
+   "angle": 3.23876
+  },
+  {
+   "id": 146,
+   "parent": 120,
+   "family": 45,
+   "generation": 3,
+   "born": 1582,
+   "died": 2830,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.972,
+    "size": 0.079,
+    "diet": 0.1068
+   },
+   "angle": 1.71006
+  },
+  {
+   "id": 147,
+   "parent": 134,
+   "family": 60,
+   "generation": 2,
+   "born": 1583,
+   "died": 2978,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1939,
+    "diet": 0.5435
+   },
+   "angle": 5.92692
+  },
+  {
+   "id": 148,
+   "parent": 2,
+   "family": 2,
+   "generation": 1,
+   "born": 1642,
+   "died": 3442,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.4396,
+    "sense": 0.2686,
+    "size": 0.1709,
+    "diet": 0.4036
+   },
+   "angle": 0.12307
+  },
+  {
+   "id": 149,
+   "parent": 74,
+   "family": 10,
+   "generation": 2,
+   "born": 1806,
+   "died": 3448,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.3924,
+    "sense": 0.4532,
+    "size": 0.1149,
+    "diet": 0.2328
+   },
+   "angle": 0.29149
+  },
+  {
+   "id": 150,
+   "parent": 93,
+   "family": 45,
+   "generation": 2,
+   "born": 1812,
+   "died": 3612,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 2.00803
+  },
+  {
+   "id": 151,
+   "parent": 99,
+   "family": 54,
+   "generation": 2,
+   "born": 1816,
+   "died": 3616,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8885,
+    "sense": 0.4325,
+    "size": 0.4197,
+    "diet": 0.3684
+   },
+   "angle": 5.42815
+  },
+  {
+   "id": 152,
+   "parent": 137,
+   "family": 2,
+   "generation": 2,
+   "born": 1820,
+   "died": 3620,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.4396,
+    "sense": 0.2686,
+    "size": 0.1709,
+    "diet": 0.4036
+   },
+   "angle": 0.10364
+  },
+  {
+   "id": 153,
+   "parent": 106,
+   "family": 56,
+   "generation": 2,
+   "born": 1838,
+   "died": 3638,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7182,
+    "sense": 0.5929,
+    "size": 0.1986,
+    "diet": 0.6397
+   },
+   "angle": 5.62248
+  },
+  {
+   "id": 154,
+   "parent": 139,
+   "family": 45,
+   "generation": 4,
+   "born": 1845,
+   "died": 3497,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.782,
+    "sense": 0.941,
+    "size": 0.0662,
+    "diet": 0.1204
+   },
+   "angle": 1.59347
+  },
+  {
+   "id": 155,
+   "parent": 117,
+   "family": 2,
+   "generation": 2,
+   "born": 1885,
+   "died": 3685,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.4396,
+    "sense": 0.2686,
+    "size": 0.1709,
+    "diet": 0.4036
+   },
+   "angle": 0.06478
+  },
+  {
+   "id": 156,
+   "parent": 120,
+   "family": 45,
+   "generation": 3,
+   "born": 1889,
+   "died": 3689,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.9399,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.80075
+  },
+  {
+   "id": 157,
+   "parent": 145,
+   "family": 49,
+   "generation": 3,
+   "born": 1946,
+   "died": 3746,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.5464,
+    "diet": 0.6348
+   },
+   "angle": 2.29952
+  },
+  {
+   "id": 158,
+   "parent": 150,
+   "family": 45,
+   "generation": 3,
+   "born": 1958,
+   "died": 3396,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.8159,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.91734
+  },
+  {
+   "id": 159,
+   "parent": 136,
+   "family": 16,
+   "generation": 3,
+   "born": 1968,
+   "died": 3768,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.9442,
+    "size": 0.1668,
+    "diet": 0.6038
+   },
+   "angle": 0.5765
+  },
+  {
+   "id": 160,
+   "parent": 140,
+   "family": 45,
+   "generation": 3,
+   "born": 1985,
+   "died": 2366,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.9148,
+    "size": 0.1711,
+    "diet": 0.1511
+   },
+   "angle": 1.88496
+  },
+  {
+   "id": 161,
+   "parent": 147,
+   "family": 60,
+   "generation": 3,
+   "born": 1999,
+   "died": 3799,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.6781,
+    "sense": 0.2714,
+    "size": 0.1939,
+    "diet": 0.4371
+   },
+   "angle": 5.92692
+  },
+  {
+   "id": 162,
+   "parent": 152,
+   "family": 2,
+   "generation": 3,
+   "born": 2082,
+   "died": 3882,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.4396,
+    "sense": 0.4479,
+    "size": 0.1709,
+    "diet": 0.4036
+   },
+   "angle": 0.11012
+  },
+  {
+   "id": 163,
+   "parent": 134,
+   "family": 60,
+   "generation": 2,
+   "born": 2090,
+   "died": 3386,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1036,
+    "diet": 0.6316
+   },
+   "angle": 6.01113
+  },
+  {
+   "id": 164,
+   "parent": 139,
+   "family": 45,
+   "generation": 4,
+   "born": 2090,
+   "died": 3890,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.972,
+    "size": 0.1711,
+    "diet": 0.2116
+   },
+   "angle": 1.65177
+  },
+  {
+   "id": 165,
+   "parent": 128,
+   "family": 16,
+   "generation": 2,
+   "born": 2110,
+   "died": 3910,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.9442,
+    "size": 0.0039,
+    "diet": 0.6038
+   },
+   "angle": 0.69309
+  },
+  {
+   "id": 166,
+   "parent": 154,
+   "family": 45,
+   "generation": 5,
+   "born": 2128,
+   "died": 2517,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.782,
+    "sense": 0.941,
+    "size": 0.0662,
+    "diet": 0.1204
+   },
+   "angle": 1.58699
+  },
+  {
+   "id": 167,
+   "parent": 136,
+   "family": 16,
+   "generation": 3,
+   "born": 2134,
+   "died": 2624,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8849,
+    "sense": 0.7738,
+    "size": 0.0039,
+    "diet": 0.6038
+   },
+   "angle": 0.65423
+  },
+  {
+   "id": 168,
+   "parent": 134,
+   "family": 60,
+   "generation": 2,
+   "born": 2183,
+   "died": 3983,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7184,
+    "sense": 0.2714,
+    "size": 0.1036,
+    "diet": 0.6316
+   },
+   "angle": 6.06943
+  },
+  {
+   "id": 169,
+   "parent": 150,
+   "family": 45,
+   "generation": 3,
+   "born": 2200,
+   "died": 4000,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.99507
+  },
+  {
+   "id": 170,
+   "parent": 130,
+   "family": 52,
+   "generation": 2,
+   "born": 2228,
+   "died": 3795,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.4986
+   },
+   "angle": 4.84518
+  },
+  {
+   "id": 171,
+   "parent": 143,
+   "family": 58,
+   "generation": 2,
+   "born": 2262,
+   "died": 3826,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.5761,
+    "sense": 0.8456,
+    "size": 0.0296,
+    "diet": 0.533
+   },
+   "angle": 5.77794
+  },
+  {
+   "id": 172,
+   "parent": 131,
+   "family": 19,
+   "generation": 2,
+   "born": 2273,
+   "died": 4073,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7436,
+    "sense": 0.2391,
+    "size": 0.4845,
+    "diet": 0.052
+   },
+   "angle": 0.80969
+  },
+  {
+   "id": 173,
+   "parent": 134,
+   "family": 60,
+   "generation": 2,
+   "born": 2353,
+   "died": 4153,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1036,
+    "diet": 0.4526
+   },
+   "angle": 6.12773
+  },
+  {
+   "id": 174,
+   "parent": 151,
+   "family": 54,
+   "generation": 3,
+   "born": 2359,
+   "died": 4159,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8885,
+    "sense": 0.4325,
+    "size": 0.4197,
+    "diet": 0.3684
+   },
+   "angle": 5.4152
+  },
+  {
+   "id": 175,
+   "parent": 147,
+   "family": 60,
+   "generation": 3,
+   "born": 2374,
+   "died": 3379,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1939,
+    "diet": 0.5435
+   },
+   "angle": 5.95283
+  },
+  {
+   "id": 176,
+   "parent": 153,
+   "family": 56,
+   "generation": 3,
+   "born": 2379,
+   "died": 3918,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7182,
+    "sense": 0.5488,
+    "size": 0.1986,
+    "diet": 0.7958
+   },
+   "angle": 5.55123
+  },
+  {
+   "id": 177,
+   "parent": 163,
+   "family": 60,
+   "generation": 3,
+   "born": 2386,
+   "died": 4186,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.1004,
+    "size": 0.1036,
+    "diet": 0.6316
+   },
+   "angle": 5.97874
+  },
+  {
+   "id": 178,
+   "parent": 159,
+   "family": 16,
+   "generation": 4,
+   "born": 2395,
+   "died": 3502,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.9442,
+    "size": 0.1668,
+    "diet": 0.6038
+   },
+   "angle": 0.56354
+  },
+  {
+   "id": 179,
+   "parent": 145,
+   "family": 49,
+   "generation": 3,
+   "born": 2397,
+   "died": 4197,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.4007,
+    "diet": 0.6348
+   },
+   "angle": 2.44202
+  },
+  {
+   "id": 180,
+   "parent": 156,
+   "family": 45,
+   "generation": 4,
+   "born": 2439,
+   "died": 3945,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.9399,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.78132
+  },
+  {
+   "id": 181,
+   "parent": 173,
+   "family": 60,
+   "generation": 3,
+   "born": 2443,
+   "died": 3206,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1036,
+    "diet": 0.4526
+   },
+   "angle": 6.09534
+  },
+  {
+   "id": 182,
+   "parent": 163,
+   "family": 60,
+   "generation": 3,
+   "born": 2449,
+   "died": 4249,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1036,
+    "diet": 0.6316
+   },
+   "angle": 6.01761
+  },
+  {
+   "id": 183,
+   "parent": 157,
+   "family": 49,
+   "generation": 4,
+   "born": 2472,
+   "died": 3856,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8587,
+    "sense": 0.9589,
+    "size": 0.5464,
+    "diet": 0.6348
+   },
+   "angle": 2.29952
+  },
+  {
+   "id": 184,
+   "parent": 146,
+   "family": 45,
+   "generation": 4,
+   "born": 2474,
+   "died": 3708,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.972,
+    "size": 0,
+    "diet": 0.1068
+   },
+   "angle": 1.71654
+  },
+  {
+   "id": 185,
+   "parent": 153,
+   "family": 56,
+   "generation": 3,
+   "born": 2518,
+   "died": 3747,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7182,
+    "sense": 0.5929,
+    "size": 0.1986,
+    "diet": 0.6397
+   },
+   "angle": 5.56418
+  },
+  {
+   "id": 186,
+   "parent": 172,
+   "family": 19,
+   "generation": 3,
+   "born": 2521,
+   "died": 3238,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7436,
+    "sense": 0.2391,
+    "size": 0.4845,
+    "diet": 0.052
+   },
+   "angle": 0.80969
+  },
+  {
+   "id": 187,
+   "parent": 178,
+   "family": 16,
+   "generation": 5,
+   "born": 2536,
+   "died": 4336,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.8159,
+    "size": 0.1668,
+    "diet": 0.6038
+   },
+   "angle": 0.56354
+  },
+  {
+   "id": 188,
+   "parent": 163,
+   "family": 60,
+   "generation": 3,
+   "born": 2564,
+   "died": 4364,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.2511,
+    "diet": 0.6316
+   },
+   "angle": 6.05647
+  },
+  {
+   "id": 189,
+   "parent": 149,
+   "family": 10,
+   "generation": 3,
+   "born": 2589,
+   "died": 4389,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.3924,
+    "sense": 0.5667,
+    "size": 0.1149,
+    "diet": 0.2328
+   },
+   "angle": 0.29797
+  },
+  {
+   "id": 190,
+   "parent": 155,
+   "family": 2,
+   "generation": 3,
+   "born": 2591,
+   "died": 4391,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.5139,
+    "sense": 0.3204,
+    "size": 0.1709,
+    "diet": 0.4036
+   },
+   "angle": 0.07125
+  },
+  {
+   "id": 191,
+   "parent": 153,
+   "family": 56,
+   "generation": 3,
+   "born": 2596,
+   "died": 4396,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7182,
+    "sense": 0.5929,
+    "size": 0.1986,
+    "diet": 0.6397
+   },
+   "angle": 5.64191
+  },
+  {
+   "id": 192,
+   "parent": 154,
+   "family": 45,
+   "generation": 5,
+   "born": 2617,
+   "died": 3463,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.782,
+    "sense": 0.941,
+    "size": 0.0662,
+    "diet": 0.1204
+   },
+   "angle": 1.59995
+  },
+  {
+   "id": 193,
+   "parent": 143,
+   "family": 58,
+   "generation": 2,
+   "born": 2618,
+   "died": 4418,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.5761,
+    "sense": 0.8456,
+    "size": 0.0296,
+    "diet": 0.5527
+   },
+   "angle": 5.80385
+  },
+  {
+   "id": 194,
+   "parent": 169,
+   "family": 45,
+   "generation": 4,
+   "born": 2626,
+   "died": 4426,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7716,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.95621
+  },
+  {
+   "id": 195,
+   "parent": 145,
+   "family": 49,
+   "generation": 3,
+   "born": 2644,
+   "died": 4444,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.5464,
+    "diet": 0.5979
+   },
+   "angle": 3.36183
+  },
+  {
+   "id": 196,
+   "parent": 179,
+   "family": 49,
+   "generation": 4,
+   "born": 2672,
+   "died": 4031,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.2468,
+    "diet": 0.6348
+   },
+   "angle": 2.33838
+  },
+  {
+   "id": 197,
+   "parent": 151,
+   "family": 54,
+   "generation": 3,
+   "born": 2724,
+   "died": 3194,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8885,
+    "sense": 0.4773,
+    "size": 0.4197,
+    "diet": 0.3684
+   },
+   "angle": 5.43463
+  },
+  {
+   "id": 198,
+   "parent": 164,
+   "family": 45,
+   "generation": 5,
+   "born": 2730,
+   "died": 3670,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.972,
+    "size": 0.1711,
+    "diet": 0.2116
+   },
+   "angle": 1.63881
+  },
+  {
+   "id": 199,
+   "parent": 154,
+   "family": 45,
+   "generation": 5,
+   "born": 2747,
+   "died": 4547,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.782,
+    "sense": 1,
+    "size": 0.0662,
+    "diet": 0.1204
+   },
+   "angle": 1.6129
+  },
+  {
+   "id": 200,
+   "parent": 187,
+   "family": 16,
+   "generation": 6,
+   "born": 2765,
+   "died": 3085,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9899,
+    "sense": 0.8159,
+    "size": 0.1668,
+    "diet": 0.6038
+   },
+   "angle": 0.55059
+  },
+  {
+   "id": 201,
+   "parent": 143,
+   "family": 58,
+   "generation": 2,
+   "born": 2777,
+   "died": 4147,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.5761,
+    "sense": 0.8456,
+    "size": 0.0296,
+    "diet": 0.533
+   },
+   "angle": 5.82328
+  },
+  {
+   "id": 202,
+   "parent": 184,
+   "family": 45,
+   "generation": 5,
+   "born": 2800,
+   "died": 4600,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9632,
+    "sense": 0.972,
+    "size": 0,
+    "diet": 0.0174
+   },
+   "angle": 1.72302
+  },
+  {
+   "id": 203,
+   "parent": 171,
+   "family": 58,
+   "generation": 3,
+   "born": 2909,
+   "died": 4709,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.5761,
+    "sense": 0.8456,
+    "size": 0.0296,
+    "diet": 0.533
+   },
+   "angle": 5.78442
+  },
+  {
+   "id": 204,
+   "parent": 178,
+   "family": 16,
+   "generation": 5,
+   "born": 2918,
+   "died": 3414,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.9442,
+    "size": 0.1668,
+    "diet": 0.6038
+   },
+   "angle": 0.60241
+  },
+  {
+   "id": 205,
+   "parent": 158,
+   "family": 45,
+   "generation": 4,
+   "born": 2921,
+   "died": 4632,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.8159,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.92382
+  },
+  {
+   "id": 206,
+   "parent": 174,
+   "family": 54,
+   "generation": 4,
+   "born": 2955,
+   "died": 4755,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8885,
+    "sense": 0.4325,
+    "size": 0.4197,
+    "diet": 0.3684
+   },
+   "angle": 5.42168
+  },
+  {
+   "id": 207,
+   "parent": 169,
+   "family": 45,
+   "generation": 4,
+   "born": 2987,
+   "died": 3633,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.9569,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.97564
+  },
+  {
+   "id": 208,
+   "parent": 157,
+   "family": 49,
+   "generation": 4,
+   "born": 3000,
+   "died": 3359,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.5464,
+    "diet": 0.6348
+   },
+   "angle": 2.31247
+  },
+  {
+   "id": 209,
+   "parent": 193,
+   "family": 58,
+   "generation": 3,
+   "born": 3021,
+   "died": 3857,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.5761,
+    "sense": 0.8456,
+    "size": 0,
+    "diet": 0.5527
+   },
+   "angle": 5.81033
+  },
+  {
+   "id": 210,
+   "parent": 156,
+   "family": 45,
+   "generation": 4,
+   "born": 3106,
+   "died": 4906,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.9399,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.83961
+  },
+  {
+   "id": 211,
+   "parent": 150,
+   "family": 45,
+   "generation": 3,
+   "born": 3115,
+   "died": 4915,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 2.09224
+  },
+  {
+   "id": 212,
+   "parent": 145,
+   "family": 49,
+   "generation": 3,
+   "born": 3176,
+   "died": 4542,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9843,
+    "sense": 0.9386,
+    "size": 0.5464,
+    "diet": 0.6348
+   },
+   "angle": 4.18447
+  },
+  {
+   "id": 213,
+   "parent": 165,
+   "family": 16,
+   "generation": 3,
+   "born": 3180,
+   "died": 4980,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.9442,
+    "size": 0.0039,
+    "diet": 0.6038
+   },
+   "angle": 0.69957
+  },
+  {
+   "id": 214,
+   "parent": 179,
+   "family": 49,
+   "generation": 4,
+   "born": 3200,
+   "died": 5000,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9634,
+    "sense": 0.9386,
+    "size": 0.4007,
+    "diet": 0.6348
+   },
+   "angle": 2.4485
+  },
+  {
+   "id": 215,
+   "parent": 182,
+   "family": 60,
+   "generation": 4,
+   "born": 3228,
+   "died": 4573,
+   "cause": "eaten",
+   "by": 259,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1036,
+    "diet": 0.6316
+   },
+   "angle": 6.02408
+  },
+  {
+   "id": 216,
+   "parent": 169,
+   "family": 45,
+   "generation": 4,
+   "born": 3243,
+   "died": 3589,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8674,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.9886
+  },
+  {
+   "id": 217,
+   "parent": 170,
+   "family": 52,
+   "generation": 3,
+   "born": 3270,
+   "died": 5070,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.5147
+   },
+   "angle": 4.85166
+  },
+  {
+   "id": 218,
+   "parent": 151,
+   "family": 54,
+   "generation": 3,
+   "born": 3289,
+   "died": 4182,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8885,
+    "sense": 0.603,
+    "size": 0.4197,
+    "diet": 0.3684
+   },
+   "angle": 5.45406
+  },
+  {
+   "id": 219,
+   "parent": 161,
+   "family": 60,
+   "generation": 4,
+   "born": 3302,
+   "died": 5102,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.6781,
+    "sense": 0.2714,
+    "size": 0.1939,
+    "diet": 0.4371
+   },
+   "angle": 5.9334
+  },
+  {
+   "id": 220,
+   "parent": 159,
+   "family": 16,
+   "generation": 4,
+   "born": 3325,
+   "died": 5125,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.9442,
+    "size": 0.1668,
+    "diet": 0.6038
+   },
+   "angle": 0.62832
+  },
+  {
+   "id": 221,
+   "parent": 195,
+   "family": 49,
+   "generation": 4,
+   "born": 3403,
+   "died": 5203,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.555,
+    "diet": 0.5979
+   },
+   "angle": 3.35535
+  },
+  {
+   "id": 222,
+   "parent": 187,
+   "family": 16,
+   "generation": 6,
+   "born": 3425,
+   "died": 5225,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.8159,
+    "size": 0.2013,
+    "diet": 0.678
+   },
+   "angle": 0.5765
+  },
+  {
+   "id": 223,
+   "parent": 172,
+   "family": 19,
+   "generation": 3,
+   "born": 3458,
+   "died": 5258,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7436,
+    "sense": 0.2391,
+    "size": 0.4845,
+    "diet": 0.052
+   },
+   "angle": 0.82264
+  },
+  {
+   "id": 224,
+   "parent": 180,
+   "family": 45,
+   "generation": 5,
+   "born": 3492,
+   "died": 5020,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.9399,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.78779
+  },
+  {
+   "id": 225,
+   "parent": 191,
+   "family": 56,
+   "generation": 4,
+   "born": 3527,
+   "died": 4357,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7182,
+    "sense": 0.5929,
+    "size": 0.1986,
+    "diet": 0.6397
+   },
+   "angle": 5.59009
+  },
+  {
+   "id": 226,
+   "parent": 164,
+   "family": 45,
+   "generation": 5,
+   "born": 3544,
+   "died": 4408,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.972,
+    "size": 0.1711,
+    "diet": 0.2116
+   },
+   "angle": 1.65824
+  },
+  {
+   "id": 227,
+   "parent": 217,
+   "family": 52,
+   "generation": 4,
+   "born": 3599,
+   "died": 5399,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.5147
+   },
+   "angle": 4.7804
+  },
+  {
+   "id": 228,
+   "parent": 173,
+   "family": 60,
+   "generation": 3,
+   "born": 3626,
+   "died": 5426,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1036,
+    "diet": 0.5619
+   },
+   "angle": 6.11477
+  },
+  {
+   "id": 229,
+   "parent": 164,
+   "family": 45,
+   "generation": 5,
+   "born": 3697,
+   "died": 4344,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.972,
+    "size": 0.1711,
+    "diet": 0.2116
+   },
+   "angle": 1.67768
+  },
+  {
+   "id": 230,
+   "parent": 226,
+   "family": 45,
+   "generation": 6,
+   "born": 3727,
+   "died": 4902,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.972,
+    "size": 0.1711,
+    "diet": 0.2116
+   },
+   "angle": 1.66472
+  },
+  {
+   "id": 231,
+   "parent": 211,
+   "family": 45,
+   "generation": 4,
+   "born": 3766,
+   "died": 5541,
+   "cause": "eaten",
+   "by": 293,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 2.09224
+  },
+  {
+   "id": 232,
+   "parent": 221,
+   "family": 49,
+   "generation": 5,
+   "born": 3773,
+   "died": 5573,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.555,
+    "diet": 0.5979
+   },
+   "angle": 2.79828
+  },
+  {
+   "id": 233,
+   "parent": 173,
+   "family": 60,
+   "generation": 3,
+   "born": 3793,
+   "died": 5593,
+   "cause": "eaten",
+   "by": 293,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1512,
+    "diet": 0.3641
+   },
+   "angle": 6.15364
+  },
+  {
+   "id": 234,
+   "parent": 218,
+   "family": 54,
+   "generation": 4,
+   "born": 3835,
+   "died": 4281,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8885,
+    "sense": 0.603,
+    "size": 0.4197,
+    "diet": 0.3684
+   },
+   "angle": 5.46054
+  },
+  {
+   "id": 235,
+   "parent": 195,
+   "family": 49,
+   "generation": 4,
+   "born": 3902,
+   "died": 4620,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.8174,
+    "size": 0.5464,
+    "diet": 0.5979
+   },
+   "angle": 4.13913
+  },
+  {
+   "id": 236,
+   "parent": 212,
+   "family": 49,
+   "generation": 4,
+   "born": 3925,
+   "died": 5725,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9843,
+    "sense": 0.9386,
+    "size": 0.5464,
+    "diet": 0.6786
+   },
+   "angle": 4.19095
+  },
+  {
+   "id": 237,
+   "parent": 169,
+   "family": 45,
+   "generation": 4,
+   "born": 3929,
+   "died": 4788,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 2.02746
+  },
+  {
+   "id": 238,
+   "parent": 227,
+   "family": 52,
+   "generation": 5,
+   "born": 4021,
+   "died": 5728,
+   "cause": "eaten",
+   "by": 303,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.5147
+   },
+   "angle": 4.39823
+  },
+  {
+   "id": 239,
+   "parent": 213,
+   "family": 16,
+   "generation": 4,
+   "born": 4053,
+   "died": 4386,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.9442,
+    "size": 0.0039,
+    "diet": 0.6038
+   },
+   "angle": 0.70605
+  },
+  {
+   "id": 240,
+   "parent": 220,
+   "family": 16,
+   "generation": 5,
+   "born": 4055,
+   "died": 5389,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.9442,
+    "size": 0.1668,
+    "diet": 0.6038
+   },
+   "angle": 0.6348
+  },
+  {
+   "id": 241,
+   "parent": 179,
+   "family": 49,
+   "generation": 4,
+   "born": 4077,
+   "died": 4693,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.4966,
+    "diet": 0.6348
+   },
+   "angle": 2.55862
+  },
+  {
+   "id": 242,
+   "parent": 237,
+   "family": 45,
+   "generation": 5,
+   "born": 4173,
+   "died": 5106,
+   "cause": "eaten",
+   "by": 259,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 2.02746
+  },
+  {
+   "id": 243,
+   "parent": 191,
+   "family": 56,
+   "generation": 4,
+   "born": 4182,
+   "died": 5686,
+   "cause": "eaten",
+   "by": 302,
+   "dna": {
+    "speed": 0.7182,
+    "sense": 0.5929,
+    "size": 0.1986,
+    "diet": 0.6397
+   },
+   "angle": 5.65487
+  },
+  {
+   "id": 244,
+   "parent": 217,
+   "family": 52,
+   "generation": 4,
+   "born": 4197,
+   "died": 4524,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2057,
+    "diet": 0.5147
+   },
+   "angle": 5.18849
+  },
+  {
+   "id": 245,
+   "parent": 189,
+   "family": 10,
+   "generation": 4,
+   "born": 4210,
+   "died": 6010,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.3924,
+    "sense": 0.5667,
+    "size": 0.1149,
+    "diet": 0.2328
+   },
+   "angle": 0.30444
+  },
+  {
+   "id": 246,
+   "parent": 227,
+   "family": 52,
+   "generation": 5,
+   "born": 4218,
+   "died": 5783,
+   "cause": "eaten",
+   "by": 308,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.5147
+   },
+   "angle": 4.5796
+  },
+  {
+   "id": 247,
+   "parent": 211,
+   "family": 45,
+   "generation": 4,
+   "born": 4260,
+   "died": 5533,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 2.11815
+  },
+  {
+   "id": 248,
+   "parent": 221,
+   "family": 49,
+   "generation": 5,
+   "born": 4273,
+   "died": 6073,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.27114
+  },
+  {
+   "id": 249,
+   "parent": 194,
+   "family": 45,
+   "generation": 5,
+   "born": 4288,
+   "died": 5565,
+   "cause": "eaten",
+   "by": 293,
+   "dna": {
+    "speed": 0.7716,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.96269
+  },
+  {
+   "id": 250,
+   "parent": 237,
+   "family": 45,
+   "generation": 5,
+   "born": 4343,
+   "died": 4865,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7069,
+    "sense": 0.9032,
+    "size": 0.1711,
+    "diet": 0.1455
+   },
+   "angle": 2.05337
+  },
+  {
+   "id": 251,
+   "parent": 219,
+   "family": 60,
+   "generation": 5,
+   "born": 4409,
+   "died": 5593,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.6781,
+    "sense": 0.1747,
+    "size": 0.1939,
+    "diet": 0.4371
+   },
+   "angle": 5.93988
+  },
+  {
+   "id": 252,
+   "parent": 224,
+   "family": 45,
+   "generation": 6,
+   "born": 4409,
+   "died": 5113,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.9399,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.78779
+  },
+  {
+   "id": 253,
+   "parent": 195,
+   "family": 49,
+   "generation": 4,
+   "born": 4420,
+   "died": 5113,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.5464,
+    "diet": 0.5979
+   },
+   "angle": 4.15208
+  },
+  {
+   "id": 254,
+   "parent": 221,
+   "family": 49,
+   "generation": 5,
+   "born": 4433,
+   "died": 5973,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.6435,
+    "diet": 0.4475
+   },
+   "angle": 3.81525
+  },
+  {
+   "id": 255,
+   "parent": 246,
+   "family": 52,
+   "generation": 6,
+   "born": 4473,
+   "died": 6273,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.5147
+   },
+   "angle": 4.58608
+  },
+  {
+   "id": 256,
+   "parent": 222,
+   "family": 16,
+   "generation": 7,
+   "born": 4489,
+   "died": 5473,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.8159,
+    "size": 0.2013,
+    "diet": 0.678
+   },
+   "angle": 0.58298
+  },
+  {
+   "id": 257,
+   "parent": 242,
+   "family": 45,
+   "generation": 6,
+   "born": 4494,
+   "died": 6294,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 2.03394
+  },
+  {
+   "id": 258,
+   "parent": 236,
+   "family": 49,
+   "generation": 5,
+   "born": 4520,
+   "died": 5782,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9843,
+    "sense": 0.9386,
+    "size": 0.5464,
+    "diet": 0.6786
+   },
+   "angle": 4.19095
+  },
+  {
+   "id": 259,
+   "parent": 243,
+   "family": 56,
+   "generation": 5,
+   "born": 4528,
+   "died": 5916,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7182,
+    "sense": 0.5929,
+    "size": 0.3517,
+    "diet": 0.8093
+   },
+   "angle": 5.616
+  },
+  {
+   "id": 260,
+   "parent": 202,
+   "family": 45,
+   "generation": 6,
+   "born": 4543,
+   "died": 4993,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9632,
+    "sense": 0.972,
+    "size": 0,
+    "diet": 0.0174
+   },
+   "angle": 1.7295
+  },
+  {
+   "id": 261,
+   "parent": 215,
+   "family": 60,
+   "generation": 5,
+   "born": 4547,
+   "died": 6347,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1036,
+    "diet": 0.6316
+   },
+   "angle": 6.03056
+  },
+  {
+   "id": 262,
+   "parent": 224,
+   "family": 45,
+   "generation": 6,
+   "born": 4568,
+   "died": 5020,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.9399,
+    "size": 0.1711,
+    "diet": 0.0403
+   },
+   "angle": 1.80723
+  },
+  {
+   "id": 263,
+   "parent": 243,
+   "family": 56,
+   "generation": 5,
+   "born": 4670,
+   "died": 6470,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.7182,
+    "sense": 0.5929,
+    "size": 0.1986,
+    "diet": 0.6397
+   },
+   "angle": 5.66134
+  },
+  {
+   "id": 264,
+   "parent": 232,
+   "family": 49,
+   "generation": 6,
+   "born": 4672,
+   "died": 6472,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.805,
+    "size": 0.555,
+    "diet": 0.5979
+   },
+   "angle": 2.74646
+  },
+  {
+   "id": 265,
+   "parent": 233,
+   "family": 60,
+   "generation": 4,
+   "born": 4686,
+   "died": 6048,
+   "cause": "eaten",
+   "by": 302,
+   "dna": {
+    "speed": 0.7356,
+    "sense": 0.2788,
+    "size": 0.1512,
+    "diet": 0.2076
+   },
+   "angle": 6.15364
+  },
+  {
+   "id": 266,
+   "parent": 214,
+   "family": 49,
+   "generation": 5,
+   "born": 4696,
+   "died": 6496,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9634,
+    "sense": 0.9386,
+    "size": 0.4007,
+    "diet": 0.6348
+   },
+   "angle": 2.45498
+  },
+  {
+   "id": 267,
+   "parent": 221,
+   "family": 49,
+   "generation": 5,
+   "born": 4699,
+   "died": 6202,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.555,
+    "diet": 0.5979
+   },
+   "angle": 4.10026
+  },
+  {
+   "id": 268,
+   "parent": 221,
+   "family": 49,
+   "generation": 5,
+   "born": 4746,
+   "died": 5539,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.555,
+    "diet": 0.5979
+   },
+   "angle": 4.1197
+  },
+  {
+   "id": 269,
+   "parent": 252,
+   "family": 45,
+   "generation": 7,
+   "born": 4754,
+   "died": 5033,
+   "cause": "eaten",
+   "by": 259,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.9399,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 1.79427
+  },
+  {
+   "id": 270,
+   "parent": 210,
+   "family": 45,
+   "generation": 5,
+   "born": 4758,
+   "died": 5435,
+   "cause": "eaten",
+   "by": 259,
+   "dna": {
+    "speed": 0.8714,
+    "sense": 0.9399,
+    "size": 0.0276,
+    "diet": 0
+   },
+   "angle": 1.84609
+  },
+  {
+   "id": 271,
+   "parent": 231,
+   "family": 45,
+   "generation": 5,
+   "born": 4796,
+   "died": 5748,
+   "cause": "eaten",
+   "by": 303,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 2.09224
+  },
+  {
+   "id": 272,
+   "parent": 228,
+   "family": 60,
+   "generation": 4,
+   "born": 4811,
+   "died": 5738,
+   "cause": "eaten",
+   "by": 308,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1036,
+    "diet": 0.5619
+   },
+   "angle": 6.12125
+  },
+  {
+   "id": 273,
+   "parent": 254,
+   "family": 49,
+   "generation": 6,
+   "born": 4857,
+   "died": 5617,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.6435,
+    "diet": 0.4475
+   },
+   "angle": 3.55615
+  },
+  {
+   "id": 274,
+   "parent": 248,
+   "family": 49,
+   "generation": 6,
+   "born": 4860,
+   "died": 6660,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.20637
+  },
+  {
+   "id": 275,
+   "parent": 255,
+   "family": 52,
+   "generation": 7,
+   "born": 4863,
+   "died": 5792,
+   "cause": "eaten",
+   "by": 302,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.2398,
+    "diet": 0.3887
+   },
+   "angle": 4.55369
+  },
+  {
+   "id": 276,
+   "parent": 217,
+   "family": 52,
+   "generation": 4,
+   "born": 4898,
+   "died": 5654,
+   "cause": "eaten",
+   "by": 303,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5182,
+    "size": 0.2398,
+    "diet": 0.5147
+   },
+   "angle": 5.26622
+  },
+  {
+   "id": 277,
+   "parent": 231,
+   "family": 45,
+   "generation": 5,
+   "born": 4963,
+   "died": 5308,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 2.10519
+  },
+  {
+   "id": 278,
+   "parent": 275,
+   "family": 52,
+   "generation": 8,
+   "born": 4981,
+   "died": 6781,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.3138,
+    "diet": 0.3887
+   },
+   "angle": 4.45653
+  },
+  {
+   "id": 279,
+   "parent": 240,
+   "family": 16,
+   "generation": 6,
+   "born": 4988,
+   "died": 5389,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.9442,
+    "size": 0.1668,
+    "diet": 0.6038
+   },
+   "angle": 0.64127
+  },
+  {
+   "id": 280,
+   "parent": 227,
+   "family": 52,
+   "generation": 5,
+   "born": 5052,
+   "died": 6852,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.5155
+   },
+   "angle": 4.96177
+  },
+  {
+   "id": 281,
+   "parent": 268,
+   "family": 49,
+   "generation": 6,
+   "born": 5083,
+   "died": 6883,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9032,
+    "sense": 0.9386,
+    "size": 0.555,
+    "diet": 0.5979
+   },
+   "angle": 4.12617
+  },
+  {
+   "id": 282,
+   "parent": 256,
+   "family": 16,
+   "generation": 8,
+   "born": 5148,
+   "died": 6599,
+   "cause": "eaten",
+   "by": 337,
+   "dna": {
+    "speed": 0.9932,
+    "sense": 0.8159,
+    "size": 0.3572,
+    "diet": 0.678
+   },
+   "angle": 0.58945
+  },
+  {
+   "id": 283,
+   "parent": 275,
+   "family": 52,
+   "generation": 8,
+   "born": 5201,
+   "died": 6241,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.2398,
+    "diet": 0.459
+   },
+   "angle": 4.56664
+  },
+  {
+   "id": 284,
+   "parent": 264,
+   "family": 49,
+   "generation": 7,
+   "born": 5208,
+   "died": 7008,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.8213,
+    "size": 0.4157,
+    "diet": 0.5979
+   },
+   "angle": 2.65578
+  },
+  {
+   "id": 285,
+   "parent": 263,
+   "family": 56,
+   "generation": 6,
+   "born": 5220,
+   "died": 5680,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.7182,
+    "sense": 0.5934,
+    "size": 0.1986,
+    "diet": 0.6397
+   },
+   "angle": 5.64191
+  },
+  {
+   "id": 286,
+   "parent": 248,
+   "family": 49,
+   "generation": 6,
+   "born": 5251,
+   "died": 5848,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.40069
+  },
+  {
+   "id": 287,
+   "parent": 270,
+   "family": 45,
+   "generation": 6,
+   "born": 5257,
+   "died": 7057,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8714,
+    "sense": 1,
+    "size": 0.0276,
+    "diet": 0
+   },
+   "angle": 1.85257
+  },
+  {
+   "id": 288,
+   "parent": 227,
+   "family": 52,
+   "generation": 5,
+   "born": 5286,
+   "died": 7086,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.5147
+   },
+   "angle": 5.17553
+  },
+  {
+   "id": 289,
+   "parent": 275,
+   "family": 52,
+   "generation": 8,
+   "born": 5316,
+   "died": 5755,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.2398,
+    "diet": 0.3887
+   },
+   "angle": 4.67029
+  },
+  {
+   "id": 290,
+   "parent": 276,
+   "family": 52,
+   "generation": 5,
+   "born": 5364,
+   "died": 5937,
+   "cause": "eaten",
+   "by": 308,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5182,
+    "size": 0.1822,
+    "diet": 0.5147
+   },
+   "angle": 5.27269
+  },
+  {
+   "id": 291,
+   "parent": 254,
+   "family": 49,
+   "generation": 6,
+   "born": 5388,
+   "died": 7188,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.6435,
+    "diet": 0.4475
+   },
+   "angle": 3.82821
+  },
+  {
+   "id": 292,
+   "parent": 236,
+   "family": 49,
+   "generation": 5,
+   "born": 5415,
+   "died": 6651,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9843,
+    "sense": 0.7753,
+    "size": 0.5464,
+    "diet": 0.6786
+   },
+   "angle": 4.2039
+  },
+  {
+   "id": 293,
+   "parent": 266,
+   "family": 49,
+   "generation": 6,
+   "born": 5426,
+   "died": 6230,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9634,
+    "sense": 0.9386,
+    "size": 0.4007,
+    "diet": 0.7788
+   },
+   "angle": 2.46145
+  },
+  {
+   "id": 294,
+   "parent": 232,
+   "family": 49,
+   "generation": 6,
+   "born": 5427,
+   "died": 6037,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.555,
+    "diet": 0.5979
+   },
+   "angle": 2.89545
+  },
+  {
+   "id": 295,
+   "parent": 255,
+   "family": 52,
+   "generation": 7,
+   "born": 5461,
+   "died": 7261,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8494,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.3545
+   },
+   "angle": 4.71563
+  },
+  {
+   "id": 296,
+   "parent": 280,
+   "family": 52,
+   "generation": 6,
+   "born": 5464,
+   "died": 5595,
+   "cause": "eaten",
+   "by": 302,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.6641
+   },
+   "angle": 4.77393
+  },
+  {
+   "id": 297,
+   "parent": 243,
+   "family": 56,
+   "generation": 5,
+   "born": 5470,
+   "died": 5704,
+   "cause": "eaten",
+   "by": 293,
+   "dna": {
+    "speed": 0.7182,
+    "sense": 0.5929,
+    "size": 0.1986,
+    "diet": 0.6397
+   },
+   "angle": 5.70669
+  },
+  {
+   "id": 298,
+   "parent": 290,
+   "family": 52,
+   "generation": 6,
+   "born": 5523,
+   "died": 7323,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5182,
+    "size": 0.3162,
+    "diet": 0.5147
+   },
+   "angle": 5.27269
+  },
+  {
+   "id": 299,
+   "parent": 232,
+   "family": 49,
+   "generation": 6,
+   "born": 5541,
+   "died": 7267,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.555,
+    "diet": 0.5979
+   },
+   "angle": 2.95374
+  },
+  {
+   "id": 300,
+   "parent": 233,
+   "family": 60,
+   "generation": 4,
+   "born": 5569,
+   "died": 5743,
+   "cause": "eaten",
+   "by": 293,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1512,
+    "diet": 0.3641
+   },
+   "angle": 6.17307
+  },
+  {
+   "id": 301,
+   "parent": 290,
+   "family": 52,
+   "generation": 6,
+   "born": 5581,
+   "died": 5774,
+   "cause": "eaten",
+   "by": 303,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5182,
+    "size": 0.1822,
+    "diet": 0.419
+   },
+   "angle": 5.33099
+  },
+  {
+   "id": 302,
+   "parent": 293,
+   "family": 49,
+   "generation": 7,
+   "born": 5593,
+   "died": 6049,
+   "cause": "eaten",
+   "by": 324,
+   "dna": {
+    "speed": 0.9634,
+    "sense": 1,
+    "size": 0.4412,
+    "diet": 0.7788
+   },
+   "angle": 2.46145
+  },
+  {
+   "id": 303,
+   "parent": 302,
+   "family": 49,
+   "generation": 8,
+   "born": 5595,
+   "died": 6099,
+   "cause": "eaten",
+   "by": 324,
+   "dna": {
+    "speed": 0.9634,
+    "sense": 0.9722,
+    "size": 0.4412,
+    "diet": 0.7788
+   },
+   "angle": 2.42259
+  },
+  {
+   "id": 304,
+   "parent": 248,
+   "family": 49,
+   "generation": 6,
+   "born": 5602,
+   "died": 7402,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.47195
+  },
+  {
+   "id": 305,
+   "parent": 299,
+   "family": 49,
+   "generation": 7,
+   "born": 5630,
+   "died": 6774,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.4685,
+    "diet": 0.5979
+   },
+   "angle": 2.92783
+  },
+  {
+   "id": 306,
+   "parent": 264,
+   "family": 49,
+   "generation": 7,
+   "born": 5701,
+   "died": 6387,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.805,
+    "size": 0.555,
+    "diet": 0.5979
+   },
+   "angle": 2.72055
+  },
+  {
+   "id": 307,
+   "parent": 298,
+   "family": 52,
+   "generation": 7,
+   "born": 5722,
+   "died": 6242,
+   "cause": "eaten",
+   "by": 324,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5182,
+    "size": 0.3162,
+    "diet": 0.6401
+   },
+   "angle": 5.25326
+  },
+  {
+   "id": 308,
+   "parent": 303,
+   "family": 49,
+   "generation": 9,
+   "born": 5728,
+   "died": 6097,
+   "cause": "eaten",
+   "by": 324,
+   "dna": {
+    "speed": 0.9634,
+    "sense": 0.9722,
+    "size": 0.4412,
+    "diet": 0.7788
+   },
+   "angle": 2.42259
+  },
+  {
+   "id": 309,
+   "parent": 293,
+   "family": 49,
+   "generation": 7,
+   "born": 5743,
+   "died": 6038,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9634,
+    "sense": 0.9386,
+    "size": 0.4007,
+    "diet": 0.851
+   },
+   "angle": 2.54566
+  },
+  {
+   "id": 310,
+   "parent": 303,
+   "family": 49,
+   "generation": 9,
+   "born": 5774,
+   "died": 6117,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9634,
+    "sense": 1,
+    "size": 0.4412,
+    "diet": 0.7788
+   },
+   "angle": 2.44202
+  },
+  {
+   "id": 311,
+   "parent": 283,
+   "family": 52,
+   "generation": 9,
+   "born": 5821,
+   "died": 7621,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.2398,
+    "diet": 0.459
+   },
+   "angle": 4.57312
+  },
+  {
+   "id": 312,
+   "parent": 257,
+   "family": 45,
+   "generation": 7,
+   "born": 5865,
+   "died": 6309,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8694,
+    "sense": 0.948,
+    "size": 0.1711,
+    "diet": 0.1204
+   },
+   "angle": 2.04042
+  },
+  {
+   "id": 313,
+   "parent": 291,
+   "family": 49,
+   "generation": 7,
+   "born": 5887,
+   "died": 7687,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.6435,
+    "diet": 0.4475
+   },
+   "angle": 3.67923
+  },
+  {
+   "id": 314,
+   "parent": 306,
+   "family": 49,
+   "generation": 8,
+   "born": 5934,
+   "died": 7734,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.898,
+    "sense": 0.6603,
+    "size": 0.555,
+    "diet": 0.5979
+   },
+   "angle": 2.72703
+  },
+  {
+   "id": 315,
+   "parent": 308,
+   "family": 49,
+   "generation": 10,
+   "born": 5937,
+   "died": 6097,
+   "cause": "eaten",
+   "by": 325,
+   "dna": {
+    "speed": 0.9634,
+    "sense": 0.9722,
+    "size": 0.4412,
+    "diet": 0.7788
+   },
+   "angle": 2.42907
+  },
+  {
+   "id": 316,
+   "parent": 274,
+   "family": 49,
+   "generation": 7,
+   "born": 5951,
+   "died": 6307,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9826,
+    "size": 0.7462,
+    "diet": 0.5073
+   },
+   "angle": 3.03795
+  },
+  {
+   "id": 317,
+   "parent": 280,
+   "family": 52,
+   "generation": 6,
+   "born": 5958,
+   "died": 7758,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2134,
+    "diet": 0.5155
+   },
+   "angle": 4.9553
+  },
+  {
+   "id": 318,
+   "parent": 307,
+   "family": 52,
+   "generation": 8,
+   "born": 5959,
+   "died": 6250,
+   "cause": "eaten",
+   "by": 337,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5182,
+    "size": 0.3162,
+    "diet": 0.6401
+   },
+   "angle": 5.25326
+  },
+  {
+   "id": 319,
+   "parent": 295,
+   "family": 52,
+   "generation": 8,
+   "born": 5982,
+   "died": 6832,
+   "cause": "eaten",
+   "by": 337,
+   "dna": {
+    "speed": 0.8494,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.2947
+   },
+   "angle": 4.70915
+  },
+  {
+   "id": 320,
+   "parent": 265,
+   "family": 60,
+   "generation": 5,
+   "born": 5988,
+   "died": 6047,
+   "cause": "eaten",
+   "by": 302,
+   "dna": {
+    "speed": 0.7356,
+    "sense": 0.2788,
+    "size": 0.1512,
+    "diet": 0.1387
+   },
+   "angle": 6.16011
+  },
+  {
+   "id": 321,
+   "parent": 274,
+   "family": 49,
+   "generation": 7,
+   "born": 5998,
+   "died": 7798,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8462,
+    "sense": 0.8141,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.09625
+  },
+  {
+   "id": 322,
+   "parent": 263,
+   "family": 56,
+   "generation": 6,
+   "born": 6010,
+   "died": 6666,
+   "cause": "eaten",
+   "by": 337,
+   "dna": {
+    "speed": 0.7182,
+    "sense": 0.5929,
+    "size": 0.2658,
+    "diet": 0.6397
+   },
+   "angle": 5.66134
+  },
+  {
+   "id": 323,
+   "parent": 302,
+   "family": 49,
+   "generation": 8,
+   "born": 6047,
+   "died": 6050,
+   "cause": "eaten",
+   "by": 324,
+   "dna": {
+    "speed": 0.9634,
+    "sense": 1,
+    "size": 0.4412,
+    "diet": 0.7788
+   },
+   "angle": 2.45498
+  },
+  {
+   "id": 324,
+   "parent": 302,
+   "family": 49,
+   "generation": 8,
+   "born": 6048,
+   "died": 6659,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9634,
+    "sense": 1,
+    "size": 0.6041,
+    "diet": 0.7788
+   },
+   "angle": 2.50032
+  },
+  {
+   "id": 325,
+   "parent": 324,
+   "family": 49,
+   "generation": 9,
+   "born": 6050,
+   "died": 6630,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9634,
+    "sense": 1,
+    "size": 0.7473,
+    "diet": 0.7788
+   },
+   "angle": 2.48089
+  },
+  {
+   "id": 326,
+   "parent": 307,
+   "family": 52,
+   "generation": 8,
+   "born": 6057,
+   "died": 6555,
+   "cause": "eaten",
+   "by": 337,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5182,
+    "size": 0.3162,
+    "diet": 0.6401
+   },
+   "angle": 5.26622
+  },
+  {
+   "id": 327,
+   "parent": 280,
+   "family": 52,
+   "generation": 6,
+   "born": 6090,
+   "died": 7047,
+   "cause": "eaten",
+   "by": 356,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.5155
+   },
+   "angle": 5.14314
+  },
+  {
+   "id": 328,
+   "parent": 295,
+   "family": 52,
+   "generation": 8,
+   "born": 6132,
+   "died": 6808,
+   "cause": "eaten",
+   "by": 353,
+   "dna": {
+    "speed": 0.9726,
+    "sense": 0.7909,
+    "size": 0.2398,
+    "diet": 0.3545
+   },
+   "angle": 4.74154
+  },
+  {
+   "id": 329,
+   "parent": 264,
+   "family": 49,
+   "generation": 7,
+   "born": 6135,
+   "died": 7935,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.805,
+    "size": 0.5469,
+    "diet": 0.5979
+   },
+   "angle": 2.81772
+  },
+  {
+   "id": 330,
+   "parent": 291,
+   "family": 49,
+   "generation": 7,
+   "born": 6170,
+   "died": 6718,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.6435,
+    "diet": 0.4475
+   },
+   "angle": 3.79582
+  },
+  {
+   "id": 331,
+   "parent": 284,
+   "family": 49,
+   "generation": 8,
+   "born": 6179,
+   "died": 7410,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.8213,
+    "size": 0.4157,
+    "diet": 0.5979
+   },
+   "angle": 2.63635
+  },
+  {
+   "id": 332,
+   "parent": 261,
+   "family": 60,
+   "generation": 6,
+   "born": 6195,
+   "died": 7698,
+   "cause": "eaten",
+   "by": 382,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1036,
+    "diet": 0.6316
+   },
+   "angle": 6.03704
+  },
+  {
+   "id": 333,
+   "parent": 305,
+   "family": 49,
+   "generation": 8,
+   "born": 6216,
+   "died": 6528,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.4685,
+    "diet": 0.5979
+   },
+   "angle": 2.93431
+  },
+  {
+   "id": 334,
+   "parent": 280,
+   "family": 52,
+   "generation": 6,
+   "born": 6220,
+   "died": 6554,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.7822,
+    "size": 0.1234,
+    "diet": 0.5155
+   },
+   "angle": 5.16258
+  },
+  {
+   "id": 335,
+   "parent": 298,
+   "family": 52,
+   "generation": 7,
+   "born": 6232,
+   "died": 6572,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5182,
+    "size": 0.3162,
+    "diet": 0.5545
+   },
+   "angle": 5.27917
+  },
+  {
+   "id": 336,
+   "parent": 313,
+   "family": 49,
+   "generation": 8,
+   "born": 6238,
+   "died": 7493,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.6435,
+    "diet": 0.3865
+   },
+   "angle": 3.60797
+  },
+  {
+   "id": 337,
+   "parent": 324,
+   "family": 49,
+   "generation": 9,
+   "born": 6242,
+   "died": 7255,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 1,
+    "size": 0.6041,
+    "diet": 0.7788
+   },
+   "angle": 2.51327
+  },
+  {
+   "id": 338,
+   "parent": 330,
+   "family": 49,
+   "generation": 8,
+   "born": 6288,
+   "died": 6796,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.6435,
+    "diet": 0.4475
+   },
+   "angle": 3.8023
+  },
+  {
+   "id": 339,
+   "parent": 263,
+   "family": 56,
+   "generation": 6,
+   "born": 6326,
+   "died": 6986,
+   "cause": "eaten",
+   "by": 355,
+   "dna": {
+    "speed": 0.6109,
+    "sense": 0.5929,
+    "size": 0.1986,
+    "diet": 0.6397
+   },
+   "angle": 5.68725
+  },
+  {
+   "id": 340,
+   "parent": 287,
+   "family": 45,
+   "generation": 7,
+   "born": 6436,
+   "died": 7941,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8714,
+    "sense": 1,
+    "size": 0.0276,
+    "diet": 0.1794
+   },
+   "angle": 1.85905
+  },
+  {
+   "id": 341,
+   "parent": 328,
+   "family": 52,
+   "generation": 9,
+   "born": 6438,
+   "died": 6809,
+   "cause": "eaten",
+   "by": 337,
+   "dna": {
+    "speed": 0.9726,
+    "sense": 0.7909,
+    "size": 0.2398,
+    "diet": 0.3545
+   },
+   "angle": 4.74802
+  },
+  {
+   "id": 342,
+   "parent": 278,
+   "family": 52,
+   "generation": 9,
+   "born": 6454,
+   "died": 6624,
+   "cause": "eaten",
+   "by": 337,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.3138,
+    "diet": 0.321
+   },
+   "angle": 4.463
+  },
+  {
+   "id": 343,
+   "parent": 284,
+   "family": 49,
+   "generation": 8,
+   "born": 6473,
+   "died": 8273,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6981,
+    "size": 0.4157,
+    "diet": 0.5979
+   },
+   "angle": 2.66226
+  },
+  {
+   "id": 344,
+   "parent": 329,
+   "family": 49,
+   "generation": 8,
+   "born": 6501,
+   "died": 8301,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.805,
+    "size": 0.5469,
+    "diet": 0.5979
+   },
+   "angle": 2.82419
+  },
+  {
+   "id": 345,
+   "parent": 319,
+   "family": 52,
+   "generation": 9,
+   "born": 6503,
+   "died": 6846,
+   "cause": "eaten",
+   "by": 337,
+   "dna": {
+    "speed": 0.8494,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.2947
+   },
+   "angle": 4.70915
+  },
+  {
+   "id": 346,
+   "parent": 299,
+   "family": 49,
+   "generation": 7,
+   "born": 6546,
+   "died": 7330,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.6759,
+    "diet": 0.5979
+   },
+   "angle": 2.95374
+  },
+  {
+   "id": 347,
+   "parent": 322,
+   "family": 56,
+   "generation": 7,
+   "born": 6564,
+   "died": 6668,
+   "cause": "eaten",
+   "by": 337,
+   "dna": {
+    "speed": 0.645,
+    "sense": 0.5929,
+    "size": 0.2658,
+    "diet": 0.6462
+   },
+   "angle": 5.66782
+  },
+  {
+   "id": 348,
+   "parent": 299,
+   "family": 49,
+   "generation": 7,
+   "born": 6572,
+   "died": 7589,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9028,
+    "sense": 0.9386,
+    "size": 0.6605,
+    "diet": 0.5979
+   },
+   "angle": 2.98613
+  },
+  {
+   "id": 349,
+   "parent": 304,
+   "family": 49,
+   "generation": 7,
+   "born": 6605,
+   "died": 8405,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.47842
+  },
+  {
+   "id": 350,
+   "parent": 311,
+   "family": 52,
+   "generation": 10,
+   "born": 6650,
+   "died": 7651,
+   "cause": "eaten",
+   "by": 382,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.2398,
+    "diet": 0.459
+   },
+   "angle": 4.5796
+  },
+  {
+   "id": 351,
+   "parent": 319,
+   "family": 52,
+   "generation": 9,
+   "born": 6651,
+   "died": 8108,
+   "cause": "eaten",
+   "by": 404,
+   "dna": {
+    "speed": 0.9934,
+    "sense": 0.6887,
+    "size": 0.1437,
+    "diet": 0.2947
+   },
+   "angle": 4.72211
+  },
+  {
+   "id": 352,
+   "parent": 274,
+   "family": 49,
+   "generation": 7,
+   "born": 6658,
+   "died": 8458,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.27114
+  },
+  {
+   "id": 353,
+   "parent": 337,
+   "family": 49,
+   "generation": 10,
+   "born": 6666,
+   "died": 7434,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.8613,
+    "size": 0.6041,
+    "diet": 0.8286
+   },
+   "angle": 2.5068
+  },
+  {
+   "id": 354,
+   "parent": 352,
+   "family": 49,
+   "generation": 8,
+   "born": 6759,
+   "died": 8559,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.21932
+  },
+  {
+   "id": 355,
+   "parent": 337,
+   "family": 49,
+   "generation": 10,
+   "born": 6809,
+   "died": 7370,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 1,
+    "size": 0.6041,
+    "diet": 0.7788
+   },
+   "angle": 2.51975
+  },
+  {
+   "id": 356,
+   "parent": 284,
+   "family": 49,
+   "generation": 8,
+   "born": 6815,
+   "died": 7578,
+   "cause": "eaten",
+   "by": 382,
+   "dna": {
+    "speed": 1,
+    "sense": 0.8213,
+    "size": 0.4157,
+    "diet": 0.7472
+   },
+   "angle": 2.68817
+  },
+  {
+   "id": 357,
+   "parent": 346,
+   "family": 49,
+   "generation": 8,
+   "born": 6819,
+   "died": 7179,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.883,
+    "size": 0.6759,
+    "diet": 0.5979
+   },
+   "angle": 2.96022
+  },
+  {
+   "id": 358,
+   "parent": 337,
+   "family": 49,
+   "generation": 10,
+   "born": 6846,
+   "died": 8538,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 1,
+    "size": 0.6041,
+    "diet": 0.7788
+   },
+   "angle": 2.53271
+  },
+  {
+   "id": 359,
+   "parent": 349,
+   "family": 49,
+   "generation": 8,
+   "born": 6858,
+   "died": 7381,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.43956
+  },
+  {
+   "id": 360,
+   "parent": 313,
+   "family": 49,
+   "generation": 8,
+   "born": 6864,
+   "died": 7339,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.6435,
+    "diet": 0.4475
+   },
+   "angle": 3.70514
+  },
+  {
+   "id": 361,
+   "parent": 321,
+   "family": 49,
+   "generation": 8,
+   "born": 6903,
+   "died": 7813,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8462,
+    "sense": 0.8141,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.08977
+  },
+  {
+   "id": 362,
+   "parent": 327,
+   "family": 52,
+   "generation": 7,
+   "born": 6916,
+   "died": 7048,
+   "cause": "eaten",
+   "by": 356,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2398,
+    "diet": 0.5155
+   },
+   "angle": 5.14962
+  },
+  {
+   "id": 363,
+   "parent": 317,
+   "family": 52,
+   "generation": 7,
+   "born": 6923,
+   "died": 7590,
+   "cause": "eaten",
+   "by": 358,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2134,
+    "diet": 0.5155
+   },
+   "angle": 4.79984
+  },
+  {
+   "id": 364,
+   "parent": 339,
+   "family": 56,
+   "generation": 7,
+   "born": 6944,
+   "died": 6990,
+   "cause": "eaten",
+   "by": 358,
+   "dna": {
+    "speed": 0.4928,
+    "sense": 0.5929,
+    "size": 0.2396,
+    "diet": 0.6397
+   },
+   "angle": 5.69373
+  },
+  {
+   "id": 365,
+   "parent": 291,
+   "family": 49,
+   "generation": 7,
+   "born": 6978,
+   "died": 8778,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.6435,
+    "diet": 0.4475
+   },
+   "angle": 3.95128
+  },
+  {
+   "id": 366,
+   "parent": 314,
+   "family": 49,
+   "generation": 9,
+   "born": 6978,
+   "died": 8142,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.898,
+    "sense": 0.6603,
+    "size": 0.555,
+    "diet": 0.5979
+   },
+   "angle": 2.72703
+  },
+  {
+   "id": 367,
+   "parent": 344,
+   "family": 49,
+   "generation": 9,
+   "born": 6978,
+   "died": 7594,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.805,
+    "size": 0.5469,
+    "diet": 0.5979
+   },
+   "angle": 2.77885
+  },
+  {
+   "id": 368,
+   "parent": 336,
+   "family": 49,
+   "generation": 9,
+   "born": 6983,
+   "died": 8158,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.6435,
+    "diet": 0.3111
+   },
+   "angle": 3.61445
+  },
+  {
+   "id": 369,
+   "parent": 360,
+   "family": 49,
+   "generation": 9,
+   "born": 7057,
+   "died": 7835,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.6243,
+    "diet": 0.4475
+   },
+   "angle": 3.71161
+  },
+  {
+   "id": 370,
+   "parent": 321,
+   "family": 49,
+   "generation": 8,
+   "born": 7113,
+   "died": 8913,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8462,
+    "sense": 0.7879,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.13512
+  },
+  {
+   "id": 371,
+   "parent": 344,
+   "family": 49,
+   "generation": 9,
+   "born": 7139,
+   "died": 8100,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.8547,
+    "size": 0.5469,
+    "diet": 0.5979
+   },
+   "angle": 2.79181
+  },
+  {
+   "id": 372,
+   "parent": 354,
+   "family": 49,
+   "generation": 9,
+   "born": 7156,
+   "died": 8956,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.7846,
+    "size": 0.7002,
+    "diet": 0.5725
+   },
+   "angle": 3.19989
+  },
+  {
+   "id": 373,
+   "parent": 352,
+   "family": 49,
+   "generation": 8,
+   "born": 7192,
+   "died": 8003,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.2841
+  },
+  {
+   "id": 374,
+   "parent": 348,
+   "family": 49,
+   "generation": 8,
+   "born": 7210,
+   "died": 8838,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.9386,
+    "size": 0.6605,
+    "diet": 0.5979
+   },
+   "angle": 2.99261
+  },
+  {
+   "id": 375,
+   "parent": 298,
+   "family": 52,
+   "generation": 7,
+   "born": 7228,
+   "died": 9028,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5182,
+    "size": 0.3162,
+    "diet": 0.5147
+   },
+   "angle": 5.30508
+  },
+  {
+   "id": 376,
+   "parent": 317,
+   "family": 52,
+   "generation": 7,
+   "born": 7242,
+   "died": 9042,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5957,
+    "size": 0.2134,
+    "diet": 0.5155
+   },
+   "angle": 4.94882
+  },
+  {
+   "id": 377,
+   "parent": 365,
+   "family": 49,
+   "generation": 8,
+   "born": 7283,
+   "died": 8068,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.6435,
+    "diet": 0.4475
+   },
+   "angle": 3.89946
+  },
+  {
+   "id": 378,
+   "parent": 369,
+   "family": 49,
+   "generation": 10,
+   "born": 7319,
+   "died": 8664,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.6243,
+    "diet": 0.2998
+   },
+   "angle": 3.71809
+  },
+  {
+   "id": 379,
+   "parent": 374,
+   "family": 49,
+   "generation": 9,
+   "born": 7330,
+   "died": 7987,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.9386,
+    "size": 0.6605,
+    "diet": 0.5979
+   },
+   "angle": 2.99909
+  },
+  {
+   "id": 380,
+   "parent": 350,
+   "family": 52,
+   "generation": 11,
+   "born": 7344,
+   "died": 9144,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.2398,
+    "diet": 0.459
+   },
+   "angle": 4.58608
+  },
+  {
+   "id": 381,
+   "parent": 344,
+   "family": 49,
+   "generation": 9,
+   "born": 7352,
+   "died": 7646,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.805,
+    "size": 0.5469,
+    "diet": 0.5979
+   },
+   "angle": 2.80476
+  },
+  {
+   "id": 382,
+   "parent": 354,
+   "family": 49,
+   "generation": 9,
+   "born": 7353,
+   "died": 8387,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.7246
+   },
+   "angle": 3.24523
+  },
+  {
+   "id": 383,
+   "parent": 361,
+   "family": 49,
+   "generation": 9,
+   "born": 7412,
+   "died": 8960,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8462,
+    "sense": 0.9043,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.09625
+  },
+  {
+   "id": 384,
+   "parent": 375,
+   "family": 52,
+   "generation": 8,
+   "born": 7460,
+   "died": 8074,
+   "cause": "eaten",
+   "by": 404,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5266,
+    "size": 0.3162,
+    "diet": 0.5147
+   },
+   "angle": 5.30508
+  },
+  {
+   "id": 385,
+   "parent": 372,
+   "family": 49,
+   "generation": 10,
+   "born": 7504,
+   "died": 9304,
+   "cause": "eaten",
+   "by": 451,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9481,
+    "size": 0.7002,
+    "diet": 0.5725
+   },
+   "angle": 3.20637
+  },
+  {
+   "id": 386,
+   "parent": 365,
+   "family": 49,
+   "generation": 8,
+   "born": 7509,
+   "died": 7776,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.6435,
+    "diet": 0.4475
+   },
+   "angle": 3.98367
+  },
+  {
+   "id": 387,
+   "parent": 354,
+   "family": 49,
+   "generation": 9,
+   "born": 7513,
+   "died": 9313,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.5931,
+    "diet": 0.5979
+   },
+   "angle": 3.27114
+  },
+  {
+   "id": 388,
+   "parent": 349,
+   "family": 49,
+   "generation": 8,
+   "born": 7534,
+   "died": 7880,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.45251
+  },
+  {
+   "id": 389,
+   "parent": 377,
+   "family": 49,
+   "generation": 9,
+   "born": 7552,
+   "died": 9352,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 1,
+    "size": 0.7043,
+    "diet": 0.4475
+   },
+   "angle": 3.90594
+  },
+  {
+   "id": 390,
+   "parent": 317,
+   "family": 52,
+   "generation": 7,
+   "born": 7579,
+   "died": 7868,
+   "cause": "eaten",
+   "by": 358,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6887,
+    "size": 0.2134,
+    "diet": 0.5155
+   },
+   "angle": 5.0978
+  },
+  {
+   "id": 391,
+   "parent": 317,
+   "family": 52,
+   "generation": 7,
+   "born": 7608,
+   "died": 9304,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5723,
+    "size": 0.2134,
+    "diet": 0.4746
+   },
+   "angle": 5.11723
+  },
+  {
+   "id": 392,
+   "parent": 332,
+   "family": 60,
+   "generation": 7,
+   "born": 7638,
+   "died": 7674,
+   "cause": "eaten",
+   "by": 382,
+   "dna": {
+    "speed": 0.7686,
+    "sense": 0.2714,
+    "size": 0.1036,
+    "diet": 0.6316
+   },
+   "angle": 6.04352
+  },
+  {
+   "id": 393,
+   "parent": 314,
+   "family": 49,
+   "generation": 9,
+   "born": 7641,
+   "died": 8169,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.898,
+    "sense": 0.6603,
+    "size": 0.555,
+    "diet": 0.5979
+   },
+   "angle": 2.73999
+  },
+  {
+   "id": 394,
+   "parent": 378,
+   "family": 49,
+   "generation": 11,
+   "born": 7666,
+   "died": 9466,
+   "cause": "eaten",
+   "by": 451,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.6243,
+    "diet": 0.2998
+   },
+   "angle": 3.71809
+  },
+  {
+   "id": 395,
+   "parent": 382,
+   "family": 49,
+   "generation": 10,
+   "born": 7674,
+   "died": 8090,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.7002,
+    "diet": 0.7246
+   },
+   "angle": 3.24523
+  },
+  {
+   "id": 396,
+   "parent": 376,
+   "family": 52,
+   "generation": 8,
+   "born": 7678,
+   "died": 9478,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6494,
+    "size": 0.2134,
+    "diet": 0.5155
+   },
+   "angle": 4.91643
+  },
+  {
+   "id": 397,
+   "parent": 380,
+   "family": 52,
+   "generation": 12,
+   "born": 7694,
+   "died": 8437,
+   "cause": "eaten",
+   "by": 404,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.2398,
+    "diet": 0.459
+   },
+   "angle": 4.52778
+  },
+  {
+   "id": 398,
+   "parent": 343,
+   "family": 49,
+   "generation": 9,
+   "born": 7723,
+   "died": 8992,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6981,
+    "size": 0.4157,
+    "diet": 0.5979
+   },
+   "angle": 2.66226
+  },
+  {
+   "id": 399,
+   "parent": 378,
+   "family": 49,
+   "generation": 11,
+   "born": 7751,
+   "died": 8198,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.6243,
+    "diet": 0.2998
+   },
+   "angle": 3.77639
+  },
+  {
+   "id": 400,
+   "parent": 349,
+   "family": 49,
+   "generation": 8,
+   "born": 7756,
+   "died": 9556,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.4849
+  },
+  {
+   "id": 401,
+   "parent": 349,
+   "family": 49,
+   "generation": 8,
+   "born": 7794,
+   "died": 8728,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.52377
+  },
+  {
+   "id": 402,
+   "parent": 368,
+   "family": 49,
+   "generation": 10,
+   "born": 7883,
+   "died": 8237,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9902,
+    "sense": 0.9386,
+    "size": 0.6435,
+    "diet": 0.3111
+   },
+   "angle": 3.62093
+  },
+  {
+   "id": 403,
+   "parent": 365,
+   "family": 49,
+   "generation": 8,
+   "born": 7908,
+   "died": 9708,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.6435,
+    "diet": 0.4475
+   },
+   "angle": 3.99662
+  },
+  {
+   "id": 404,
+   "parent": 352,
+   "family": 49,
+   "generation": 8,
+   "born": 7933,
+   "died": 9733,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.7247
+   },
+   "angle": 3.3424
+  },
+  {
+   "id": 405,
+   "parent": 382,
+   "family": 49,
+   "generation": 10,
+   "born": 7974,
+   "died": 8503,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.7246
+   },
+   "angle": 3.25819
+  },
+  {
+   "id": 406,
+   "parent": 389,
+   "family": 49,
+   "generation": 10,
+   "born": 7987,
+   "died": 9787,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.9511,
+    "size": 0.6589,
+    "diet": 0.4475
+   },
+   "angle": 3.87355
+  },
+  {
+   "id": 407,
+   "parent": 343,
+   "family": 49,
+   "generation": 9,
+   "born": 8010,
+   "died": 9197,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6981,
+    "size": 0.4157,
+    "diet": 0.5979
+   },
+   "angle": 2.67521
+  },
+  {
+   "id": 408,
+   "parent": 396,
+   "family": 52,
+   "generation": 9,
+   "born": 8094,
+   "died": 8361,
+   "cause": "eaten",
+   "by": 358,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6494,
+    "size": 0.2134,
+    "diet": 0.4372
+   },
+   "angle": 4.8387
+  },
+  {
+   "id": 409,
+   "parent": 401,
+   "family": 49,
+   "generation": 9,
+   "born": 8143,
+   "died": 8570,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.53024
+  },
+  {
+   "id": 410,
+   "parent": 365,
+   "family": 49,
+   "generation": 8,
+   "born": 8164,
+   "died": 8990,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.6435,
+    "diet": 0.4475
+   },
+   "angle": 4.00958
+  },
+  {
+   "id": 411,
+   "parent": 380,
+   "family": 52,
+   "generation": 12,
+   "born": 8170,
+   "died": 9395,
+   "cause": "eaten",
+   "by": 404,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.2398,
+    "diet": 0.459
+   },
+   "angle": 4.57312
+  },
+  {
+   "id": 412,
+   "parent": 383,
+   "family": 49,
+   "generation": 10,
+   "born": 8194,
+   "died": 9994,
+   "cause": "age",
+   "by": null,
+   "dna": {
+    "speed": 0.8462,
+    "sense": 0.9043,
+    "size": 0.8727,
+    "diet": 0.5979
+   },
+   "angle": 3.10273
+  },
+  {
+   "id": 413,
+   "parent": 375,
+   "family": 52,
+   "generation": 8,
+   "born": 8213,
+   "died": 8510,
+   "cause": "eaten",
+   "by": 404,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5182,
+    "size": 0.3162,
+    "diet": 0.5147
+   },
+   "angle": 5.31804
+  },
+  {
+   "id": 414,
+   "parent": 389,
+   "family": 49,
+   "generation": 10,
+   "born": 8232,
+   "died": 9110,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 1,
+    "size": 0.7043,
+    "diet": 0.4475
+   },
+   "angle": 3.90594
+  },
+  {
+   "id": 415,
+   "parent": 394,
+   "family": 49,
+   "generation": 12,
+   "born": 8261,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.712,
+    "diet": 0.2998
+   },
+   "angle": 3.70514
+  },
+  {
+   "id": 416,
+   "parent": 380,
+   "family": 52,
+   "generation": 12,
+   "born": 8286,
+   "died": 8726,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.2398,
+    "diet": 0.459
+   },
+   "angle": 4.61847
+  },
+  {
+   "id": 417,
+   "parent": 344,
+   "family": 49,
+   "generation": 9,
+   "born": 8289,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.805,
+    "size": 0.5469,
+    "diet": 0.5979
+   },
+   "angle": 2.8501
+  },
+  {
+   "id": 418,
+   "parent": 365,
+   "family": 49,
+   "generation": 8,
+   "born": 8300,
+   "died": 9301,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.6435,
+    "diet": 0.4475
+   },
+   "angle": 4.04844
+  },
+  {
+   "id": 419,
+   "parent": 376,
+   "family": 52,
+   "generation": 8,
+   "born": 8334,
+   "died": 9079,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5957,
+    "size": 0.1366,
+    "diet": 0.5155
+   },
+   "angle": 5.05246
+  },
+  {
+   "id": 420,
+   "parent": 396,
+   "family": 52,
+   "generation": 9,
+   "born": 8363,
+   "died": 9142,
+   "cause": "eaten",
+   "by": 404,
+   "dna": {
+    "speed": 1,
+    "sense": 0.545,
+    "size": 0.0725,
+    "diet": 0.5155
+   },
+   "angle": 4.92939
+  },
+  {
+   "id": 421,
+   "parent": 417,
+   "family": 49,
+   "generation": 10,
+   "born": 8394,
+   "died": 9932,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8306,
+    "sense": 0.9194,
+    "size": 0.5469,
+    "diet": 0.5979
+   },
+   "angle": 2.8501
+  },
+  {
+   "id": 422,
+   "parent": 420,
+   "family": 52,
+   "generation": 10,
+   "born": 8441,
+   "died": 9466,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.545,
+    "size": 0.0725,
+    "diet": 0.5155
+   },
+   "angle": 4.89052
+  },
+  {
+   "id": 423,
+   "parent": 380,
+   "family": 52,
+   "generation": 12,
+   "born": 8457,
+   "died": 8923,
+   "cause": "eaten",
+   "by": 404,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6336,
+    "size": 0.2398,
+    "diet": 0.459
+   },
+   "angle": 4.64438
+  },
+  {
+   "id": 424,
+   "parent": 385,
+   "family": 49,
+   "generation": 11,
+   "born": 8474,
+   "died": 9518,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9481,
+    "size": 0.7002,
+    "diet": 0.5725
+   },
+   "angle": 3.20637
+  },
+  {
+   "id": 425,
+   "parent": 370,
+   "family": 49,
+   "generation": 9,
+   "born": 8476,
+   "died": 9825,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8216,
+    "sense": 0.7879,
+    "size": 0.7002,
+    "diet": 0.6641
+   },
+   "angle": 3.14159
+  },
+  {
+   "id": 426,
+   "parent": 411,
+   "family": 52,
+   "generation": 13,
+   "born": 8481,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.2449,
+    "diet": 0.459
+   },
+   "angle": 4.5796
+  },
+  {
+   "id": 427,
+   "parent": 400,
+   "family": 49,
+   "generation": 9,
+   "born": 8511,
+   "died": 9015,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.47842
+  },
+  {
+   "id": 428,
+   "parent": 419,
+   "family": 52,
+   "generation": 9,
+   "born": 8511,
+   "died": 9668,
+   "cause": "eaten",
+   "by": 434,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5957,
+    "size": 0.1366,
+    "diet": 0.5155
+   },
+   "angle": 5.04598
+  },
+  {
+   "id": 429,
+   "parent": 423,
+   "family": 52,
+   "generation": 13,
+   "born": 8586,
+   "died": 9199,
+   "cause": "eaten",
+   "by": 434,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6336,
+    "size": 0.2398,
+    "diet": 0.459
+   },
+   "angle": 4.65085
+  },
+  {
+   "id": 430,
+   "parent": 419,
+   "family": 52,
+   "generation": 9,
+   "born": 8632,
+   "died": 9101,
+   "cause": "eaten",
+   "by": 434,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5957,
+    "size": 0.1366,
+    "diet": 0.5155
+   },
+   "angle": 5.07837
+  },
+  {
+   "id": 431,
+   "parent": 365,
+   "family": 49,
+   "generation": 8,
+   "born": 8674,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.6435,
+    "diet": 0.4475
+   },
+   "angle": 4.08731
+  },
+  {
+   "id": 432,
+   "parent": 415,
+   "family": 49,
+   "generation": 13,
+   "born": 8791,
+   "died": 9185,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8801,
+    "sense": 1,
+    "size": 0.712,
+    "diet": 0.2998
+   },
+   "angle": 3.69866
+  },
+  {
+   "id": 433,
+   "parent": 389,
+   "family": 49,
+   "generation": 10,
+   "born": 8793,
+   "died": 9318,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 1,
+    "size": 0.7043,
+    "diet": 0.4845
+   },
+   "angle": 3.93833
+  },
+  {
+   "id": 434,
+   "parent": 404,
+   "family": 49,
+   "generation": 9,
+   "born": 8813,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.7247
+   },
+   "angle": 3.3424
+  },
+  {
+   "id": 435,
+   "parent": 420,
+   "family": 52,
+   "generation": 10,
+   "born": 8825,
+   "died": 9779,
+   "cause": "eaten",
+   "by": 434,
+   "dna": {
+    "speed": 0.8843,
+    "sense": 0.5448,
+    "size": 0.0725,
+    "diet": 0.5155
+   },
+   "angle": 4.96177
+  },
+  {
+   "id": 436,
+   "parent": 406,
+   "family": 49,
+   "generation": 11,
+   "born": 8858,
+   "died": 9328,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.9511,
+    "size": 0.6589,
+    "diet": 0.4475
+   },
+   "angle": 3.87355
+  },
+  {
+   "id": 437,
+   "parent": 420,
+   "family": 52,
+   "generation": 10,
+   "born": 8921,
+   "died": 9139,
+   "cause": "eaten",
+   "by": 434,
+   "dna": {
+    "speed": 1,
+    "sense": 0.545,
+    "size": 0.0725,
+    "diet": 0.5155
+   },
+   "angle": 5.00712
+  },
+  {
+   "id": 438,
+   "parent": 428,
+   "family": 52,
+   "generation": 10,
+   "born": 8926,
+   "died": 9384,
+   "cause": "eaten",
+   "by": 404,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5957,
+    "size": 0.1366,
+    "diet": 0.5155
+   },
+   "angle": 5.04598
+  },
+  {
+   "id": 439,
+   "parent": 418,
+   "family": 49,
+   "generation": 9,
+   "born": 8951,
+   "died": 9982,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.6435,
+    "diet": 0.6263
+   },
+   "angle": 4.05492
+  },
+  {
+   "id": 440,
+   "parent": 391,
+   "family": 52,
+   "generation": 8,
+   "born": 8960,
+   "died": 9273,
+   "cause": "eaten",
+   "by": 451,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5723,
+    "size": 0.2134,
+    "diet": 0.4746
+   },
+   "angle": 5.12371
+  },
+  {
+   "id": 441,
+   "parent": 430,
+   "family": 52,
+   "generation": 10,
+   "born": 8962,
+   "died": 9100,
+   "cause": "eaten",
+   "by": 434,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6014,
+    "size": 0.1366,
+    "diet": 0.5155
+   },
+   "angle": 5.08485
+  },
+  {
+   "id": 442,
+   "parent": 385,
+   "family": 49,
+   "generation": 11,
+   "born": 8967,
+   "died": 9320,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9481,
+    "size": 0.7002,
+    "diet": 0.5725
+   },
+   "angle": 3.21932
+  },
+  {
+   "id": 443,
+   "parent": 435,
+   "family": 52,
+   "generation": 11,
+   "born": 8973,
+   "died": 9400,
+   "cause": "eaten",
+   "by": 434,
+   "dna": {
+    "speed": 0.8843,
+    "sense": 0.7077,
+    "size": 0.0725,
+    "diet": 0.4971
+   },
+   "angle": 4.96177
+  },
+  {
+   "id": 444,
+   "parent": 389,
+   "family": 49,
+   "generation": 10,
+   "born": 8976,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 1,
+    "size": 0.7043,
+    "diet": 0.4475
+   },
+   "angle": 3.97071
+  },
+  {
+   "id": 445,
+   "parent": 428,
+   "family": 52,
+   "generation": 10,
+   "born": 8986,
+   "died": 9356,
+   "cause": "eaten",
+   "by": 455,
+   "dna": {
+    "speed": 1,
+    "sense": 0.5957,
+    "size": 0.1366,
+    "diet": 0.5155
+   },
+   "angle": 5.05894
+  },
+  {
+   "id": 446,
+   "parent": 435,
+   "family": 52,
+   "generation": 11,
+   "born": 9039,
+   "died": 9361,
+   "cause": "eaten",
+   "by": 457,
+   "dna": {
+    "speed": 0.7645,
+    "sense": 0.5448,
+    "size": 0.0725,
+    "diet": 0.5155
+   },
+   "angle": 4.99416
+  },
+  {
+   "id": 447,
+   "parent": 433,
+   "family": 49,
+   "generation": 11,
+   "born": 9042,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 1,
+    "size": 0.7043,
+    "diet": 0.4845
+   },
+   "angle": 3.9448
+  },
+  {
+   "id": 448,
+   "parent": 436,
+   "family": 49,
+   "generation": 12,
+   "born": 9057,
+   "died": 9405,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.9511,
+    "size": 0.6589,
+    "diet": 0.3978
+   },
+   "angle": 3.88003
+  },
+  {
+   "id": 449,
+   "parent": 421,
+   "family": 49,
+   "generation": 11,
+   "born": 9104,
+   "died": 9518,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.8306,
+    "sense": 0.9194,
+    "size": 0.5469,
+    "diet": 0.5979
+   },
+   "angle": 2.84363
+  },
+  {
+   "id": 450,
+   "parent": 394,
+   "family": 49,
+   "generation": 12,
+   "born": 9120,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 1,
+    "size": 0.6243,
+    "diet": 0.2998
+   },
+   "angle": 3.75048
+  },
+  {
+   "id": 451,
+   "parent": 434,
+   "family": 49,
+   "generation": 10,
+   "born": 9139,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7188,
+    "diet": 0.7247
+   },
+   "angle": 3.33592
+  },
+  {
+   "id": 452,
+   "parent": 422,
+   "family": 52,
+   "generation": 11,
+   "born": 9152,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.507,
+    "size": 0.0725,
+    "diet": 0.4113
+   },
+   "angle": 4.897
+  },
+  {
+   "id": 453,
+   "parent": 443,
+   "family": 52,
+   "generation": 12,
+   "born": 9158,
+   "died": 9845,
+   "cause": "eaten",
+   "by": 451,
+   "dna": {
+    "speed": 0.8843,
+    "sense": 0.7077,
+    "size": 0.0725,
+    "diet": 0.4971
+   },
+   "angle": 4.96825
+  },
+  {
+   "id": 454,
+   "parent": 429,
+   "family": 52,
+   "generation": 14,
+   "born": 9186,
+   "died": 9188,
+   "cause": "eaten",
+   "by": 434,
+   "dna": {
+    "speed": 0.8881,
+    "sense": 0.6336,
+    "size": 0.2398,
+    "diet": 0.459
+   },
+   "angle": 4.65733
+  },
+  {
+   "id": 455,
+   "parent": 434,
+   "family": 49,
+   "generation": 10,
+   "born": 9199,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.7247
+   },
+   "angle": 3.36183
+  },
+  {
+   "id": 456,
+   "parent": 400,
+   "family": 49,
+   "generation": 9,
+   "born": 9234,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.49786
+  },
+  {
+   "id": 457,
+   "parent": 417,
+   "family": 49,
+   "generation": 10,
+   "born": 9327,
+   "died": 9728,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.805,
+    "size": 0.5469,
+    "diet": 0.7764
+   },
+   "angle": 2.88249
+  },
+  {
+   "id": 458,
+   "parent": 426,
+   "family": 52,
+   "generation": 14,
+   "born": 9336,
+   "died": 9777,
+   "cause": "eaten",
+   "by": 434,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.123,
+    "diet": 0.459
+   },
+   "angle": 4.5796
+  },
+  {
+   "id": 459,
+   "parent": 412,
+   "family": 49,
+   "generation": 11,
+   "born": 9388,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.8462,
+    "sense": 0.8048,
+    "size": 0.8727,
+    "diet": 0.5979
+   },
+   "angle": 3.10273
+  },
+  {
+   "id": 460,
+   "parent": 404,
+   "family": 49,
+   "generation": 9,
+   "born": 9395,
+   "died": 9759,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.7247
+   },
+   "angle": 3.38774
+  },
+  {
+   "id": 461,
+   "parent": 421,
+   "family": 49,
+   "generation": 11,
+   "born": 9425,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.9194,
+    "size": 0.555,
+    "diet": 0.5979
+   },
+   "angle": 2.86306
+  },
+  {
+   "id": 462,
+   "parent": 415,
+   "family": 49,
+   "generation": 13,
+   "born": 9427,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.712,
+    "diet": 0.2998
+   },
+   "angle": 3.71809
+  },
+  {
+   "id": 463,
+   "parent": 439,
+   "family": 49,
+   "generation": 10,
+   "born": 9459,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.5702,
+    "diet": 0.6263
+   },
+   "angle": 4.05492
+  },
+  {
+   "id": 464,
+   "parent": 447,
+   "family": 49,
+   "generation": 12,
+   "born": 9460,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 1,
+    "size": 0.7043,
+    "diet": 0.4845
+   },
+   "angle": 3.95128
+  },
+  {
+   "id": 465,
+   "parent": 451,
+   "family": 49,
+   "generation": 11,
+   "born": 9466,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7188,
+    "diet": 0.7247
+   },
+   "angle": 3.33592
+  },
+  {
+   "id": 466,
+   "parent": 458,
+   "family": 52,
+   "generation": 15,
+   "born": 9509,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.123,
+    "diet": 0.459
+   },
+   "angle": 4.58608
+  },
+  {
+   "id": 467,
+   "parent": 439,
+   "family": 49,
+   "generation": 10,
+   "born": 9539,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.5764,
+    "diet": 0.6263
+   },
+   "angle": 4.07435
+  },
+  {
+   "id": 468,
+   "parent": 452,
+   "family": 52,
+   "generation": 12,
+   "born": 9572,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.507,
+    "size": 0.2193,
+    "diet": 0.5371
+   },
+   "angle": 4.897
+  },
+  {
+   "id": 469,
+   "parent": 456,
+   "family": 49,
+   "generation": 10,
+   "born": 9574,
+   "died": 9851,
+   "cause": "starved",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.5979
+   },
+   "angle": 3.50433
+  },
+  {
+   "id": 470,
+   "parent": 463,
+   "family": 49,
+   "generation": 11,
+   "born": 9643,
+   "died": 9802,
+   "cause": "eaten",
+   "by": 465,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.4919,
+    "diet": 0.6263
+   },
+   "angle": 4.0614
+  },
+  {
+   "id": 471,
+   "parent": 426,
+   "family": 52,
+   "generation": 14,
+   "born": 9687,
+   "died": 9862,
+   "cause": "eaten",
+   "by": 455,
+   "dna": {
+    "speed": 0.8284,
+    "sense": 0.6254,
+    "size": 0.14,
+    "diet": 0.5744
+   },
+   "angle": 4.60551
+  },
+  {
+   "id": 472,
+   "parent": 453,
+   "family": 52,
+   "generation": 13,
+   "born": 9697,
+   "died": 9942,
+   "cause": "eaten",
+   "by": 451,
+   "dna": {
+    "speed": 0.8843,
+    "sense": 0.7077,
+    "size": 0.0725,
+    "diet": 0.4971
+   },
+   "angle": 4.97473
+  },
+  {
+   "id": 473,
+   "parent": 450,
+   "family": 49,
+   "generation": 13,
+   "born": 9699,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 1,
+    "size": 0.6243,
+    "diet": 0.2998
+   },
+   "angle": 3.75696
+  },
+  {
+   "id": 474,
+   "parent": 412,
+   "family": 49,
+   "generation": 11,
+   "born": 9724,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.8462,
+    "sense": 0.9043,
+    "size": 0.8727,
+    "diet": 0.5979
+   },
+   "angle": 3.11568
+  },
+  {
+   "id": 475,
+   "parent": 406,
+   "family": 49,
+   "generation": 11,
+   "born": 9745,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.9511,
+    "size": 0.6589,
+    "diet": 0.4475
+   },
+   "angle": 3.89298
+  },
+  {
+   "id": 476,
+   "parent": 461,
+   "family": 49,
+   "generation": 12,
+   "born": 9773,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.9194,
+    "size": 0.555,
+    "diet": 0.5979
+   },
+   "angle": 2.86954
+  },
+  {
+   "id": 477,
+   "parent": 434,
+   "family": 49,
+   "generation": 10,
+   "born": 9779,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7002,
+    "diet": 0.7247
+   },
+   "angle": 3.37478
+  },
+  {
+   "id": 478,
+   "parent": 466,
+   "family": 52,
+   "generation": 16,
+   "born": 9815,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.6254,
+    "size": 0.123,
+    "diet": 0.459
+   },
+   "angle": 4.59256
+  },
+  {
+   "id": 479,
+   "parent": 462,
+   "family": 49,
+   "generation": 14,
+   "born": 9818,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 1,
+    "size": 0.6051,
+    "diet": 0.2998
+   },
+   "angle": 3.72457
+  },
+  {
+   "id": 480,
+   "parent": 464,
+   "family": 49,
+   "generation": 13,
+   "born": 9849,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.8224,
+    "size": 0.7043,
+    "diet": 0.4845
+   },
+   "angle": 3.95776
+  },
+  {
+   "id": 481,
+   "parent": 452,
+   "family": 52,
+   "generation": 12,
+   "born": 9855,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.507,
+    "size": 0.0725,
+    "diet": 0.4113
+   },
+   "angle": 4.91643
+  },
+  {
+   "id": 482,
+   "parent": 472,
+   "family": 52,
+   "generation": 14,
+   "born": 9863,
+   "died": 9977,
+   "cause": "eaten",
+   "by": 451,
+   "dna": {
+    "speed": 0.8843,
+    "sense": 0.7077,
+    "size": 0.0725,
+    "diet": 0.3813
+   },
+   "angle": 4.98121
+  },
+  {
+   "id": 483,
+   "parent": 468,
+   "family": 52,
+   "generation": 13,
+   "born": 9914,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 0.507,
+    "size": 0.2193,
+    "diet": 0.4243
+   },
+   "angle": 4.90348
+  },
+  {
+   "id": 484,
+   "parent": 451,
+   "family": 49,
+   "generation": 11,
+   "born": 9942,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 0.9905,
+    "sense": 0.9386,
+    "size": 0.7188,
+    "diet": 0.7247
+   },
+   "angle": 3.34887
+  },
+  {
+   "id": 485,
+   "parent": 473,
+   "family": 49,
+   "generation": 14,
+   "born": 9982,
+   "died": null,
+   "cause": "alive",
+   "by": null,
+   "dna": {
+    "speed": 1,
+    "sense": 1,
+    "size": 0.6243,
+    "diet": 0.1422
+   },
+   "angle": 3.76343
+  }
+ ]
+}
