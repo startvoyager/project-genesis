@@ -3,6 +3,9 @@
 <p align="center">
   <a href="plates/atlas.mp4"><b>Watch the 18-second film</b></a> &nbsp; / &nbsp;
   <a href="plates/survivors.stl"><b>Rotate the 3D model</b></a> &nbsp; / &nbsp;
+  <a href="#the-tree-of-life"><b>Tree of life</b></a> &nbsp; / &nbsp;
+  <a href="#strength-in-numbers"><b>Schools vs leviathans</b></a> &nbsp; / &nbsp;
+  <a href="#the-eternal-pool"><b>Eternal pool 24/7</b></a> &nbsp; / &nbsp;
   <a href="docs/ADA.md"><b>GPT ADA protocol</b></a> &nbsp; / &nbsp;
   <a href="docs/METHODS.md">Methods</a> &nbsp; / &nbsp;
   <a href="docs/THESIS.md">Research thesis</a>
@@ -13,6 +16,15 @@
 > What would happen if we gave GPT ADA an empty universe and asked it to create life?
 
 GENESIS starts with a smaller question we can measure. Give 64 digital organisms food, movement and heritable DNA. Start every one of them as a grazer. **How many generations until one eats another?**
+
+### New in GENESIS 03
+
+| | What you get | Open it |
+|---|---|---|
+| 🌳 | **Tree of life.** Every one of the 485 cells born in world 735, replayed and laid out in 3D. Time rises, generations step outward, every death has a recorded cause. | [STL](plates/tree-735.stl) · [interactive 3D](public/tree.html) · [data](evidence/lifespans.json) |
+| 🐟 | **Strength in numbers.** A fifth gene, `flock`, and five leviathans. Across 80 held-out worlds, does danger keep cells schooling? | [film](plates/school.mp4) · [STL](plates/school.stl) · [evidence](evidence/swarm-summary.json) |
+| ♾️ | **The eternal pool.** One world that never restarts. A scheduled run advances it at 15 ticks per second of real time and records every day. | [today](eternal/today.svg) · [chronicle](eternal/chronicle.ndjson) |
+| 🧬 | **1,463 generations later.** A founder and its deepest living descendant, sculpted from their genomes. | [founder STL](plates/eternal-founder.stl) · [descendant STL](plates/eternal-descendant.stl) |
 
 [![Parent 153 and offspring 176, rendered from their recorded genomes](plates/inheritance.png)](plates/cell-176.stl)
 
@@ -67,6 +79,101 @@ node atlas/origin.mjs --live world735.ndjson
 ~~~
 
 Continuous mode runs while the process is active and the population survives. Each invocation starts from the founders. Use a new journal path for each run. The published results cover the fixed 10,000-tick window.
+
+## The tree of life
+
+[![485 cells of world 735 as a 3D tree. Time rises; each step outward is a generation; orange sparks mark cells that were eaten.](plates/tree.png)](plates/tree-735.stl)
+
+World 735 is where the first hunter appeared. [`atlas/tree.mjs`](atlas/tree.mjs) replays that run, checks all 421 births against the [archived journal](evidence/births.ndjson) and records how each of the 485 lives ended.
+
+<table>
+<tr>
+<td width="50%"><img src="plates/tree.gif" alt="The tree of life rotating once"></td>
+<td>
+
+| Fate in world 735 | Cells |
+|---|---:|
+| Starved | 228 |
+| Died of age (1,800 ticks) | 148 |
+| **Eaten by a hunter** | **76** |
+| Alive at tick 10,000 | 33 |
+
+Each vertical stroke is one life, from birth to death. Each horizontal bridge is a birth. A lineage gets a wedge of the circle in proportion to its size, so a founder whose line died out keeps only a sliver.
+
+**[Rotate the STL in GitHub ↗](plates/tree-735.stl)**<br>
+**[Scrub time and select any life ↗](public/tree.html)**
+
+</td>
+</tr>
+</table>
+
+The [interactive version](public/tree.html) is served with the web app. Run `npx serve public` and open `/tree.html`. Press **Play** to grow the tree from tick 0. Select a lifeline to light up its family and read its genome.
+
+## Strength in numbers
+
+> Does danger make cells stick together?
+
+Collective behaviour was the open question in the brief. GENESIS 03 adds a fifth heritable gene, **`flock`**, and the predators to test it against.
+
+[![Mean flock gene over 10,000 ticks. With five leviathans it falls from 0.15 to 0.096. Without them it falls to about 0.03.](plates/swarm.png)](evidence/swarm-summary.json)
+
+**The gene.** A cell with flock *f* turns toward the average heading and centre of nearby cells of its own feeding mode, keeps a little distance, and pays 0.01·*f* energy per tick. Following the group means sometimes ignoring food.
+
+**The danger.** Five **leviathans** patrol the pool. They never evolve, never eat and never die. Each one chases the nearest cell, and after a kill it rests for 40 ticks. The control pool is identical, minus the leviathans.
+
+**The only benefit.** Biologists call it the *confusion effect*. A cell caught among *n* grazers within 50 units escapes with probability *f* · (1 − 1/(1+*n*)). A lone cell, or one that doesn't school, has no protection.
+
+| 80 held-out worlds, tick 10,000 | Five leviathans | Control |
+|---|---:|---:|
+| Mean flock gene of grazers | **0.096** | 0.032 |
+| Local alignment of grazers (1 = moving in step) | **0.762** | 0.640 |
+| Worlds with more schooling than their twin | **48 / 71** | |
+| One-sided sign test | p = 0.002 | |
+| Bootstrap 95% interval, mean difference | 0.040 – 0.089 | |
+| Worlds driven extinct | 9 / 80 | 0 / 80 |
+
+**Schooling is not invented here.** The steering rule is written in the code. Evolution only sets how strongly each lineage follows it. Founders start between 0 and 0.3. In both pools the average falls. Grazers living with leviathans end with three times as much of it.
+
+**We report the miss, too.** The rules were tuned on development seeds 900–915 (14 of 16 favoured schooling). The first held-out check on seeds 734–749 came back **8 of 15**, no better than a coin. We then ran 64 more seeds, 1000–1063, with nothing changed (40 of 56). The table above pools both held-out panels. The [summary](evidence/swarm-summary.json) reports every panel separately. Extinct worlds have no grazers to measure and are excluded, so survivors may flatter the result.
+
+### Same world. Add danger.
+
+[![Side-by-side replay of world 1042: five leviathans on the left, the control pool on the right](plates/school.gif)](plates/school.mp4)
+
+*World 1042, ticks 9,400–10,000. Under predation its mean flock gene reached 0.39, the highest among the held-out worlds. Its twin without leviathans ended at 0.06. The selection is deliberate, so this is the most vivid case, not a typical one.* &nbsp; [Full film ↗](plates/school.mp4)
+
+[![Space-time tubes: grazers braid together while orange leviathan tubes cut through them](plates/school-3d.png)](plates/school.stl)
+
+The [sculpture](plates/school.stl) stacks the same 600 ticks vertically. Cells that travel together leave parallel tubes. The thick orange tubes are leviathans. [Rotate it ↗](plates/school.stl)
+
+~~~bash
+node atlas/swarm.mjs          # 192 runs, about 40 seconds → evidence/swarm.json
+node atlas/swarm-stats.mjs    # paired tests → evidence/swarm-summary.json
+node atlas/swarm.mjs --live   # an endless leviathan pool, one report per second
+~~~
+
+[Full method and limits](docs/SWARM.md) · [Model code](atlas/swarm.mjs) · [Tests](test/swarm.test.mjs)
+
+## The eternal pool
+
+> Continuous evolution, 24/7.
+
+One world now runs without restarting. Its clock started at **00:00 UTC on 21 December 2026** and ticks 15 times per second, the speed of the live web pool. Every six hours a [scheduled GitHub Action](.github/workflows/eternal.yml) restores the saved world, advances it to the present, commits the result and redraws the card below. If life goes extinct, the chronicle records it and a new age begins.
+
+[![Today's eternal pool. Updated by a scheduled run.](eternal/today.svg)](eternal/chronicle.ndjson)
+
+The eternal pool runs the full GENESIS 03 ecology: five genes, evolved hunters and five leviathans. Snapshots resume with no drift, and [a test](test/swarm.test.mjs) checks it.
+
+### 1,463 generations later
+
+[![A founder and its deepest descendant after 866,950 ticks, sculpted from their genomes](plates/eternal.png)](plates/eternal-descendant.stl)
+
+At the first snapshot, 16 hours after the epoch, every living cell belonged to **family 51**. Its deepest descendant had reached speed 1.00, the ceiling of the gene. A leviathan is still faster, at 2.6 units per tick against 2.32. Sense rose from 0.43 to 0.97. The portraits use the [specimen encoding](atlas/specimen.py) and add one rib for every 1/16 of flock. [Founder STL](plates/eternal-founder.stl) · [Descendant STL](plates/eternal-descendant.stl) · [Genomes](evidence/bestiary.json)
+
+~~~bash
+node atlas/eternal.mjs        # advance the eternal pool to now
+node atlas/bestiary.mjs && python3 atlas/bestiary.py
+~~~
 
 ## Counterfactual atlas &nbsp; / &nbsp; The GPT ADA experiment
 
@@ -198,6 +305,22 @@ console.log(endpoint(intact))         // { n: 38, leaders: [38], families: 1 }
 console.log(endpoint(edited))         // { n: 58, leaders: [46], families: 1 }
 console.log(compare(intact, edited))   // { flip: true, tv: 1 }
 ~~~
+
+</details>
+
+<details>
+<summary><b>Rebuild the GENESIS 03 plates and 3D models</b></summary>
+
+~~~bash
+npm ci --prefix atlas
+node atlas/tree.mjs                     # tree-735.stl, lifespans.json, public/tree-735.json
+python3 atlas/sculpt.py                 # tree.png, tree.gif
+node atlas/school.mjs && bash atlas/school.sh   # school.stl, school.mp4, school.gif
+python3 atlas/sculpt.py --school        # school-3d.png
+python3 atlas/swarm-plate.py            # swarm.png
+~~~
+
+The Python renderers need NumPy, Matplotlib, Pillow and OpenCV. All 3D files are binary STL, which GitHub shows in a rotating viewer.
 
 </details>
 
