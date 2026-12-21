@@ -1,0 +1,17 @@
+{
+  "seeds": 32,
+  "pairs": 1024,
+  "eligible": 1004,
+  "flips": 553,
+  "rate": 0.5507968127490039,
+  "clusterInterval": [
+    0.4403578528827038,
+    0.665
+  ],
+  "disjoint": 12,
+  "unchangedCounts": 11,
+  "firstDisjointFlip": [
+    734,
+    6
+  ]
+}

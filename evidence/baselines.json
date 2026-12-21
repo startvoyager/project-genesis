@@ -1,0 +1,9 @@
+{
+  "queries": 128,
+  "eligible": 125,
+  "brier": {
+    "logistic": 0.25662,
+    "coin": 0.25,
+    "trainingRate": 0.25679
+  }
+}
