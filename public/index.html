@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GENESIS · Attractor AI</title>
+  <meta
+    name="description"
+    content="Watch 64 founders compete for food. Follow a lineage, change its environment and replay evolution in your browser."
+  />
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <strong
+      ><svg
+        viewBox="0 0 42 42"
+        width="36"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+      >
+        <ellipse cx="21" cy="21" rx="8" ry="19" />
+        <ellipse cx="21" cy="21" rx="8" ry="19" transform="rotate(60 21 21)" />
+        <ellipse cx="21" cy="21" rx="8" ry="19" transform="rotate(-60 21 21)" />
+      </svg>
+      GENESIS</strong
+    ><span>Attractor AI</span
+    ><button id="join">Live pool</button><button id="guide">Field guide</button
+    ><button id="save">Export ↓</button>
+  </header>
+  <main>
+    <section>
+      <div class="bar">
+        <span id="status">● Live</span><span id="clock"></span
+        ><span id="seed"></span>
+      </div>
+      <canvas
+        id="ocean"
+        width="1600"
+        height="1040"
+        aria-label="Living organisms and food. Select a cell to inspect it."
+      ></canvas>
+      <div class="tools">
+        <button id="pause">Pause</button><button id="speed">1×</button
+        ><button id="reset">Replay</button><button id="fresh">New seed</button>
+      </div>
+    </section>
+    <aside>
+      <nav>
+        <button class="on" id="overview">Ecosystem</button
+        ><button id="inspect">Specimen</button>
+      </nav>
+      <div id="summary">
+        <div class="metrics" id="metrics"></div>
+        <div class="row">
+          <label>Population</label><small id="span"></small>
+        </div>
+        <canvas
+          width="600"
+          height="146"
+          id="graph"
+          aria-label="Population history"
+        ></canvas>
+        <div id="counts"></div>
+      </div>
+      <div id="detail" hidden>
+        <canvas id="portrait" width="600" height="310"></canvas>
+        <div id="genes"></div>
+        <button id="next">Next specimen</button>
+      </div>
+      <div class="settings">
+        <label
+          >Food supply <output id="supply"></output
+          ><input id="rain" type="range" min="0" max="100" value="55"
+        /></label>
+        <label
+          >Mutation chance <output id="rate"></output
+          ><input id="mutation" type="range" min="0" max="100" value="16"
+        /></label>
+      </div>
+    </aside>
+  </main>
+  <footer>
+    <span>◉ &nbsp; Select a cell to inspect its traits</span
+    ><span
+      >GENESIS &nbsp; / &nbsp; 01 &nbsp; · &nbsp; Artificial life
+      laboratory</span
+    >
+  </footer>
+  <dialog>
+    <form method="dialog"><button>Close ×</button></form>
+    <h2>Field guide</h2>
+    <p>
+      64 founders share one pool. The small green sparks are food. Each cell
+      spends energy to move and sense its surroundings. At 110 energy it splits
+      its reserves with a child.
+    </p>
+    <p>
+      Coral hunters can consume smaller cells. Mint, blue and violet grazers
+      feed on sparks. The rings around a selected cell mark its living
+      relatives.
+    </p>
+    <p>
+      Food supply sets the chance of a new spark per tick. Mutation chance
+      applies to each inherited trait. Replay uses the current sliders from tick
+      zero. Export saves this local world as JSON.
+    </p>
+    <p>
+      Live pool synchronizes visitors to the same 15-minute UTC cycle at 15
+      ticks per second. Pause, adjust a slider or change speed to fork a local
+      experiment. Reload without a seed to rejoin. If every lineage dies, replay
+      or start a new seed.
+    </p>
+  </dialog>
+  <script type="module" src="app.mjs"></script>
+</html>
