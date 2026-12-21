@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="420" viewBox="0 0 1440 420">
+<defs>
+<radialGradient id="sea" cx="74%" cy="47%" r="66%"><stop stop-color="#104763"/><stop offset="1" stop-color="#050d18"/></radialGradient>
+<linearGradient id="a"><stop stop-color="#837bff"/><stop offset=".5" stop-color="#68d5ff"/><stop offset="1" stop-color="#93ffe0"/></linearGradient>
+<g id="shell" stroke="url(#a)" fill="none" stroke-width="1.5">
+<ellipse rx="153.00" ry="103.00" transform="rotate(0)" opacity=".65"/>
+<ellipse rx="155.22" ry="102.79" transform="rotate(3.3)" opacity=".65"/>
+<ellipse rx="157.41" ry="102.16" transform="rotate(6.6)" opacity=".65"/>
+<ellipse rx="159.54" ry="101.12" transform="rotate(9.899999999999999)" opacity=".65"/>
+<ellipse rx="161.60" ry="99.69" transform="rotate(13.2)" opacity=".65"/>
+<ellipse rx="163.55" ry="97.90" transform="rotate(16.5)" opacity=".65"/>
+<ellipse rx="165.37" ry="95.76" transform="rotate(19.799999999999997)" opacity=".65"/>
+<ellipse rx="167.03" ry="93.31" transform="rotate(23.099999999999998)" opacity=".65"/>
+<ellipse rx="168.53" ry="90.59" transform="rotate(26.4)" opacity=".65"/>
+<ellipse rx="169.83" ry="87.64" transform="rotate(29.7)" opacity=".65"/>
+<ellipse rx="170.92" ry="84.51" transform="rotate(33)" opacity=".65"/>
+<ellipse rx="171.80" ry="81.25" transform="rotate(36.3)" opacity=".65"/>
+<ellipse rx="172.44" ry="77.91" transform="rotate(39.599999999999994)" opacity=".65"/>
+<ellipse rx="172.84" ry="74.54" transform="rotate(42.9)" opacity=".65"/>
+<ellipse rx="173.00" ry="71.19" transform="rotate(46.199999999999996)" opacity=".65"/>
+<ellipse rx="172.91" ry="67.91" transform="rotate(49.5)" opacity=".65"/>
+<ellipse rx="172.57" ry="64.76" transform="rotate(52.8)" opacity=".65"/>
+<ellipse rx="172.00" ry="61.79" transform="rotate(56.099999999999994)" opacity=".65"/>
+<ellipse rx="171.19" ry="59.04" transform="rotate(59.4)" opacity=".65"/>
+<ellipse rx="170.15" ry="56.55" transform="rotate(62.699999999999996)" opacity=".65"/>
+<ellipse rx="168.90" ry="54.37" transform="rotate(66)" opacity=".65"/>
+<ellipse rx="167.46" ry="52.52" transform="rotate(69.3)" opacity=".65"/>
+<ellipse rx="165.84" ry="51.04" transform="rotate(72.6)" opacity=".65"/>
+<ellipse rx="164.06" ry="49.95" transform="rotate(75.89999999999999)" opacity=".65"/>
+<ellipse rx="162.15" ry="49.27" transform="rotate(79.19999999999999)" opacity=".65"/>
+<ellipse rx="160.12" ry="49.00" transform="rotate(82.5)" opacity=".65"/>
+<ellipse rx="158.00" ry="49.16" transform="rotate(85.8)" opacity=".65"/>
+<ellipse rx="155.82" ry="49.73" transform="rotate(89.1)" opacity=".65"/>
+<ellipse rx="153.61" ry="50.72" transform="rotate(92.39999999999999)" opacity=".65"/>
+<ellipse rx="151.39" ry="52.09" transform="rotate(95.69999999999999)" opacity=".65"/>
+<ellipse rx="149.19" ry="53.84" transform="rotate(99)" opacity=".65"/>
+<ellipse rx="147.04" ry="55.94" transform="rotate(102.3)" opacity=".65"/>
+<ellipse rx="144.96" ry="58.35" transform="rotate(105.6)" opacity=".65"/>
+<ellipse rx="142.97" ry="61.04" transform="rotate(108.89999999999999)" opacity=".65"/>
+<ellipse rx="141.12" ry="63.96" transform="rotate(112.19999999999999)" opacity=".65"/>
+<ellipse rx="139.41" ry="67.06" transform="rotate(115.5)" opacity=".65"/>
+<ellipse rx="137.86" ry="70.31" transform="rotate(118.8)" opacity=".65"/>
+<ellipse rx="136.51" ry="73.64" transform="rotate(122.1)" opacity=".65"/>
+<ellipse rx="135.35" ry="77.02" transform="rotate(125.39999999999999)" opacity=".65"/>
+<ellipse rx="134.42" ry="80.37" transform="rotate(128.7)" opacity=".65"/>
+<ellipse rx="133.71" ry="83.66" transform="rotate(132)" opacity=".65"/>
+<ellipse rx="133.25" ry="86.83" transform="rotate(135.29999999999998)" opacity=".65"/>
+<ellipse rx="133.02" ry="89.83" transform="rotate(138.6)" opacity=".65"/>
+<ellipse rx="133.04" ry="92.61" transform="rotate(141.9)" opacity=".65"/>
+<ellipse rx="133.31" ry="95.13" transform="rotate(145.2)" opacity=".65"/>
+<ellipse rx="133.82" ry="97.36" transform="rotate(148.5)" opacity=".65"/>
+<ellipse rx="134.57" ry="99.25" transform="rotate(151.79999999999998)" opacity=".65"/>
+<ellipse rx="135.54" ry="100.78" transform="rotate(155.1)" opacity=".65"/>
+<ellipse rx="136.73" ry="101.92" transform="rotate(158.39999999999998)" opacity=".65"/>
+<ellipse rx="138.12" ry="102.66" transform="rotate(161.7)" opacity=".65"/>
+<ellipse rx="139.70" ry="102.99" transform="rotate(165)" opacity=".65"/>
+<ellipse rx="141.44" ry="102.89" transform="rotate(168.29999999999998)" opacity=".65"/>
+<ellipse rx="143.32" ry="102.37" transform="rotate(171.6)" opacity=".65"/>
+<ellipse rx="145.32" ry="101.44" transform="rotate(174.89999999999998)" opacity=".65"/>
+<ellipse rx="147.41" ry="100.11" transform="rotate(178.2)" opacity=".65"/>
+</g></defs>
+<rect width="1440" height="420" fill="url(#sea)"/>
+<g transform="translate(1070 210)"><use href="#shell"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="70s" repeatCount="indefinite"/></use><circle r="42" stroke="#90ffe1" fill="none" stroke-dasharray="1 5"/><circle r="8" fill="#90ffe1"/></g>
+<g font-family="monospace" font-size="17" letter-spacing="3" fill="#97f6de"><text x="84" y="95">ATTRACTOR AI   /   FIELD SERIES 01</text>
+<text x="80" y="245" font-family="Arial,sans-serif" font-size="138" font-weight="bold" letter-spacing="9" fill="#f3faff">GENESIS</text>
+<text x="86" y="323" fill="#bbcee0">64 FOUNDERS   /   ONE SHARED POOL</text></g></svg>

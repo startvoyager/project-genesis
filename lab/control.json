@@ -1,0 +1,67 @@
+{
+  "seed": 731,
+  "rain": 55,
+  "mutation": 0,
+  "samples": [
+    {
+      "tick": 0,
+      "living": 64,
+      "births": 0,
+      "deaths": 0,
+      "kills": 0,
+      "mutations": 0,
+      "families": 64,
+      "generation": 0
+    },
+    {
+      "tick": 200,
+      "living": 107,
+      "births": 51,
+      "deaths": 8,
+      "kills": 8,
+      "mutations": 0,
+      "families": 60,
+      "generation": 2
+    },
+    {
+      "tick": 600,
+      "living": 95,
+      "births": 65,
+      "deaths": 34,
+      "kills": 27,
+      "mutations": 0,
+      "families": 49,
+      "generation": 3
+    },
+    {
+      "tick": 1200,
+      "living": 49,
+      "births": 77,
+      "deaths": 92,
+      "kills": 51,
+      "mutations": 0,
+      "families": 24,
+      "generation": 4
+    },
+    {
+      "tick": 3000,
+      "living": 45,
+      "births": 136,
+      "deaths": 155,
+      "kills": 55,
+      "mutations": 0,
+      "families": 8,
+      "generation": 6
+    },
+    {
+      "tick": 10000,
+      "living": 48,
+      "births": 359,
+      "deaths": 375,
+      "kills": 55,
+      "mutations": 0,
+      "families": 4,
+      "generation": 17
+    }
+  ]
+}
