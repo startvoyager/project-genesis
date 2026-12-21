@@ -1,4 +1,4 @@
-// The eternal pool. One GENESIS world that never restarts while life lasts.
+// The eternal pool. One Project Genesis world that never restarts while life lasts.
 // The clock runs at 15 ticks per second of wall time, the speed of the live
 // web pool, counted from the epoch below. Each invocation restores the saved
 // world, advances it to the present and records one line in the chronicle.

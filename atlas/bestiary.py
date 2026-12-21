@@ -38,7 +38,7 @@ def normals(t):
 fig = plt.figure(figsize=(16, 9), dpi=110, facecolor=ink)
 def label(x, y, s, size, color='white', font='Inter', **kw):
     fig.text(x, y, s, fontsize=size, color=color, fontfamily=font, **kw)
-label(.045, .92, 'GENESIS   /   03', 14, cream)
+label(.045, .92, 'PROJECT GENESIS   /   03', 14, cream)
 label(.955, .92, f"ETERNAL POOL   +   AGE {B['age']}   +   TICK {B['tick']:,}", 14, cream, ha='right')
 fig.add_artist(plt.Line2D([.045, .955], [.895, .895], color='#2a2a27', lw=1))
 label(.045, .8, f"{B['descendant']['generation']:,} generations later.", 40, 'white', 'Inter', fontweight='bold')

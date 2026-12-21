@@ -82,7 +82,7 @@ def frame(phi, size=(9, 9), title=True, dpi=100):
     ax.scatter(E[:, 0], E[:, 2], s=size[0] * 2.2, color='#ffb38a', edgecolors='none', zorder=5)
     ax.scatter(E[:, 0], E[:, 2], s=size[0] * 9, color='#ff5827', alpha=.25, edgecolors='none', zorder=4)
     if title:
-        fig.text(.05, .94, 'GENESIS  ·  World 735  ·  Tree of life', color=cream, fontsize=13, fontfamily='Inter')
+        fig.text(.05, .94, 'PROJECT GENESIS  ·  World 735  ·  Tree of life', color=cream, fontsize=13, fontfamily='Inter')
         fig.text(.05, .06, 'Time rises over 10,000 ticks.  Radius is generation.', color='#8a877f', fontsize=10, fontfamily='Inter')
     return fig
 
@@ -90,7 +90,7 @@ if __name__ == '__main__' and '--school' not in sys.argv:
     fig = frame(.6, size=(16, 9), title=False, dpi=110)
     ax = fig.axes[0]
     ax.set_xlim(-200, 120); ax.set_ylim(-95, 85)
-    fig.text(.045, .92, 'GENESIS', color=cream, fontsize=14, fontfamily='Inter', fontweight='semibold'); fig.text(.955, .92, 'World 735  ·  Tree of life', color='#8a877f', fontsize=14, fontfamily='Inter', ha='right')
+    fig.text(.045, .92, 'PROJECT GENESIS', color=cream, fontsize=14, fontfamily='Inter', fontweight='semibold'); fig.text(.955, .92, 'World 735  ·  Tree of life', color='#8a877f', fontsize=14, fontfamily='Inter', ha='right')
     fig.text(.045, .83, '485 lives.\nOne family tree.', color='white', fontsize=44, fontweight='bold', fontfamily='Inter', linespacing=1.1, va='top')
     fig.text(.047, .63, 'Every cell born in world 735, replayed\nfrom its recorded genome and parent.', color='#c9c4b8', fontsize=14, fontfamily='Inter', va='top', linespacing=1.4)
     stats = [('Starved', 228, '#c9c4b8'), ('Died of age', 148, '#c9c4b8'), ('Eaten', 76, '#ff5827'), ('Alive at tick 10,000', 33, '#9beedd')]
@@ -145,7 +145,7 @@ def school():
     rgb = (C * (.15 + .85 * light[:, None].clip(0, 1)) + .2 * ((1 - np.abs(n[:, 1])) ** 3)[:, None]).clip(0, 1)
     ax.add_collection(PolyCollection(P[order][:, :, [0, 2]], facecolors=rgb[order], edgecolors=rgb[order], linewidths=.25))
     ax.set_xlim(-232, 106); ax.set_ylim(-88, 102)
-    fig.text(.045, .92, 'GENESIS', color=cream, fontsize=14, fontfamily='Inter', fontweight='semibold'); fig.text(.955, .92, 'World 1042  ·  Space-time', color='#8a877f', fontsize=14, fontfamily='Inter', ha='right')
+    fig.text(.045, .92, 'PROJECT GENESIS', color=cream, fontsize=14, fontfamily='Inter', fontweight='semibold'); fig.text(.955, .92, 'World 1042  ·  Space-time', color='#8a877f', fontsize=14, fontfamily='Inter', ha='right')
     fig.text(.045, .83, 'Schools leave\nbraids.', color='white', fontsize=44, fontweight='bold', fontfamily='Inter', va='top', linespacing=1.1)
     fig.text(.047, .63, 'Ticks 9,400 to 10,000 rise from the floor.\nMint tubes are grazers. Orange tubes are\nthe five leviathans hunting them.', color='#c9c4b8', fontsize=14, fontfamily='Inter', va='top', linespacing=1.45)
     fig.text(.045, .07, 'Height is time.  Parallel tubes are cells moving together.', color='#8a877f', fontsize=11, fontfamily='Inter')

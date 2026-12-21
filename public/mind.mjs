@@ -1,4 +1,4 @@
-// GENESIS 05 / Minds.
+// Project Genesis 05 / Minds.
 // Cells no longer follow a steering rule. Each carries a small neural network
 // whose 80 weights are its genome. The network sees the nearest food, the
 // nearest leviathan and the nearest neighbour, and decides how to turn and how
@@ -37,6 +37,7 @@ export class MindWorld {
     }
     this.leviathans = Array.from({ length: leviathans }, () => ({ ...this.point(), angle: this.random() * 2 * Math.PI, rest: 0 }));
     this.x = new Float64Array(IN);
+    this.genes = GENES;
   }
   random() {
     this.state = (Math.imul(this.state, 1664525) + 1013904223) >>> 0;
@@ -83,8 +84,26 @@ export class MindWorld {
       x[7] = Math.sin(b); x[8] = Math.cos(b); x[9] = 1 - Math.sqrt(nb) / EYE;
     }
     x[10] = Math.min(1, c.energy / 110);
-    return { target, reach: best };
+    return { target, reach: best, near };
   }
+
+  // One cell's tick: perceive, think, move, eat, pay.
+  act(c) {
+    const { target, reach } = this.sense(c);
+    const [turn, thrust] = think(c.brain, this.x);
+    c.angle += 0.5 * turn + (this.random() - 0.5) * 0.1;
+    const stride = 0.5 + 1.9 * thrust;
+    c.x += Math.cos(c.angle) * stride; c.y += Math.sin(c.angle) * stride;
+    if (c.x < 0 || c.x > W) c.angle = Math.PI - c.angle;
+    if (c.y < 0 || c.y > H) c.angle = -c.angle;
+    c.x = Math.min(W, Math.max(0, c.x)); c.y = Math.min(H, Math.max(0, c.y));
+    if (this.arena) return;
+    if (target >= 0 && reach < 64) { c.energy += 16; this.food.splice(target, 1); this.eaten++; }
+    c.energy -= 0.04 + 0.09 * thrust * thrust;
+    if (++c.age >= 2000) c.energy = 0;
+  }
+
+  settle() {}
 
   step() {
     this.tick++;
@@ -108,28 +127,15 @@ export class MindWorld {
       L.x = Math.min(W, Math.max(0, L.x)); L.y = Math.min(H, Math.max(0, L.y));
     }
     if (!this.arena && this.food.length < 450 && this.random() * 100 < this.rain) this.food.push(this.point());
-    for (const c of this.cells) {
-      if (c.energy <= 0) continue;
-      const { target, reach } = this.sense(c);
-      const [turn, thrust] = think(c.brain, this.x);
-      c.angle += 0.5 * turn + (this.random() - 0.5) * 0.1;
-      const stride = 0.5 + 1.9 * thrust;
-      c.x += Math.cos(c.angle) * stride; c.y += Math.sin(c.angle) * stride;
-      if (c.x < 0 || c.x > W) c.angle = Math.PI - c.angle;
-      if (c.y < 0 || c.y > H) c.angle = -c.angle;
-      c.x = Math.min(W, Math.max(0, c.x)); c.y = Math.min(H, Math.max(0, c.y));
-      if (this.arena) continue;
-      if (target >= 0 && reach < 64) { c.energy += 16; this.food.splice(target, 1); this.eaten++; }
-      c.energy -= 0.04 + 0.09 * thrust * thrust;
-      if (++c.age >= 2000) c.energy = 0;
-    }
+    for (const c of this.cells) if (c.energy > 0) this.act(c);
+    this.settle();
     const before = this.cells.length;
     this.cells = this.cells.filter((c) => c.energy > 0);
     this.deaths += before - this.cells.length;
     if (!this.arena) for (const p of this.cells.slice()) {
       if (p.energy < 110 || this.cells.length >= LIMIT) continue;
       const brain = Float64Array.from(p.brain);
-      for (let k = 0; k < GENES; k++) if (this.random() < this.mutation) brain[k] += this.gauss() * this.sigma;
+      for (let k = 0; k < this.genes; k++) if (this.random() < this.mutation) brain[k] += this.gauss() * this.sigma;
       p.energy /= 2;
       this.cells.push({ id: ++this.serial, family: p.family, generation: p.generation + 1, x: p.x, y: p.y, angle: this.random() * 2 * Math.PI, age: 0, energy: p.energy, brain });
     }

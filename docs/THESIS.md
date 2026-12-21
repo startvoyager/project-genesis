@@ -1,10 +1,10 @@
 # Research thesis / What makes a simulated result robust?
 
-[GENESIS](../README.md) · [Evidence](../evidence/summary.json) · [Evaluation protocol](ADA.md)
+[Project Genesis](../README.md) · [Evidence](../evidence/summary.json) · [Evaluation protocol](ADA.md)
 
 A team evaluating an autonomous policy sees it finish first in a simulated environment. The practical question is how much that result depends on the starting state. If one small edit changes the ranking, the team needs a way to replay the failure, locate the first split and quantify its frequency.
 
-GENESIS explores this problem in a setting where every rule can be inspected. One hundred small changes are easy to describe. The difficult part is ensuring the other actors still face comparable noise and turning all those replays into a decision a researcher can audit.
+Project Genesis explores this problem in a setting where every rule can be inspected. One hundred small changes are easy to describe. The difficult part is ensuring the other actors still face comparable noise and turning all those replays into a decision a researcher can audit.
 
 ## What this release establishes
 

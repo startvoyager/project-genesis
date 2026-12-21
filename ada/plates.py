@@ -9,7 +9,7 @@ C = json.load(open('evidence/creation.json'))
 ink, hot, cream, grey, line, mint = '#08090a', '#ff5827', '#efe6d8', '#8a877f', '#26262a', '#9beedd'
 fig = plt.figure(figsize=(16, 9), dpi=110, facecolor=ink)
 T = lambda x, y, s, size, color=cream, weight='normal', family='Inter', **k: fig.text(x, y, s, fontsize=size, color=color, fontweight=weight, fontfamily=family, **k)
-T(.045, .92, 'GENESIS', 14, weight='semibold'); T(.955, .92, 'The creation loop  ·  reference run', 14, grey, ha='right')
+T(.045, .92, 'PROJECT GENESIS', 14, weight='semibold'); T(.955, .92, 'The creation loop  ·  reference run', 14, grey, ha='right')
 T(.045, .80, 'Rewrite the laws. Measure the life.', 40, 'white', 'semibold', 'Inter Display')
 
 ax = fig.add_axes([.07, .15, .5, .55], facecolor=ink)

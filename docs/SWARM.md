@@ -1,6 +1,6 @@
 # Strength in numbers · method and limits
 
-[GENESIS](../README.md#strength-in-numbers) · [Model](../atlas/swarm.mjs) · [Statistics](../atlas/swarm-stats.mjs) · [Runs](../evidence/swarm.json) · [Summary](../evidence/swarm-summary.json) · [Tests](../test/swarm.test.mjs)
+[Project Genesis](../README.md#strength-in-numbers) · [Model](../atlas/swarm.mjs) · [Statistics](../atlas/swarm-stats.mjs) · [Runs](../evidence/swarm.json) · [Summary](../evidence/swarm-summary.json) · [Tests](../test/swarm.test.mjs)
 
 ## Question
 
@@ -49,7 +49,7 @@ The bootstrap resamples the 71 paired differences 20,000 times with a fixed gene
 - **Survivorship.** 9 of 80 leviathan pools went extinct and are excluded from paired comparisons. If predation removed low-flock worlds preferentially, the effect is overstated.
 - **Decline, not rise.** The mean gene falls in both pools. Under these rules, predation slows the loss of schooling. It does not drive schooling up from low values on average.
 - **One ecology.** All numbers depend on the constants above. Different costs or radii can remove the effect. The development scan included settings where it was absent.
-- **Related work.** Evolving swarming under predator confusion is an established line of research in artificial life (for example Olson et al., *J. R. Soc. Interface*, 2013). GENESIS 03 is a small, reproducible instance of that idea, not a new finding about it.
+- **Related work.** Evolving swarming under predator confusion is an established line of research in artificial life (for example Olson et al., *J. R. Soc. Interface*, 2013). Project Genesis 03 is a small, reproducible instance of that idea, not a new finding about it.
 
 ## Reproduce
 

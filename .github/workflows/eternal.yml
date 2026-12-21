@@ -1,6 +1,6 @@
 name: Eternal pool
 
-# Advances the eternal GENESIS world to the present every six hours and
+# Advances the eternal Project Genesis world to the present every six hours and
 # commits the new state, chronicle line and portrait.
 on:
   schedule:

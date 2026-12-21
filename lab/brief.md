@@ -1,4 +1,4 @@
-# GENESIS / GPT-Ada research brief
+# Project Genesis / GPT-Ada research brief
 
 Which changes in family retention merit a follow-up experiment?
 Each world begins with 64 founders. Rain is the percentage chance

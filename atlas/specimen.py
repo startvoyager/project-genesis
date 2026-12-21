@@ -37,7 +37,7 @@ def normals(t):
 fig = plt.figure(figsize=(14,6),facecolor=ink)
 def label(x,y,s,size,color='white',font='Inter'):
     fig.text(x,y,s,fontsize=size,color=color,fontfamily=font)
-label(.045,.89,'GENESIS    /    DIGITAL MORPHOLOGY                                      WORLD   735',15,mint)
+label(.045,.89,'PROJECT GENESIS    /    DIGITAL MORPHOLOGY                                      WORLD   735',15,mint)
 for k,i in enumerate([153,176]):
     t = shell(i)
     with open(f'plates/cell-{i}.stl','wb') as f:

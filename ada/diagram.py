@@ -9,7 +9,7 @@ out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-fami
        '<defs><radialGradient id="g" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#14181a"/><stop offset="1" stop-color="#08090a"/></radialGradient>'
        '<filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter></defs>',
        f'<rect width="{W}" height="{H}" rx="28" fill="url(#g)"/>',
-       '<text x="70" y="86" fill="#efe6d8" font-size="20" font-weight="600">GENESIS</text>',
+       '<text x="70" y="86" fill="#efe6d8" font-size="20" font-weight="600">PROJECT GENESIS</text>',
        f'<text x="{W-70}" y="86" fill="#8a877f" font-size="20" text-anchor="end">How a universe gets made</text>']
 N = 10
 layers = [

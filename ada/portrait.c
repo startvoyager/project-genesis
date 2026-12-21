@@ -1,6 +1,6 @@
 // Sphere-traced portrait of one genome. Writes a binary PPM to stdout.
 //   gcc -O3 -march=native -ffast-math ada/portrait.c -lm -o /tmp/portrait
-//   /tmp/portrait W H speed sense size diet flock threshold > cell.ppm
+//   /tmp/portrait W H speed sense size diet flock threshold [yaw] > cell.ppm
 #include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -22,7 +22,8 @@ static float map(v3 p) {
   float ribs = 5.f + roundf(14.f * flock);
   d -= 0.05f * b * cosf(ribs * th + 4.f * sense * u) * taper;          // ribs: flock, twist: sense
   d += 0.018f * sinf(11.f * p.x) * sinf(11.f * p.y) * sinf(11.f * p.z); // pores
-  float hunter = diet > thr ? 0.35f + 1.6f * (diet - thr) : 0.f;
+  float hs = fminf(1.f, fmaxf(0.f, (diet - thr + 0.03f) / 0.06f)); hs = hs * hs * (3.f - 2.f * hs);
+  float hunter = hs * (0.35f + 1.6f * fmaxf(0.f, diet - thr));
   float s1 = powf(0.5f + 0.5f * cosf(6.f * th + 3.f * u), 14.f) * powf(0.5f + 0.5f * cosf(9.f * u), 10.f);
   d -= (0.07f * sense + hunter) * b * s1 * taper;                        // cilia, or spines on a hunter
   // The body is a thin shell cut into lace by a gyroid, around a solid nucleus.
@@ -43,9 +44,10 @@ static v3 normal(v3 p) {
 int main(int c, char **v) {
   int W = atoi(v[1]), H = atoi(v[2]), S = 3;
   for (int i = 0; i < 6; i++) G[i] = atof(v[3 + i]);
-  int hunter = G[3] > G[5];
-  v3 glow = hunter ? V(1.f, 0.27f, 0.08f) : V(0.35f, 0.95f, 0.82f);
-  float cy = cosf(0.62f), sy = sinf(0.62f), cp = cosf(0.42f), sp = sinf(0.42f);
+  float hb = fminf(1.f, fmaxf(0.f, (G[3] - G[5] + 0.03f) / 0.06f)); hb = hb * hb * (3.f - 2.f * hb);
+  v3 glow = add(mul(V(0.35f, 0.95f, 0.82f), 1.f - hb), mul(V(1.f, 0.27f, 0.08f), hb));
+  float yaw = c > 9 ? atof(v[9]) : 0.62f;
+  float cy = cosf(yaw), sy = sinf(yaw), cp = cosf(0.42f), sp = sinf(0.42f);
   unsigned char *img = malloc(W * H * 3);
   #pragma omp parallel for
   for (int j = 0; j < H; j++)

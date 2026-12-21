@@ -15,7 +15,7 @@ function text(s, x, y, size, color = ivory, font = "mono", align = "left") {
   g.fillStyle = color;
   g.font =
     font === "mono"
-      ? size + 'px "DejaVu Sans Mono", monospace'
+      ? '500 ' + size + 'px Inter'
       : "bold " + size + 'px "Inter", sans-serif';
   g.fillText(String(s), x, y);
 }
@@ -39,7 +39,7 @@ function clear() {
 }
 function header(title, code) {
   clear();
-  text("G   /   02     +     GENESIS", 54, 53, 20, ivory);
+  text("G   /   02     +     PROJECT GENESIS", 54, 53, 20, ivory);
   text("ATTRACTOR AI     /     " + code, 1546, 53, 19, gray, "mono", "right");
   line(54, 80, 1546, 80);
   text(title, 52, 157, 58, ivory, "sans");

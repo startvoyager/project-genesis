@@ -46,7 +46,7 @@ label(
   60,
   64,
   20,
-  "GENESIS    /    02                                          FIG. 04      +      EXPLODED VIEW",
+  "PROJECT GENESIS    /    02                                          FIG. 04      +      EXPLODED VIEW",
 );
 line([60, 90], [1540, 90]);
 label(56, 169, 61, "Anatomy of a fork", ink, true);

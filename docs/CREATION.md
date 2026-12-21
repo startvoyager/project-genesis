@@ -1,6 +1,6 @@
 # The creation loop · method and limits
 
-[GENESIS](../README.md#how-a-universe-gets-made) · [Loop](../ada/create.mjs) · [Universe](../ada/universe.mjs) · [Life index](../ada/vitals.mjs) · [Model interface](../ada/model.mjs) · [Archive](../evidence/creation.json)
+[Project Genesis](../README.md#how-a-universe-gets-made) · [Loop](../ada/create.mjs) · [Universe](../ada/universe.mjs) · [Life index](../ada/vitals.mjs) · [Model interface](../ada/model.mjs) · [Archive](../evidence/creation.json)
 
 ## Question
 
@@ -8,7 +8,7 @@ A creator may set 23 physical constants and nothing else. How alive can it make 
 
 ## What is fixed
 
-The pool (1000 × 650), 320 initial food particles, 64 founders with five genes, the steering rules, the order in which cells act and the 240-cell cap. `Universe` extends the GENESIS 03 world; with default laws the two produce identical states, checked in `test/creation.test.mjs`.
+The pool (1000 × 650), 320 initial food particles, 64 founders with five genes, the steering rules, the order in which cells act and the 240-cell cap. `Universe` extends the Project Genesis 03 world; with default laws the two produce identical states, checked in `test/creation.test.mjs`.
 
 ## One round
 

@@ -17,7 +17,7 @@ g.fillStyle = "#08090a";
 g.fillRect(0, 0, 2400, 1280);
 g.fillStyle = "#efe6d8";
 g.font = "600 26px Inter";
-g.fillText("GENESIS", 90, 100);
+g.fillText("PROJECT GENESIS", 90, 100);
 g.fillStyle = "#8a877f";
 g.font = "26px Inter";
 g.textAlign = "right";

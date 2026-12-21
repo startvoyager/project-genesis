@@ -1,4 +1,4 @@
-"""Plate for GENESIS 03. Run from the repository root after node atlas/swarm.mjs
+"""Plate for Project Genesis 03. Run from the repository root after node atlas/swarm.mjs
 and node atlas/swarm-stats.mjs. Writes plates/swarm.png."""
 import json
 import numpy as np
@@ -12,7 +12,7 @@ ink, hot, cream, grey, line = '#0b0d0c', '#ff5827', '#efe6d8', '#8a877f', '#2a2a
 mono = 'Inter'
 
 fig = plt.figure(figsize=(16, 9), dpi=110, facecolor=ink)
-fig.text(.045, .92, 'GENESIS', color=cream, fontsize=14, fontfamily='Inter')
+fig.text(.045, .92, 'PROJECT GENESIS', color=cream, fontsize=14, fontfamily='Inter')
 fig.text(.955, .92, 'Strength in numbers  ·  80 held-out worlds', color=cream, fontsize=14, fontfamily='Inter', ha='right')
 fig.add_artist(plt.Line2D([.045, .955], [.895, .895], color=line, lw=1))
 fig.text(.045, .8, 'Danger keeps the school together.', color='white', fontsize=40, fontweight='bold', fontfamily='Inter')

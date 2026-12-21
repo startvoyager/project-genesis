@@ -1,0 +1,906 @@
+{
+ "summary": {
+  "worlds": 32,
+  "resolved": 32,
+  "ticks": 30000,
+  "alarm": {
+   "leviathans": 0.001,
+   "control": 0.017,
+   "positiveWithLeviathans": 17,
+   "twoSidedSign": 0.86
+  },
+  "foodCall": {
+   "leviathans": 0.013,
+   "control": 0.029,
+   "positiveWithLeviathans": 20,
+   "twoSidedSign": 0.215
+  },
+  "hearThrust": {
+   "leviathans": 0.025,
+   "control": -0.004,
+   "positiveWithLeviathans": 19,
+   "twoSidedSign": 0.377
+  },
+  "hearToward": {
+   "leviathans": 0.014,
+   "control": 0.03,
+   "positiveWithLeviathans": 16,
+   "twoSidedSign": 1
+  },
+  "arena": {
+   "of": 64,
+   "intact": 48.281,
+   "deaf": 49.188,
+   "noise": 47.375,
+   "deafWorse": 17,
+   "deafBetter": 13,
+   "twoSidedSign": 0.585
+  }
+ },
+ "runs": [
+  {
+   "seed": 100,
+   "leviathans": {
+    "alive": 76,
+    "alarm": 0.075,
+    "foodCall": 0.065,
+    "hearThrust": 0.078,
+    "hearToward": 0.062,
+    "caught": {
+     "intact": 35,
+     "deaf": 33,
+     "noise": 36
+    }
+   },
+   "control": {
+    "alive": 83,
+    "alarm": -0.097,
+    "foodCall": -0.062,
+    "hearThrust": 0.017,
+    "hearToward": 0.002,
+    "caught": {
+     "intact": 56,
+     "deaf": 50,
+     "noise": 56
+    }
+   }
+  },
+  {
+   "seed": 101,
+   "leviathans": {
+    "alive": 79,
+    "alarm": -0.032,
+    "foodCall": 0.025,
+    "hearThrust": 0.073,
+    "hearToward": -0.022,
+    "caught": {
+     "intact": 43,
+     "deaf": 42,
+     "noise": 41
+    }
+   },
+   "control": {
+    "alive": 89,
+    "alarm": -0.061,
+    "foodCall": 0.009,
+    "hearThrust": -0.053,
+    "hearToward": -0.016,
+    "caught": {
+     "intact": 60,
+     "deaf": 56,
+     "noise": 54
+    }
+   }
+  },
+  {
+   "seed": 102,
+   "leviathans": {
+    "alive": 67,
+    "alarm": -0.17,
+    "foodCall": -0.059,
+    "hearThrust": 0.003,
+    "hearToward": -0.053,
+    "caught": {
+     "intact": 57,
+     "deaf": 56,
+     "noise": 56
+    }
+   },
+   "control": {
+    "alive": 79,
+    "alarm": 0.006,
+    "foodCall": 0.008,
+    "hearThrust": -0.066,
+    "hearToward": -0.039,
+    "caught": {
+     "intact": 59,
+     "deaf": 54,
+     "noise": 57
+    }
+   }
+  },
+  {
+   "seed": 103,
+   "leviathans": {
+    "alive": 77,
+    "alarm": -0.048,
+    "foodCall": -0.039,
+    "hearThrust": 0.047,
+    "hearToward": -0.017,
+    "caught": {
+     "intact": 43,
+     "deaf": 50,
+     "noise": 36
+    }
+   },
+   "control": {
+    "alive": 97,
+    "alarm": 0.018,
+    "foodCall": 0.044,
+    "hearThrust": -0.087,
+    "hearToward": -0.014,
+    "caught": {
+     "intact": 58,
+     "deaf": 49,
+     "noise": 59
+    }
+   }
+  },
+  {
+   "seed": 104,
+   "leviathans": {
+    "alive": 62,
+    "alarm": 0.004,
+    "foodCall": 0.008,
+    "hearThrust": 0.144,
+    "hearToward": 0.094,
+    "caught": {
+     "intact": 54,
+     "deaf": 56,
+     "noise": 45
+    }
+   },
+   "control": {
+    "alive": 96,
+    "alarm": 0.094,
+    "foodCall": 0.075,
+    "hearThrust": -0.026,
+    "hearToward": -0.03,
+    "caught": {
+     "intact": 56,
+     "deaf": 53,
+     "noise": 59
+    }
+   }
+  },
+  {
+   "seed": 105,
+   "leviathans": {
+    "alive": 68,
+    "alarm": -0.002,
+    "foodCall": 0.056,
+    "hearThrust": -0.003,
+    "hearToward": -0.041,
+    "caught": {
+     "intact": 53,
+     "deaf": 57,
+     "noise": 42
+    }
+   },
+   "control": {
+    "alive": 96,
+    "alarm": 0.085,
+    "foodCall": 0.114,
+    "hearThrust": -0.032,
+    "hearToward": 0.021,
+    "caught": {
+     "intact": 64,
+     "deaf": 58,
+     "noise": 57
+    }
+   }
+  },
+  {
+   "seed": 106,
+   "leviathans": {
+    "alive": 69,
+    "alarm": -0.025,
+    "foodCall": -0.047,
+    "hearThrust": -0.014,
+    "hearToward": 0.024,
+    "caught": {
+     "intact": 51,
+     "deaf": 54,
+     "noise": 55
+    }
+   },
+   "control": {
+    "alive": 94,
+    "alarm": 0.073,
+    "foodCall": 0.006,
+    "hearThrust": -0.039,
+    "hearToward": 0.107,
+    "caught": {
+     "intact": 59,
+     "deaf": 52,
+     "noise": 52
+    }
+   }
+  },
+  {
+   "seed": 107,
+   "leviathans": {
+    "alive": 68,
+    "alarm": -0.042,
+    "foodCall": 0.013,
+    "hearThrust": -0.073,
+    "hearToward": 0.061,
+    "caught": {
+     "intact": 44,
+     "deaf": 36,
+     "noise": 45
+    }
+   },
+   "control": {
+    "alive": 86,
+    "alarm": -0.003,
+    "foodCall": 0.014,
+    "hearThrust": -0.065,
+    "hearToward": 0.031,
+    "caught": {
+     "intact": 52,
+     "deaf": 46,
+     "noise": 55
+    }
+   }
+  },
+  {
+   "seed": 108,
+   "leviathans": {
+    "alive": 68,
+    "alarm": -0.087,
+    "foodCall": -0.021,
+    "hearThrust": 0.009,
+    "hearToward": 0.016,
+    "caught": {
+     "intact": 49,
+     "deaf": 46,
+     "noise": 56
+    }
+   },
+   "control": {
+    "alive": 90,
+    "alarm": -0.018,
+    "foodCall": 0.028,
+    "hearThrust": 0.02,
+    "hearToward": 0.016,
+    "caught": {
+     "intact": 58,
+     "deaf": 57,
+     "noise": 56
+    }
+   }
+  },
+  {
+   "seed": 109,
+   "leviathans": {
+    "alive": 79,
+    "alarm": -0.059,
+    "foodCall": 0.097,
+    "hearThrust": -0.044,
+    "hearToward": 0.029,
+    "caught": {
+     "intact": 50,
+     "deaf": 43,
+     "noise": 47
+    }
+   },
+   "control": {
+    "alive": 87,
+    "alarm": 0.092,
+    "foodCall": -0.009,
+    "hearThrust": -0.04,
+    "hearToward": 0.088,
+    "caught": {
+     "intact": 63,
+     "deaf": 56,
+     "noise": 63
+    }
+   }
+  },
+  {
+   "seed": 110,
+   "leviathans": {
+    "alive": 78,
+    "alarm": 0.014,
+    "foodCall": -0.106,
+    "hearThrust": 0.151,
+    "hearToward": -0.066,
+    "caught": {
+     "intact": 56,
+     "deaf": 57,
+     "noise": 50
+    }
+   },
+   "control": {
+    "alive": 87,
+    "alarm": -0.053,
+    "foodCall": 0.064,
+    "hearThrust": -0.085,
+    "hearToward": 0.09,
+    "caught": {
+     "intact": 60,
+     "deaf": 54,
+     "noise": 60
+    }
+   }
+  },
+  {
+   "seed": 111,
+   "leviathans": {
+    "alive": 72,
+    "alarm": 0.168,
+    "foodCall": 0.287,
+    "hearThrust": 0.014,
+    "hearToward": -0.002,
+    "caught": {
+     "intact": 51,
+     "deaf": 51,
+     "noise": 50
+    }
+   },
+   "control": {
+    "alive": 83,
+    "alarm": -0.086,
+    "foodCall": 0.007,
+    "hearThrust": -0.118,
+    "hearToward": 0.043,
+    "caught": {
+     "intact": 59,
+     "deaf": 57,
+     "noise": 57
+    }
+   }
+  },
+  {
+   "seed": 112,
+   "leviathans": {
+    "alive": 75,
+    "alarm": 0.026,
+    "foodCall": 0.042,
+    "hearThrust": 0.07,
+    "hearToward": 0.089,
+    "caught": {
+     "intact": 47,
+     "deaf": 47,
+     "noise": 48
+    }
+   },
+   "control": {
+    "alive": 94,
+    "alarm": 0.006,
+    "foodCall": 0.103,
+    "hearThrust": 0.012,
+    "hearToward": -0.003,
+    "caught": {
+     "intact": 54,
+     "deaf": 54,
+     "noise": 55
+    }
+   }
+  },
+  {
+   "seed": 113,
+   "leviathans": {
+    "alive": 76,
+    "alarm": 0.011,
+    "foodCall": -0.13,
+    "hearThrust": -0.062,
+    "hearToward": 0.069,
+    "caught": {
+     "intact": 57,
+     "deaf": 54,
+     "noise": 48
+    }
+   },
+   "control": {
+    "alive": 90,
+    "alarm": 0.07,
+    "foodCall": 0.033,
+    "hearThrust": -0.039,
+    "hearToward": 0.05,
+    "caught": {
+     "intact": 54,
+     "deaf": 60,
+     "noise": 58
+    }
+   }
+  },
+  {
+   "seed": 114,
+   "leviathans": {
+    "alive": 70,
+    "alarm": -0.073,
+    "foodCall": 0.02,
+    "hearThrust": -0.004,
+    "hearToward": -0.064,
+    "caught": {
+     "intact": 50,
+     "deaf": 52,
+     "noise": 52
+    }
+   },
+   "control": {
+    "alive": 99,
+    "alarm": 0.066,
+    "foodCall": 0.056,
+    "hearThrust": -0.137,
+    "hearToward": 0.006,
+    "caught": {
+     "intact": 62,
+     "deaf": 54,
+     "noise": 62
+    }
+   }
+  },
+  {
+   "seed": 115,
+   "leviathans": {
+    "alive": 71,
+    "alarm": 0.072,
+    "foodCall": 0.033,
+    "hearThrust": 0.109,
+    "hearToward": -0.024,
+    "caught": {
+     "intact": 44,
+     "deaf": 55,
+     "noise": 45
+    }
+   },
+   "control": {
+    "alive": 110,
+    "alarm": -0.033,
+    "foodCall": -0.042,
+    "hearThrust": 0.022,
+    "hearToward": 0.053,
+    "caught": {
+     "intact": 52,
+     "deaf": 55,
+     "noise": 50
+    }
+   }
+  },
+  {
+   "seed": 116,
+   "leviathans": {
+    "alive": 74,
+    "alarm": 0.052,
+    "foodCall": 0.013,
+    "hearThrust": 0.015,
+    "hearToward": 0.07,
+    "caught": {
+     "intact": 59,
+     "deaf": 61,
+     "noise": 58
+    }
+   },
+   "control": {
+    "alive": 94,
+    "alarm": 0.057,
+    "foodCall": -0.034,
+    "hearThrust": -0.042,
+    "hearToward": -0.009,
+    "caught": {
+     "intact": 63,
+     "deaf": 59,
+     "noise": 64
+    }
+   }
+  },
+  {
+   "seed": 117,
+   "leviathans": {
+    "alive": 76,
+    "alarm": 0.04,
+    "foodCall": 0.02,
+    "hearThrust": 0.004,
+    "hearToward": -0.003,
+    "caught": {
+     "intact": 51,
+     "deaf": 50,
+     "noise": 53
+    }
+   },
+   "control": {
+    "alive": 99,
+    "alarm": 0.041,
+    "foodCall": -0.039,
+    "hearThrust": -0.026,
+    "hearToward": 0.011,
+    "caught": {
+     "intact": 57,
+     "deaf": 46,
+     "noise": 49
+    }
+   }
+  },
+  {
+   "seed": 118,
+   "leviathans": {
+    "alive": 81,
+    "alarm": 0.083,
+    "foodCall": -0.024,
+    "hearThrust": 0.025,
+    "hearToward": 0.018,
+    "caught": {
+     "intact": 38,
+     "deaf": 40,
+     "noise": 36
+    }
+   },
+   "control": {
+    "alive": 89,
+    "alarm": 0.075,
+    "foodCall": 0.127,
+    "hearThrust": -0.027,
+    "hearToward": 0.08,
+    "caught": {
+     "intact": 61,
+     "deaf": 61,
+     "noise": 62
+    }
+   }
+  },
+  {
+   "seed": 119,
+   "leviathans": {
+    "alive": 80,
+    "alarm": -0.046,
+    "foodCall": 0.002,
+    "hearThrust": 0.059,
+    "hearToward": -0.05,
+    "caught": {
+     "intact": 50,
+     "deaf": 46,
+     "noise": 45
+    }
+   },
+   "control": {
+    "alive": 87,
+    "alarm": 0.13,
+    "foodCall": 0.23,
+    "hearThrust": 0.041,
+    "hearToward": 0.061,
+    "caught": {
+     "intact": 46,
+     "deaf": 40,
+     "noise": 54
+    }
+   }
+  },
+  {
+   "seed": 120,
+   "leviathans": {
+    "alive": 72,
+    "alarm": 0.079,
+    "foodCall": 0.015,
+    "hearThrust": 0.109,
+    "hearToward": -0.073,
+    "caught": {
+     "intact": 33,
+     "deaf": 39,
+     "noise": 41
+    }
+   },
+   "control": {
+    "alive": 84,
+    "alarm": 0.011,
+    "foodCall": 0.072,
+    "hearThrust": 0.032,
+    "hearToward": 0.011,
+    "caught": {
+     "intact": 45,
+     "deaf": 59,
+     "noise": 53
+    }
+   }
+  },
+  {
+   "seed": 121,
+   "leviathans": {
+    "alive": 74,
+    "alarm": -0.128,
+    "foodCall": 0.219,
+    "hearThrust": 0.054,
+    "hearToward": 0.086,
+    "caught": {
+     "intact": 54,
+     "deaf": 60,
+     "noise": 54
+    }
+   },
+   "control": {
+    "alive": 95,
+    "alarm": 0.179,
+    "foodCall": -0.009,
+    "hearThrust": 0.028,
+    "hearToward": -0.001,
+    "caught": {
+     "intact": 51,
+     "deaf": 59,
+     "noise": 49
+    }
+   }
+  },
+  {
+   "seed": 122,
+   "leviathans": {
+    "alive": 71,
+    "alarm": 0.068,
+    "foodCall": -0.028,
+    "hearThrust": -0.028,
+    "hearToward": -0.028,
+    "caught": {
+     "intact": 48,
+     "deaf": 51,
+     "noise": 37
+    }
+   },
+   "control": {
+    "alive": 94,
+    "alarm": -0.031,
+    "foodCall": 0.066,
+    "hearThrust": -0.016,
+    "hearToward": 0.052,
+    "caught": {
+     "intact": 58,
+     "deaf": 61,
+     "noise": 54
+    }
+   }
+  },
+  {
+   "seed": 123,
+   "leviathans": {
+    "alive": 78,
+    "alarm": 0.031,
+    "foodCall": 0.051,
+    "hearThrust": -0.059,
+    "hearToward": 0.167,
+    "caught": {
+     "intact": 40,
+     "deaf": 33,
+     "noise": 47
+    }
+   },
+   "control": {
+    "alive": 90,
+    "alarm": 0.15,
+    "foodCall": 0.123,
+    "hearThrust": 0.067,
+    "hearToward": 0.045,
+    "caught": {
+     "intact": 60,
+     "deaf": 53,
+     "noise": 63
+    }
+   }
+  },
+  {
+   "seed": 124,
+   "leviathans": {
+    "alive": 78,
+    "alarm": -0.014,
+    "foodCall": -0.027,
+    "hearThrust": 0.125,
+    "hearToward": -0.031,
+    "caught": {
+     "intact": 45,
+     "deaf": 53,
+     "noise": 44
+    }
+   },
+   "control": {
+    "alive": 90,
+    "alarm": 0.015,
+    "foodCall": 0.019,
+    "hearThrust": 0.125,
+    "hearToward": -0.101,
+    "caught": {
+     "intact": 58,
+     "deaf": 59,
+     "noise": 64
+    }
+   }
+  },
+  {
+   "seed": 125,
+   "leviathans": {
+    "alive": 60,
+    "alarm": 0.144,
+    "foodCall": 0.016,
+    "hearThrust": 0.017,
+    "hearToward": 0.067,
+    "caught": {
+     "intact": 61,
+     "deaf": 59,
+     "noise": 57
+    }
+   },
+   "control": {
+    "alive": 90,
+    "alarm": -0.01,
+    "foodCall": -0.003,
+    "hearThrust": -0.036,
+    "hearToward": 0.082,
+    "caught": {
+     "intact": 58,
+     "deaf": 59,
+     "noise": 57
+    }
+   }
+  },
+  {
+   "seed": 126,
+   "leviathans": {
+    "alive": 78,
+    "alarm": -0.023,
+    "foodCall": -0.035,
+    "hearThrust": 0.192,
+    "hearToward": -0.09,
+    "caught": {
+     "intact": 51,
+     "deaf": 52,
+     "noise": 58
+    }
+   },
+   "control": {
+    "alive": 80,
+    "alarm": -0.039,
+    "foodCall": 0.044,
+    "hearThrust": 0.066,
+    "hearToward": 0.03,
+    "caught": {
+     "intact": 63,
+     "deaf": 64,
+     "noise": 57
+    }
+   }
+  },
+  {
+   "seed": 127,
+   "leviathans": {
+    "alive": 70,
+    "alarm": 0.058,
+    "foodCall": 0.001,
+    "hearThrust": -0.083,
+    "hearToward": -0.008,
+    "caught": {
+     "intact": 44,
+     "deaf": 53,
+     "noise": 44
+    }
+   },
+   "control": {
+    "alive": 97,
+    "alarm": -0.102,
+    "foodCall": -0.17,
+    "hearThrust": 0.142,
+    "hearToward": 0.097,
+    "caught": {
+     "intact": 57,
+     "deaf": 56,
+     "noise": 59
+    }
+   }
+  },
+  {
+   "seed": 128,
+   "leviathans": {
+    "alive": 91,
+    "alarm": 0.036,
+    "foodCall": 0.034,
+    "hearThrust": -0.024,
+    "hearToward": 0.056,
+    "caught": {
+     "intact": 46,
+     "deaf": 49,
+     "noise": 51
+    }
+   },
+   "control": {
+    "alive": 91,
+    "alarm": 0.025,
+    "foodCall": 0.078,
+    "hearThrust": 0.141,
+    "hearToward": 0.126,
+    "caught": {
+     "intact": 59,
+     "deaf": 64,
+     "noise": 63
+    }
+   }
+  },
+  {
+   "seed": 129,
+   "leviathans": {
+    "alive": 83,
+    "alarm": -0.114,
+    "foodCall": 0.113,
+    "hearThrust": -0.066,
+    "hearToward": 0.115,
+    "caught": {
+     "intact": 41,
+     "deaf": 40,
+     "noise": 35
+    }
+   },
+   "control": {
+    "alive": 81,
+    "alarm": -0.07,
+    "foodCall": -0.169,
+    "hearThrust": 0.07,
+    "hearToward": 0.016,
+    "caught": {
+     "intact": 59,
+     "deaf": 56,
+     "noise": 61
+    }
+   }
+  },
+  {
+   "seed": 130,
+   "leviathans": {
+    "alive": 73,
+    "alarm": 0.017,
+    "foodCall": -0.066,
+    "hearThrust": -0.044,
+    "hearToward": -0.03,
+    "caught": {
+     "intact": 51,
+     "deaf": 52,
+     "noise": 55
+    }
+   },
+   "control": {
+    "alive": 91,
+    "alarm": -0.087,
+    "foodCall": 0.05,
+    "hearThrust": -0.016,
+    "hearToward": 0.049,
+    "caught": {
+     "intact": 62,
+     "deaf": 59,
+     "noise": 61
+    }
+   }
+  },
+  {
+   "seed": 131,
+   "leviathans": {
+    "alive": 84,
+    "alarm": -0.074,
+    "foodCall": -0.125,
+    "hearThrust": -0.006,
+    "hearToward": 0.04,
+    "caught": {
+     "intact": 49,
+     "deaf": 47,
+     "noise": 49
+    }
+   },
+   "control": {
+    "alive": 89,
+    "alarm": 0.049,
+    "foodCall": 0.098,
+    "hearThrust": 0.029,
+    "hearToward": 0.013,
+    "caught": {
+     "intact": 61,
+     "deaf": 56,
+     "noise": 61
+    }
+   }
+  }
+ ]
+}

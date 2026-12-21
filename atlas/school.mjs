@@ -45,7 +45,7 @@ for (let f = 0; f < arms[0].frames.length; f++) {
   g.fillRect(0, 0, WIDTH, HEIGHT);
   g.fillStyle = "#efe6d8";
   g.font = mono;
-  g.fillText("GENESIS", 40, 50);
+  g.fillText("PROJECT GENESIS", 40, 50);
   g.textAlign = "right";
   g.fillText("World 1042  ·  ticks 9,400 – 10,000", WIDTH - 40, 50);
   g.textAlign = "left";

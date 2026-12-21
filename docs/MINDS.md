@@ -1,6 +1,6 @@
 # Minds · method and limits
 
-[GENESIS](../README.md#minds) · [Engine](../public/mind.mjs) · [Study](../minds/study.mjs) · [Runs](../evidence/minds.json) · [Tests](../test/minds.test.mjs)
+[Project Genesis](../README.md#minds) · [Engine](../public/mind.mjs) · [Study](../minds/study.mjs) · [Runs](../evidence/minds.json) · [Tests](../test/minds.test.mjs)
 
 ## Question
 
@@ -46,3 +46,20 @@ More avoidant with leviathans: 29 of 32 worlds (one-sided sign test p ≈ 1 × 1
 - **One architecture, one set of constants.** Nothing was swept.
 - **Showcase selection.** The film and brain diagram use world 130, picked for the largest arena gap (63 founders caught, 27 evolved).
 - **Related work.** Evolving neural controllers for predator avoidance is a long-standing topic in artificial life and evolutionary robotics. This is a small, fully reproducible instance.
+
+## Voices: a signalling channel
+
+[Engine](../public/signal.mjs) · [Study](../minds/voices.mjs) · [Runs](../evidence/voices.json) · [Tests](../test/voices.test.mjs)
+
+The brain gains a twelfth input (the nearest neighbour's signal from the previous tick) and a third output (its own signal, logistic, 0 to 1). 93 weights. Emitting costs 0.01 × signal per tick. Everything else is unchanged, including seeds 100–131, two arms and 30,000 ticks. Settings were checked on seeds 1–4 for survival only.
+
+| Measure | Among leviathans | Without | Worlds above zero (of 32) | Two-sided sign test |
+|---|---:|---:|---:|---:|
+| Louder near a leviathan | 0.001 | 0.017 | 17 | 0.86 |
+| Louder near food | 0.013 | 0.029 | 20 | 0.22 |
+| Thrust change on hearing a call | 0.025 | −0.004 | 19 | 0.38 |
+| Turn toward the caller | 0.014 | 0.030 | 16 | 1.00 |
+
+Arena, cells caught of 64, populations evolved among leviathans: hearing intact 48.3, everyone deaf 49.2, everyone hearing coin-flip noise 47.4. Deafness was worse in 17 worlds and better in 13 (p = 0.59).
+
+**Reading.** No evidence that the signal acquired a meaning or a use. The probes can detect one: a hand-wired alarm caller and a hand-wired listener each score 0.5 in the tests. The study has 32 worlds per arm, so a small effect could be missed. Individual-level selection gives no return on warning a neighbour; kin structure exists (one family usually takes over) but was not enough here.

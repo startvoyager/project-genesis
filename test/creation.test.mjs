@@ -10,7 +10,7 @@ import { create, TRAIN } from "../ada/create.mjs";
 
 const archive = JSON.parse(readFileSync(new URL("../evidence/creation.json", import.meta.url)));
 
-test("default laws reproduce GENESIS 03 draw for draw", () => {
+test("default laws reproduce Project Genesis 03 draw for draw", () => {
   const a = new Universe(734),
     b = new SwarmWorld(734);
   for (let i = 0; i < 3000; i++) {

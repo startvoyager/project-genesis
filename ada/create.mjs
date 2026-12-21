@@ -7,7 +7,7 @@
 // Each round the creator writes `batch` sets of laws. Every valid set is run
 // on the training seeds and scored. The creator then sees all vital signs and
 // writes again. After the last round the best universe is run once on
-// held-out seeds next to the hand-written GENESIS 03 laws.
+// held-out seeds next to the hand-written Project Genesis 03 laws.
 import { writeFileSync } from "node:fs";
 import { validate, defaults } from "./universe.mjs";
 import { examine } from "./vitals.mjs";
@@ -20,7 +20,7 @@ export const HELD_OUT = Array.from({ length: 16 }, (_, i) => 2000 + i);
 export async function create(creator, { rounds = 20, batch = 6, log = () => {} } = {}) {
   const history = [];
   const rejected = [];
-  const hand = { id: 0, round: 0, laws: defaults(), hypothesis: "GENESIS 03 laws, written by hand", score: examine(defaults(), TRAIN) };
+  const hand = { id: 0, round: 0, laws: defaults(), hypothesis: "Project Genesis 03 laws, written by hand", score: examine(defaults(), TRAIN) };
   history.push(hand);
   for (let round = 1; round <= rounds; round++) {
     const proposals = await creator.propose({ history, batch, round, rounds });

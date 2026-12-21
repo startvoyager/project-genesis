@@ -43,7 +43,7 @@ function draw() {
     interactive ? "\x1b[38;5;" + color + "m" + s + "\x1b[0m" : s;
   const totals = [l, r].map(endpoint);
   const lines = [
-    "GENESIS    /    " +
+    "PROJECT GENESIS    /    " +
       seed +
       "   − P" +
       missing +

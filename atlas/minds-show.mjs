@@ -97,7 +97,7 @@ for (let t = 0; t <= 1500; t++) {
   });
   if (t % 4) continue;
   g.fillStyle = "#08090a"; g.fillRect(0, 0, 1600, 900);
-  g.fillStyle = "#efe6d8"; g.font = "600 17px Inter"; g.fillText("GENESIS", 40, 52);
+  g.fillStyle = "#efe6d8"; g.font = "600 17px Inter"; g.fillText("PROJECT GENESIS", 40, 52);
   g.fillStyle = "#8a877f"; g.font = "17px Inter"; g.textAlign = "right"; g.fillText("Arena  ·  world 130  ·  no food, no birth, four leviathans", 1560, 52); g.textAlign = "left";
   g.fillStyle = "#fff"; g.font = "600 48px 'Inter Display'"; g.fillText("Nobody told them to run.", 40, 128);
   arms.forEach((a, k) => {

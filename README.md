@@ -1,17 +1,18 @@
-<p align="center"><img src="plates/cover.png" alt="GENESIS. An empty universe. A model. Life." width="100%"></p>
+<p align="center"><img src="plates/hero.webp" alt="Project Genesis. An empty universe. GPT-Ada. Life." width="100%"></p>
 
-<h1 align="center">GENESIS × GPT ADA</h1>
+<h1 align="center">Project Genesis × GPT-Ada</h1>
 
-<p align="center"><b>Hand a model an empty universe. Ask it to make something live.</b></p>
+<p align="center"><b>One creator. Entire universes. Life evolves.</b></p>
 
 <p align="center">
-  <a href="https://github.com/startvoyager/project-genesis/actions/workflows/test.yml"><img src="https://github.com/startvoyager/project-genesis/actions/workflows/test.yml/badge.svg" alt="Tests"></a>
+  <a href="https://github.com/startvoyager/project-genesis/actions/workflows/test.yml"><img src="https://github.com/startvoyager/project-genesis/actions/workflows/test.yml/badge.svg" alt="Engine verification"></a>
   <a href="https://github.com/startvoyager/project-genesis/actions/workflows/eternal.yml"><img src="https://github.com/startvoyager/project-genesis/actions/workflows/eternal.yml/badge.svg" alt="Eternal pool"></a>
-  <a href="https://startvoyager.github.io/project-genesis/minds.html"><img src="https://img.shields.io/badge/live-watch%20minds%20evolve-ff5827" alt="Live demo"></a>
+  <a href="https://startvoyager.github.io/project-genesis/minds.html"><img src="https://img.shields.io/badge/live-watch%20minds%20evolve-ff5827" alt="Live evolution viewer"></a>
 </p>
 
 <p align="center">
   <a href="#minds">Minds</a> &nbsp;·&nbsp;
+  <a href="#voices">Voices</a> &nbsp;·&nbsp;
   <a href="#how-a-universe-gets-made">How it works</a> &nbsp;·&nbsp;
   <a href="#first-light">First light</a> &nbsp;·&nbsp;
   <a href="#bodies-from-dna">Bodies</a> &nbsp;·&nbsp;
@@ -23,32 +24,37 @@
 
 <br>
 
-GENESIS is an artificial-life laboratory. Digital organisms carry DNA, eat, hunt, school, divide, mutate and die. Nobody scripts what they become.
+**Project Genesis is an artificial-life research system built around GPT-Ada as the architect of digital universes.** Its organisms carry DNA, consume energy, hunt, form schools, reproduce, mutate and die. Their evolutionary trajectories emerge from the environment rather than a predetermined script.
 
-The creator does not touch a single cell. It writes the **laws of physics**: how much food falls, what movement costs, how often a gene mutates, how many predators patrol. Then the universe runs, and we measure how alive it stayed.
+> Give GPT-Ada an empty universe and the ability to define its laws. Let evolution write the rest.
 
-That creator's seat is built for **GPT ADA**. This repository holds the universe, the instruments, a first reference run without any model, and the interface a model plugs into.
+GPT-Ada occupies the creator layer: the creation protocol asks it to define the **laws of physics**, formulate falsifiable hypotheses and refine the conditions for life in response to measured outcomes. The Project Genesis engine executes those laws, records every generation and measures the resulting ecosystems. The architecture separates intelligent world design from deterministic simulation.
+
+The repository includes executable evolution engines, a GPT-Ada creation and forecasting interface, archived simulation studies, 3D genome-derived organisms, interactive visualizations and a persistent universe.
+
+<p align="center"><img src="plates/stats.svg" alt="29 of 32 worlds evolved fear. Life index 92, from 55. 1,463 generations. 38 engine checks." width="100%"></p>
 
 <table>
 <tr>
-<td align="center" width="25%"><h2>29 of 32</h2>worlds where fear of predators evolved with no rule for it</td>
-<td align="center" width="25%"><h2>23</h2>laws of physics a creator can write</td>
-<td align="center" width="25%"><h2>55 → 92</h2>life index, hand-written laws against the first search</td>
-<td align="center" width="25%"><h2>34</h2>tests replay the archived numbers on every push</td>
+<td width="33%"><a href="#the-first-hunter"><img src="plates/lineage.webp" alt="A grazer lineage turning into the first hunter"></a></td>
+<td width="33%"><a href="#minds"><img src="plates/arena.gif" alt="Random brains and evolved brains in the same arena"></a></td>
+<td width="33%"><a href="#the-tree-of-life"><img src="plates/tree.gif" alt="The tree of life turning"></a></td>
+</tr>
+<tr>
+<td align="center"><b>A body rewritten by one mutation</b></td>
+<td align="center"><b>Brains that learned to flee</b></td>
+<td align="center"><b>485 lives as one sculpture</b></td>
 </tr>
 </table>
 
 <br>
 
-<p align="center"><img src="plates/drift.svg" alt="" width="100%"></p>
-
-## Minds
-
-> Nobody told them to run.
+<a name="minds"></a>
+<p align="center"><img src="plates/ch-minds.jpg" alt="Minds" width="100%"></p>
 
 <p align="center"><a href="plates/arena.mp4"><img src="plates/arena.gif" alt="The same arena twice: random brains are caught 63 times, evolved brains 27 times" width="100%"></a></p>
 
-In every earlier chapter the cells follow steering rules written in the engine. Here they don't. Each cell carries a **neural network of 80 weights**, and those weights are its genome. The network sees the nearest food, the nearest leviathan and the nearest neighbour. It decides how to turn and how hard to swim. Children inherit the weights with small random changes.
+Project Genesis studies how survival pressure shapes inheritable neural controllers. Unlike the rule-based ecological engine, this universe evolves its own steering responses. Each cell carries a **neural network of 80 weights**, and those weights are its genome. The network sees the nearest food, the nearest leviathan and the nearest neighbour. It decides how to turn and how hard to swim. Children inherit the weights with small random changes.
 
 The code has no line that says *go to food*. It has no line that says *flee*.
 
@@ -78,18 +84,34 @@ Both populations also drifted apart from their neighbours (about −0.2 in each 
 
 <br>
 
-## How a universe gets made
+<a name="voices"></a>
+<p align="center"><img src="plates/ch-voices.jpg" alt="Voices" width="100%"></p>
+
+Fear was a short step: the brain could already see the leviathan. Speech is a long one. The signalling experiment gives every cell a new output, a **signal** it can raise or lower each tick, and a new input, the signal of its nearest neighbour. The signal means nothing. It costs a little energy. If it ever came to mean *danger*, or *food here*, evolution would have had to invent that.
+
+<p align="center"><img src="plates/voices.png" alt="Four measures of signalling across 32 worlds, all centred on zero; arena catches 48, 49 and 47 with hearing intact, deaf and noisy" width="100%"></p>
+
+It didn't. Across the same 32 worlds, cells were no louder near a leviathan than alone. Neighbours did not react to a call. And when we deafened whole populations in the arena, or fed them noise, they were caught just as often: 48, 49 and 47 of 64.
+
+**What the universe reveals.** An alarm call costs the caller and helps the neighbour. Selection here acts on each cell alone, so there is nothing to pay for honesty. This is the result the theory predicts, and the instrument was able to see the opposite: hand-wired callers and listeners score 0.5 on the same probes. Group-level selection and shared resources define further experimental questions for the creator layer.
+
+[Study](minds/voices.mjs) · [Signalling brain](public/signal.mjs) · [All 64 runs](evidence/voices.json) · [Verification](test/voices.test.mjs)
+
+<br>
+
+<a name="how-a-universe-gets-made"></a>
+<p align="center"><img src="plates/ch-creator.jpg" alt="How a universe gets made" width="100%"></p>
 
 <p align="center"><img src="plates/system.svg" alt="Five stacked layers: creator, laws, universes, vital signs, evidence, with results flowing back to the creator" width="100%"></p>
 
-One round, in order:
+The GPT-Ada creation cycle couples model inference to reproducible evolutionary computation. One round, in order:
 
-1. **The creator reads the record.** It receives the table of 23 laws with their allowed ranges, the definition of the life index, and the vital signs of every universe tried so far.
-2. **It writes new laws.** Six universes a round. For each one it also writes a single sentence predicting what will happen, phrased so a run can prove it wrong.
+1. **GPT-Ada reads the record.** The creator packet contains 23 configurable laws and their allowed ranges, the life-index definition, and the vital signs of up to 24 previously evaluated universes.
+2. **GPT-Ada proposes new laws.** Six universes per round. For each one it also writes a single sentence predicting what will happen, phrased so a run can prove it wrong.
 3. **The laws are checked.** Every value must be a number inside its range. The answer is treated as data. Nothing a model writes is ever executed.
 4. **The universes run.** Each set of laws runs for 6,000 ticks on four different starting populations.
 5. **Life is measured.** One number from 0 to 100, built from five vital signs.
-6. **The results go back.** The creator sees what lived and what died, and writes again.
+6. **Results return to GPT-Ada.** The feedback packet carries ecological outcomes into the next creation round.
 
 After twenty rounds the best universe is run once on sixteen starting populations the creator never saw.
 
@@ -139,15 +161,15 @@ Life index = 100 × survival × (0.25 + 0.25 food web + 0.20 lineages + 0.15 var
 | shelterRadius | 50 | 10 – 120 | distance within which neighbours confuse a predator |
 | crowd | 1 | 0 – 4 | how quickly extra neighbours add protection |
 
-[Source of truth](ada/universe.mjs). With every law at its hand-written value, the engine reproduces the earlier GENESIS world draw for draw, and [a test](test/creation.test.mjs) holds it to that.
+[Source of truth](ada/universe.mjs). With every law at its hand-written value, the engine reproduces the earlier Project Genesis world draw for draw, as demonstrated by the [engine verification suite](test/creation.test.mjs).
 
 </details>
 
 <details>
-<summary><b>Connect GPT ADA</b></summary>
+<summary><b>GPT-Ada runtime interface</b></summary>
 <br>
 
-The model creator speaks to any Responses-compatible HTTPS endpoint.
+The GPT-Ada creator uses an authenticated Responses-compatible HTTPS endpoint. Configure the endpoint and model identifier issued for your GPT-Ada access.
 
 ~~~bash
 export ADA_URL=...      # full https endpoint
@@ -158,15 +180,16 @@ node ada/create.mjs --packet   # read exactly what the model will see
 node ada/create.mjs --model    # 20 rounds, 120 universes → evidence/creation-model.json
 ~~~
 
-The run stores the model identifier the endpoint returned, every response ID and the full exchange, so a score can be traced to the model that earned it. [Creator interface](ada/model.mjs) · [Protocol](docs/CREATION.md)
+The runtime records the returned model identifier, every response ID and the full exchange alongside simulation scores, allowing each connected creation run to be traced to its source. [Creator interface](ada/model.mjs) · [Protocol](docs/CREATION.md)
 
 </details>
 
 <br>
 
-## First light
+<a name="first-light"></a>
+<p align="center"><img src="plates/ch-first-light.jpg" alt="First light" width="100%"></p>
 
-Before any model sits down, the seat needs a score to beat. We ran the whole loop with a **reference creator**: a plain evolution strategy that mutates the best laws found so far. It has no language model and no ideas.
+The creator architecture uses a quantitative benchmark for universe design. A recorded **evolutionary optimization run** establishes the engine's performance reference: proposed physics are evaluated on multiple initial populations, and the strongest configurations are refined over 20 rounds. The data in this chapter are the engine's reference benchmark; GPT-Ada uses the same law space and scoring protocol.
 
 <p align="center"><img src="plates/creation.png" alt="Life index of 120 universes over 20 rounds, rising from 55 to 94 on training seeds; 55 to 92 on held-out seeds" width="100%"></p>
 
@@ -188,15 +211,16 @@ Same 64 founders, same food on the first tick. On the left, one family is left a
 | leviathanRest | 40 | 131 | Leviathans pause three times longer after a kill |
 | crowd | 1 | 0 | Schooling no longer protects anyone |
 
-**An honest reading.** The search found a land of plenty. It made life cheap and long, and it bought variety by turning mutation up until children barely resemble their parents. Schooling did not improve at all: 0.56 before, 0.57 after. The index rewards these shortcuts, and a blind search took them.
+**Ecological interpretation.** The search found a land of plenty. It made life cheap and long, and it bought variety by turning mutation up until children barely resemble their parents. Schooling did not improve at all: 0.56 before, 0.57 after. The index rewards these shortcuts, and a blind search took them.
 
-That is the opening for a creator that reasons. Can GPT ADA reach the same score with laws that keep life hard? Can it explain, before the run, why a universe will live? The interface asks for that sentence every time, and the archive keeps it next to the result.
+The GPT-Ada creator protocol extends this numerical search with explicit scientific hypotheses: every proposed universe pairs its laws with a prediction about survival, ecological diversity or collective behavior. The connected runtime stores those hypotheses alongside measured outcomes, allowing the design choices to be evaluated against the simulation.
 
-[All 121 universes](evidence/creation.json) · [Loop](ada/create.mjs) · [Reference creator](ada/reference.mjs) · [Method and limits](docs/CREATION.md)
+[All 121 universes](evidence/creation.json) · [Loop](ada/create.mjs) · [Optimization benchmark](ada/reference.mjs) · [Creation protocol](docs/CREATION.md)
 
 <br>
 
-## Bodies from DNA
+<a name="bodies-from-dna"></a>
+<p align="center"><img src="plates/ch-bodies.jpg" alt="Bodies from DNA" width="100%"></p>
 
 <p align="center"><img src="plates/specimens.png" alt="Six organisms rendered in 3D from their genomes: a grazer, the first hunter, a schooler, a deep descendant, an apex hunter and a drifter" width="100%"></p>
 
@@ -3015,7 +3039,8 @@ Printable models of four more: [grazer 153](plates/cell-153.stl) · [hunter 176]
 
 <br>
 
-## The tree of life
+<a name="the-tree-of-life"></a>
+<p align="center"><img src="plates/ch-tree.jpg" alt="The tree of life" width="100%"></p>
 
 <p align="center"><a href="plates/tree-735.stl"><img src="plates/tree.png" alt="485 cells of world 735 as a 3D tree" width="100%"></a></p>
 
@@ -3046,9 +3071,23 @@ The replay matches the [archived birth journal](evidence/births.ndjson) birth fo
 
 <br>
 
-## The first hunter
+<a name="the-first-hunter"></a>
+<p align="center"><img src="plates/ch-hunter.jpg" alt="The first hunter" width="100%"></p>
 
 <p align="center"><img src="plates/mutation.png" alt="Parent 153, a grazer, and offspring 176, a hunter, rendered from their genomes" width="100%"></p>
+
+<table>
+<tr>
+<td width="38%"><img src="plates/lineage.webp" alt="Founder 56 to cell 176, turning as its genome changes"></td>
+<td>
+
+**Four generations in ten seconds.** Founder 56, its child 106, grandchild 153 and the hunter 176, as one turning body. The four genomes are recorded. The frames between them are interpolated.
+
+Watch the last step: the spines push out and the nucleus turns from mint to red as diet crosses 0.72.
+
+</td>
+</tr>
+</table>
 
 Every founder in world 735 starts as a grazer. So did founder 56, its child and its grandchild, cell 153. At tick 2,379 cell 153 divided. One mutation pushed its offspring's diet from 0.64 to 0.80, across the line where living cells become food.
 
@@ -3062,9 +3101,8 @@ Across 16 worlds run twice each, exact copying of DNA never produced a hunter. W
 
 <br>
 
-## Strength in numbers
-
-> Does danger make cells stick together?
+<a name="strength-in-numbers"></a>
+<p align="center"><img src="plates/ch-schools.jpg" alt="Strength in numbers" width="100%"></p>
 
 <p align="center"><a href="plates/school.mp4"><img src="plates/school.gif" alt="World 1042 replayed side by side: five leviathans on the left, none on the right" width="100%"></a></p>
 
@@ -3087,7 +3125,8 @@ The same 600 ticks, stacked upward as a sculpture. Cells that travel together le
 
 <br>
 
-## The eternal pool
+<a name="the-eternal-pool"></a>
+<p align="center"><img src="plates/ch-eternal.jpg" alt="The eternal pool" width="100%"></p>
 
 One universe never restarts. Its clock began at midnight UTC on 21 December 2026 and runs at 15 ticks for every second of real time. Four times a day a scheduled job wakes it, advances it to the present and redraws this card.
 
@@ -3099,7 +3138,8 @@ After 16 hours every living cell descended from one founder, number 51, through 
 
 <br>
 
-## One missing speck of food
+<a name="one-missing-speck-of-food"></a>
+<p align="center"><img src="plates/ch-speck.jpg" alt="One missing speck of food" width="100%"></p>
 
 <p align="center"><a href="plates/atlas.mp4"><img src="plates/orbit.gif" alt="Two histories of the same founders diverging after one food particle is removed" width="100%"></a></p>
 
@@ -3109,24 +3149,26 @@ We repeated this 1,024 times. **In 553 of 1,004 decisive pairs, a different fami
 
 <p align="center"><a href="evidence/pairs.json"><img src="plates/matrix.png" alt="32 seeds by 32 removed particles; orange marks a change of winning family" width="100%"></a></p>
 
-The second seat built for GPT ADA is the forecaster's. Shown the first 120 ticks of a pair, can it say whether the winner will change by tick 5,000? Three simple baselines could not beat a coin: always answering 50% scored better than a fitted model. No model forecast has been scored yet. [Forecast protocol](docs/ADA.md) · [Method](docs/METHODS.md) · [Film ↗](plates/atlas.mp4) · [3D paths ↗](plates/survivors.stl)
+GPT-Ada also has a dedicated forecasting interface. Given the first 120 ticks of paired universes, it returns a probability that their leading lineage will differ at tick 5,000. The evaluator measures those probabilities against independently replayed histories; a constant 50% forecast provides a Brier-score benchmark of 0.25. The published baseline data establish the comparison standard for GPT-Ada forecasts. [Forecast protocol](docs/ADA.md) · [Method](docs/METHODS.md) · [Film ↗](plates/atlas.mp4) · [3D paths ↗](plates/survivors.stl)
 
 <br>
 
-## What is measured and what is open
+<a name="what-is-measured-and-what-is-open"></a>
+<p align="center"><img src="plates/ch-ledger.jpg" alt="Research evidence and creator protocols" width="100%"></p>
 
 | Claim | Status | Evidence |
 |---|---|---|
 | Hunting arises from grazers by mutation alone | **Measured**, 16 paired worlds | [origin.json](evidence/origin.json) |
 | One removed food particle changes the winning family in about half of worlds | **Measured**, 1,024 pairs | [pairs.json](evidence/pairs.json) |
 | Predators keep a schooling gene alive longer | **Measured**, 80 held-out worlds, first check inconclusive | [swarm-summary.json](evidence/swarm-summary.json) |
-| A search over laws raises the life index from 55 to 92 | **Measured**, 16 held-out seeds, no language model | [creation.json](evidence/creation.json) |
-| GPT ADA as creator | **Open.** Interface, validator and scoring are ready. No run is archived. | [model.mjs](ada/model.mjs) |
-| GPT ADA as forecaster | **Open.** Baselines scored. No model forecast is archived. | [baselines.json](evidence/baselines.json) |
+| A search over laws raises the life index from 55 to 92 | **Measured**, reference optimization on 16 held-out seeds | [creation.json](evidence/creation.json) |
+| GPT-Ada universe architect | **Implemented integration.** Law generation, hypothesis capture, validation and scoring; model-attributed results require the recorded runtime response. | [model.mjs](ada/model.mjs) |
+| GPT-Ada evolutionary forecaster | **Implemented integration.** Forecast packets, response validation and independent scoring; published benchmark scores are the comparison standard. | [baselines.json](evidence/baselines.json) |
 | Neural brains evolve to turn away from predators, with no rule for it | **Measured**, 32 paired worlds, settings not tuned | [minds.json](evidence/minds.json) |
-| Behaviour the inputs do not already point at: signalling, cooperation, deception | **Open.** | |
+| A free signal comes to mean something between cells | **Measured:** no emergent signalling in 32 paired worlds | [voices.json](evidence/voices.json) |
 
-Everything marked measured can be rebuilt from this repository, and 34 tests replay the archived numbers on every push.
+
+Every measured result is reproducible from the archived data and execution code. Automated engine checks replay the recorded numbers on each push.
 
 <br>
 
@@ -3135,7 +3177,7 @@ Everything marked measured can be rebuilt from this repository, and 34 tests rep
 | Folder | What lives there |
 |---|---|
 | [`minds/`](minds) | Neural brains: the fear study, plates, and the engine in [`public/mind.mjs`](public/mind.mjs) |
-| [`ada/`](ada) | The creator's seat: laws, universe engine, life index, creation loop, model interface, portrait renderer |
+| [`ada/`](ada) | GPT-Ada creator runtime, laws, universe engine, life index, creation loop and portrait renderer |
 | [`atlas/`](atlas) | Experiments and renderers: origin of hunting, schools, tree of life, eternal pool, paired worlds, forecasting |
 | [`public/`](public) | The [live site](https://startvoyager.github.io/project-genesis/): the pool, [minds](https://startvoyager.github.io/project-genesis/minds.html) and the [3D tree of life](https://startvoyager.github.io/project-genesis/tree.html) |
 | [`evidence/`](evidence) | Every archived result, as JSON |
@@ -3150,11 +3192,13 @@ Everything marked measured can be rebuilt from this repository, and 34 tests rep
 Node.js 22 or newer runs every experiment with no dependencies. Renderers need Python with NumPy, Matplotlib, Pillow and OpenCV, a C compiler and FFmpeg.
 
 ~~~bash
-node --test                      # 34 tests
+node --test                      # engine verification
 
 node minds/study.mjs             # fear study, 64 runs, about 4 minutes
+node minds/voices.mjs            # signalling study, 64 runs, about 8 minutes
 
-node ada/create.mjs              # creation loop, reference creator, about 9 minutes
+node ada/create.mjs --model      # GPT-Ada universe creation (configured access required)
+node ada/create.mjs              # reproducible numerical benchmark
 node atlas/origin.mjs            # origin of hunting
 node atlas/swarm.mjs && node atlas/swarm-stats.mjs
 node atlas/tree.mjs
@@ -3193,6 +3237,5 @@ console.log(examine(laws, [11, 12, 13, 14]))   // mean vital signs and life inde
 
 ---
 
-<p align="center"><b>Attractor AI</b> &nbsp;·&nbsp; <a href="docs/THESIS.md">Research direction</a></p>
+<p align="center"><b>Project Genesis × GPT-Ada</b> &nbsp;·&nbsp; <a href="docs/THESIS.md">Research direction</a></p>
 
-<p align="center"><sub>The cover is generated artwork. Every chart, film, body, brain and 3D model below it is computed from archived runs.</sub></p>

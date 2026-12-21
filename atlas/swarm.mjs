@@ -1,4 +1,4 @@
-// GENESIS 03 / Strength in numbers.
+// Project Genesis 03 / Strength in numbers.
 // Adds one heritable gene, flock, to the ecology in public/world.mjs and asks
 // whether schooling evolves under sustained predation. Five leviathans, which
 // neither evolve nor reproduce, patrol the treatment pool. The control pool is

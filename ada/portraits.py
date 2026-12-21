@@ -10,7 +10,7 @@ font = lambda name, size: ImageFont.truetype(F + name + '.otf', size)
 W, H, TW, TH = 2400, 1730, 760, 520
 im = Image.new('RGB', (W, H), (8, 9, 10))
 d = ImageDraw.Draw(im)
-d.text((90, 80), 'GENESIS', font=font('Inter-SemiBold', 26), fill=(239, 230, 216))
+d.text((90, 80), 'PROJECT GENESIS', font=font('Inter-SemiBold', 26), fill=(239, 230, 216))
 d.text((W - 90, 80), 'Six genomes, six bodies', font=font('Inter-Regular', 26), fill=(138, 135, 127), anchor='ra')
 d.text((90, 150), 'Every body is computed from its DNA.', font=font('InterDisplay-SemiBold', 76), fill='white')
 for i, s in enumerate(S):
@@ -36,7 +36,7 @@ im.save('plates/specimens.png')
 W, H, TW, TH = 2400, 1180, 1100, 720
 im = Image.new('RGB', (W, H), (8, 9, 10))
 d = ImageDraw.Draw(im)
-d.text((90, 80), 'GENESIS', font=font('Inter-SemiBold', 26), fill=(239, 230, 216))
+d.text((90, 80), 'PROJECT GENESIS', font=font('Inter-SemiBold', 26), fill=(239, 230, 216))
 d.text((W - 90, 80), 'World 735  ·  tick 2,379', font=font('Inter-Regular', 26), fill=(138, 135, 127), anchor='ra')
 d.text((90, 150), 'One mutation apart.', font=font('InterDisplay-SemiBold', 76), fill='white')
 for i, (s, role) in enumerate(zip(S[:2], ['Parent  ·  cell 153', 'Offspring  ·  cell 176'])):
