@@ -4,6 +4,8 @@
 
 <p align="center"><b>One creator. Entire universes. Life evolves.</b></p>
 
+<p align="center"><a href="plates/trailer.mp4"><b>▶ Watch the 35-second trailer</b></a></p>
+
 <p align="center">
   <a href="https://github.com/startvoyager/project-genesis/actions/workflows/test.yml"><img src="https://github.com/startvoyager/project-genesis/actions/workflows/test.yml/badge.svg" alt="Engine verification"></a>
   <a href="https://github.com/startvoyager/project-genesis/actions/workflows/eternal.yml"><img src="https://github.com/startvoyager/project-genesis/actions/workflows/eternal.yml/badge.svg" alt="Eternal pool"></a>
