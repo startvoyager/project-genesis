@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1290" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><radialGradient id="g" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#14181a"/><stop offset="1" stop-color="#08090a"/></radialGradient><filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<rect width="1600" height="1290" rx="28" fill="url(#g)"/>
+<text x="70" y="86" fill="#efe6d8" font-size="20" font-weight="600">GENESIS</text>
+<text x="1530" y="86" fill="#8a877f" font-size="20" text-anchor="end">How a universe gets made</text>
+<polygon points="520.0,200.0 736.5,325.0 520.0,450.0 303.5,325.0" fill="#ff5827" opacity=".10" filter="url(#b)"/>
+<polygon points="303.5,325.0 520.0,450.0 520.0,462.5 303.5,337.5" fill="#0d0f10" stroke="#ff5827" stroke-opacity=".35"/>
+<polygon points="736.5,325.0 520.0,450.0 520.0,462.5 736.5,337.5" fill="#0a0c0d" stroke="#ff5827" stroke-opacity=".35"/>
+<polygon points="520.0,200.0 736.5,325.0 520.0,450.0 303.5,325.0" fill="#111416" stroke="#ff5827" stroke-opacity=".8" stroke-width="1.5"/>
+<circle cx="520.0" cy="325.0" r="60" fill="#ff5827" opacity=".35" filter="url(#b)"/>
+<ellipse cx="520.0" cy="325.0" rx="78" ry="22" fill="none" stroke="#ff5827" stroke-width="1.6" opacity=".8" transform="rotate(0 520.0 325.0)"/>
+<ellipse cx="520.0" cy="325.0" rx="78" ry="22" fill="none" stroke="#ff5827" stroke-width="1.6" opacity=".8" transform="rotate(60 520.0 325.0)"/>
+<ellipse cx="520.0" cy="325.0" rx="78" ry="22" fill="none" stroke="#ff5827" stroke-width="1.6" opacity=".8" transform="rotate(120 520.0 325.0)"/>
+<circle cx="520.0" cy="325.0" r="9" fill="#ffd2bd"/>
+<line x1="520.0" y1="468.5" x2="520.0" y2="647.0" stroke="#8a877f" stroke-dasharray="3 6" stroke-width="1.5"/>
+<line x1="744.5063509461097" y1="325.0" x2="956" y2="325.0" stroke="#ff5827" stroke-opacity=".5"/>
+<text x="980" y="319.0" fill="#ff5827" font-size="30" font-weight="600">1  Creator</text>
+<text x="980" y="353.0" fill="#ffffff" font-size="19">GPT ADA, or any model behind the same interface.</text>
+<text x="980" y="381.0" fill="#8a877f" font-size="16.5">Reads every universe tried so far. Writes the next laws</text>
+<text x="980" y="404.0" fill="#8a877f" font-size="16.5">and one testable sentence about each.</text>
+<text x="980" y="431.0" fill="#5d5b56" font-size="14">ada/model.mjs</text>
+<polygon points="520.0,405.0 736.5,530.0 520.0,655.0 303.5,530.0" fill="#efe6d8" opacity=".10" filter="url(#b)"/>
+<polygon points="303.5,530.0 520.0,655.0 520.0,667.5 303.5,542.5" fill="#0d0f10" stroke="#efe6d8" stroke-opacity=".35"/>
+<polygon points="736.5,530.0 520.0,655.0 520.0,667.5 736.5,542.5" fill="#0a0c0d" stroke="#efe6d8" stroke-opacity=".35"/>
+<polygon points="520.0,405.0 736.5,530.0 520.0,655.0 303.5,530.0" fill="#111416" stroke="#efe6d8" stroke-opacity=".8" stroke-width="1.5"/>
+<polygon points="515.7,432.5 539.5,446.2 533.4,449.8 509.6,436.0" fill="#2a2a2e"/>
+<polygon points="515.7,432.5 526.6,438.8 520.5,442.3 509.6,436.0" fill="#efe6d8"/>
+<polygon points="547.1,450.6 570.9,464.4 564.8,467.9 541.0,454.1" fill="#2a2a2e"/>
+<polygon points="547.1,450.6 554.7,455.0 548.6,458.5 541.0,454.1" fill="#efe6d8"/>
+<polygon points="578.5,468.8 602.3,482.5 596.2,486.0 572.4,472.2" fill="#2a2a2e"/>
+<polygon points="578.5,468.8 595.6,478.7 589.6,482.2 572.4,472.2" fill="#efe6d8"/>
+<polygon points="609.9,486.9 633.7,500.6 627.6,504.1 603.8,490.4" fill="#2a2a2e"/>
+<polygon points="609.9,486.9 616.0,490.4 609.9,493.9 603.8,490.4" fill="#efe6d8"/>
+<polygon points="641.2,505.0 665.1,518.8 659.0,522.2 635.2,508.5" fill="#2a2a2e"/>
+<polygon points="641.2,505.0 656.2,513.6 650.2,517.1 635.2,508.5" fill="#efe6d8"/>
+<polygon points="672.6,523.1 696.5,536.9 690.4,540.4 666.6,526.6" fill="#2a2a2e"/>
+<polygon points="672.6,523.1 684.4,529.9 678.3,533.4 666.6,526.6" fill="#efe6d8"/>
+<polygon points="470.2,458.8 494.0,472.5 488.0,476.0 464.1,462.2" fill="#2a2a2e"/>
+<polygon points="470.2,458.8 476.1,462.1 470.0,465.6 464.1,462.2" fill="#efe6d8"/>
+<polygon points="501.6,476.9 525.4,490.6 519.4,494.1 495.5,480.4" fill="#2a2a2e"/>
+<polygon points="501.6,476.9 516.0,485.2 510.0,488.7 495.5,480.4" fill="#efe6d8"/>
+<polygon points="533.0,495.0 556.8,508.8 550.7,512.2 526.9,498.5" fill="#2a2a2e"/>
+<polygon points="533.0,495.0 538.5,498.2 532.4,501.7 526.9,498.5" fill="#efe6d8"/>
+<polygon points="564.4,513.1 588.2,526.9 582.1,530.4 558.3,516.6" fill="#2a2a2e"/>
+<polygon points="564.4,513.1 577.4,520.6 571.3,524.1 558.3,516.6" fill="#efe6d8"/>
+<polygon points="595.8,531.2 619.6,545.0 613.5,548.5 589.7,534.8" fill="#2a2a2e"/>
+<polygon points="595.8,531.2 601.9,534.8 595.8,538.3 589.7,534.8" fill="#efe6d8"/>
+<polygon points="627.2,549.4 651.0,563.1 644.9,566.6 621.1,552.9" fill="#2a2a2e"/>
+<polygon points="627.2,549.4 633.7,553.1 627.6,556.6 621.1,552.9" fill="#efe6d8"/>
+<polygon points="424.7,485.0 448.6,498.8 442.5,502.2 418.7,488.5" fill="#2a2a2e"/>
+<polygon points="424.7,485.0 437.6,492.4 431.5,495.9 418.7,488.5" fill="#efe6d8"/>
+<polygon points="456.1,503.1 479.9,516.9 473.9,520.4 450.1,506.6" fill="#2a2a2e"/>
+<polygon points="456.1,503.1 476.6,515.0 470.6,518.5 450.1,506.6" fill="#efe6d8"/>
+<polygon points="487.5,521.2 511.3,535.0 505.3,538.5 481.5,524.8" fill="#2a2a2e"/>
+<polygon points="487.5,521.2 494.6,525.4 488.6,528.9 481.5,524.8" fill="#efe6d8"/>
+<polygon points="518.9,539.4 542.7,553.1 536.7,556.6 512.9,542.9" fill="#2a2a2e"/>
+<polygon points="518.9,539.4 527.9,544.6 521.9,548.1 512.9,542.9" fill="#efe6d8"/>
+<polygon points="550.3,557.5 574.1,571.2 568.1,574.8 544.2,561.0" fill="#2a2a2e"/>
+<polygon points="550.3,557.5 567.0,567.2 561.0,570.7 544.2,561.0" fill="#efe6d8"/>
+<polygon points="581.7,575.6 605.5,589.4 599.5,592.9 575.6,579.1" fill="#2a2a2e"/>
+<polygon points="581.7,575.6 604.5,588.8 598.5,592.3 575.6,579.1" fill="#efe6d8"/>
+<polygon points="379.3,511.2 403.1,525.0 397.0,528.5 373.2,514.8" fill="#2a2a2e"/>
+<polygon points="379.3,511.2 395.0,520.3 389.0,523.8 373.2,514.8" fill="#efe6d8"/>
+<polygon points="410.7,529.4 434.5,543.1 428.4,546.6 404.6,532.9" fill="#2a2a2e"/>
+<polygon points="410.7,529.4 423.0,536.5 416.9,540.0 404.6,532.9" fill="#efe6d8"/>
+<polygon points="442.1,547.5 465.9,561.2 459.8,564.8 436.0,551.0" fill="#2a2a2e"/>
+<polygon points="442.1,547.5 465.4,561.0 459.4,564.5 436.0,551.0" fill="#efe6d8"/>
+<polygon points="473.5,565.6 497.3,579.4 491.2,582.9 467.4,569.1" fill="#2a2a2e"/>
+<polygon points="473.5,565.6 479.1,568.9 473.0,572.4 467.4,569.1" fill="#efe6d8"/>
+<polygon points="504.8,583.8 528.7,597.5 522.6,601.0 498.8,587.2" fill="#2a2a2e"/>
+<polygon points="504.8,583.8 526.0,595.9 519.9,599.4 498.8,587.2" fill="#efe6d8"/>
+<line x1="520.0" y1="673.5" x2="520.0" y2="852.0" stroke="#8a877f" stroke-dasharray="3 6" stroke-width="1.5"/>
+<line x1="744.5063509461097" y1="530.0" x2="956" y2="530.0" stroke="#efe6d8" stroke-opacity=".5"/>
+<text x="980" y="524.0" fill="#efe6d8" font-size="30" font-weight="600">2  Laws</text>
+<text x="980" y="558.0" fill="#ffffff" font-size="19">23 physical constants.</text>
+<text x="980" y="586.0" fill="#8a877f" font-size="16.5">Food, energy costs, mutation, predators, shelter.</text>
+<text x="980" y="609.0" fill="#8a877f" font-size="16.5">Checked against fixed ranges; nothing the model writes</text>
+<text x="980" y="632.0" fill="#8a877f" font-size="16.5">is executed.</text>
+<text x="980" y="659.0" fill="#5d5b56" font-size="14">ada/universe.mjs</text>
+<polygon points="520.0,610.0 736.5,735.0 520.0,860.0 303.5,735.0" fill="#9beedd" opacity=".10" filter="url(#b)"/>
+<polygon points="303.5,735.0 520.0,860.0 520.0,872.5 303.5,747.5" fill="#0d0f10" stroke="#9beedd" stroke-opacity=".35"/>
+<polygon points="736.5,735.0 520.0,860.0 520.0,872.5 736.5,747.5" fill="#0a0c0d" stroke="#9beedd" stroke-opacity=".35"/>
+<polygon points="520.0,610.0 736.5,735.0 520.0,860.0 303.5,735.0" fill="#111416" stroke="#9beedd" stroke-opacity=".8" stroke-width="1.5"/>
+<polygon points="520.0,630.0 559.0,652.5 520.0,675.0 481.0,652.5" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="516.3" cy="651.8" r="2.2" fill="#9beedd"/>
+<circle cx="516.3" cy="656.7" r="2.2" fill="#ff5827"/>
+<circle cx="531.6" cy="648.3" r="2.2" fill="#ff5827"/>
+<circle cx="524.5" cy="657.3" r="2.2" fill="#9beedd"/>
+<circle cx="518.9" cy="653.0" r="2.2" fill="#9beedd"/>
+<polygon points="472.4,657.5 511.3,680.0 472.4,702.5 433.4,680.0" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="476.4" cy="680.7" r="2.2" fill="#9beedd"/>
+<circle cx="475.3" cy="688.6" r="2.2" fill="#9beedd"/>
+<circle cx="473.9" cy="681.7" r="2.2" fill="#9beedd"/>
+<circle cx="485.8" cy="680.3" r="2.2" fill="#9beedd"/>
+<circle cx="463.3" cy="671.9" r="2.2" fill="#9beedd"/>
+<circle cx="462.2" cy="673.7" r="2.2" fill="#ff5827"/>
+<polygon points="424.7,685.0 463.7,707.5 424.7,730.0 385.8,707.5" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="410.2" cy="701.1" r="2.2" fill="#9beedd"/>
+<circle cx="439.2" cy="710.3" r="2.2" fill="#9beedd"/>
+<circle cx="415.6" cy="712.6" r="2.2" fill="#ff5827"/>
+<circle cx="419.4" cy="696.4" r="2.2" fill="#9beedd"/>
+<circle cx="404.5" cy="703.9" r="2.2" fill="#9beedd"/>
+<circle cx="421.6" cy="712.0" r="2.2" fill="#9beedd"/>
+<circle cx="419.6" cy="718.1" r="2.2" fill="#9beedd"/>
+<circle cx="442.5" cy="712.7" r="2.2" fill="#9beedd"/>
+<polygon points="377.1,712.5 416.1,735.0 377.1,757.5 338.1,735.0" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="355.6" cy="732.0" r="2.2" fill="#ff5827"/>
+<circle cx="372.8" cy="728.7" r="2.2" fill="#9beedd"/>
+<circle cx="365.9" cy="726.8" r="2.2" fill="#9beedd"/>
+<circle cx="379.0" cy="747.3" r="2.2" fill="#9beedd"/>
+<circle cx="373.0" cy="729.6" r="2.2" fill="#9beedd"/>
+<circle cx="374.9" cy="749.7" r="2.2" fill="#ff5827"/>
+<polygon points="567.6,657.5 606.6,680.0 567.6,702.5 528.7,680.0" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="552.3" cy="676.7" r="2.2" fill="#ff5827"/>
+<circle cx="587.3" cy="680.2" r="2.2" fill="#9beedd"/>
+<circle cx="555.8" cy="674.4" r="2.2" fill="#9beedd"/>
+<circle cx="573.5" cy="670.3" r="2.2" fill="#9beedd"/>
+<polygon points="520.0,685.0 559.0,707.5 520.0,730.0 481.0,707.5" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="517.4" cy="714.4" r="2.2" fill="#9beedd"/>
+<circle cx="517.5" cy="721.9" r="2.2" fill="#9beedd"/>
+<circle cx="524.9" cy="706.8" r="2.2" fill="#9beedd"/>
+<circle cx="522.5" cy="705.4" r="2.2" fill="#ff5827"/>
+<circle cx="536.5" cy="714.9" r="2.2" fill="#ff5827"/>
+<circle cx="535.1" cy="702.3" r="2.2" fill="#9beedd"/>
+<circle cx="507.5" cy="716.0" r="2.2" fill="#9beedd"/>
+<polygon points="472.4,712.5 511.3,735.0 472.4,757.5 433.4,735.0" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="480.3" cy="743.5" r="2.2" fill="#ff5827"/>
+<circle cx="469.5" cy="728.0" r="2.2" fill="#9beedd"/>
+<circle cx="450.4" cy="734.5" r="2.2" fill="#9beedd"/>
+<polygon points="424.7,740.0 463.7,762.5 424.7,785.0 385.8,762.5" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="429.8" cy="758.9" r="2.2" fill="#ff5827"/>
+<circle cx="425.0" cy="771.1" r="2.2" fill="#9beedd"/>
+<circle cx="430.1" cy="766.1" r="2.2" fill="#9beedd"/>
+<circle cx="442.6" cy="768.0" r="2.2" fill="#9beedd"/>
+<circle cx="429.5" cy="774.3" r="2.2" fill="#9beedd"/>
+<circle cx="441.5" cy="757.8" r="2.2" fill="#9beedd"/>
+<polygon points="615.3,685.0 654.2,707.5 615.3,730.0 576.3,707.5" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="621.3" cy="699.3" r="2.2" fill="#9beedd"/>
+<circle cx="607.8" cy="713.0" r="2.2" fill="#9beedd"/>
+<circle cx="597.4" cy="708.1" r="2.2" fill="#9beedd"/>
+<circle cx="616.7" cy="719.0" r="2.2" fill="#9beedd"/>
+<circle cx="630.8" cy="706.9" r="2.2" fill="#9beedd"/>
+<circle cx="625.2" cy="696.7" r="2.2" fill="#ff5827"/>
+<circle cx="615.9" cy="699.4" r="2.2" fill="#9beedd"/>
+<polygon points="567.6,712.5 606.6,735.0 567.6,757.5 528.7,735.0" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="552.8" cy="741.7" r="2.2" fill="#9beedd"/>
+<circle cx="585.5" cy="740.6" r="2.2" fill="#9beedd"/>
+<circle cx="568.5" cy="724.9" r="2.2" fill="#9beedd"/>
+<circle cx="559.3" cy="744.2" r="2.2" fill="#9beedd"/>
+<circle cx="562.4" cy="737.3" r="2.2" fill="#9beedd"/>
+<polygon points="520.0,740.0 559.0,762.5 520.0,785.0 481.0,762.5" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="541.7" cy="761.7" r="2.2" fill="#9beedd"/>
+<circle cx="535.5" cy="760.9" r="2.2" fill="#9beedd"/>
+<circle cx="513.9" cy="763.7" r="2.2" fill="#ff5827"/>
+<polygon points="472.4,767.5 511.3,790.0 472.4,812.5 433.4,790.0" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="472.2" cy="786.5" r="2.2" fill="#9beedd"/>
+<circle cx="489.2" cy="788.2" r="2.2" fill="#ff5827"/>
+<circle cx="449.5" cy="791.0" r="2.2" fill="#9beedd"/>
+<circle cx="451.7" cy="789.5" r="2.2" fill="#9beedd"/>
+<circle cx="481.7" cy="790.1" r="2.2" fill="#9beedd"/>
+<circle cx="475.9" cy="775.0" r="2.2" fill="#9beedd"/>
+<circle cx="476.1" cy="793.1" r="2.2" fill="#9beedd"/>
+<circle cx="459.1" cy="795.3" r="2.2" fill="#9beedd"/>
+<polygon points="662.9,712.5 701.9,735.0 662.9,757.5 623.9,735.0" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="657.3" cy="721.7" r="2.2" fill="#9beedd"/>
+<circle cx="676.2" cy="736.6" r="2.2" fill="#9beedd"/>
+<circle cx="686.3" cy="733.2" r="2.2" fill="#9beedd"/>
+<circle cx="670.0" cy="744.8" r="2.2" fill="#9beedd"/>
+<polygon points="615.3,740.0 654.2,762.5 615.3,785.0 576.3,762.5" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="600.2" cy="768.4" r="2.2" fill="#9beedd"/>
+<circle cx="615.5" cy="763.5" r="2.2" fill="#ff5827"/>
+<circle cx="623.1" cy="755.9" r="2.2" fill="#ff5827"/>
+<circle cx="634.3" cy="762.0" r="2.2" fill="#9beedd"/>
+<circle cx="620.4" cy="767.4" r="2.2" fill="#9beedd"/>
+<circle cx="614.1" cy="763.8" r="2.2" fill="#9beedd"/>
+<circle cx="601.5" cy="756.7" r="2.2" fill="#9beedd"/>
+<polygon points="567.6,767.5 606.6,790.0 567.6,812.5 528.7,790.0" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="565.9" cy="774.9" r="2.2" fill="#9beedd"/>
+<circle cx="541.4" cy="788.6" r="2.2" fill="#ff5827"/>
+<circle cx="548.0" cy="795.2" r="2.2" fill="#9beedd"/>
+<circle cx="565.3" cy="780.8" r="2.2" fill="#9beedd"/>
+<circle cx="576.7" cy="795.5" r="2.2" fill="#9beedd"/>
+<polygon points="520.0,795.0 559.0,817.5 520.0,840.0 481.0,817.5" fill="#0c1716" stroke="#9beedd" stroke-opacity=".35"/>
+<circle cx="518.0" cy="831.8" r="2.2" fill="#9beedd"/>
+<circle cx="508.4" cy="826.3" r="2.2" fill="#9beedd"/>
+<circle cx="520.5" cy="804.5" r="2.2" fill="#9beedd"/>
+<circle cx="514.9" cy="805.5" r="2.2" fill="#ff5827"/>
+<circle cx="516.5" cy="825.4" r="2.2" fill="#9beedd"/>
+<circle cx="503.0" cy="815.2" r="2.2" fill="#9beedd"/>
+<circle cx="497.6" cy="818.0" r="2.2" fill="#9beedd"/>
+<line x1="520.0" y1="878.5" x2="520.0" y2="1057.0" stroke="#8a877f" stroke-dasharray="3 6" stroke-width="1.5"/>
+<line x1="744.5063509461097" y1="735.0" x2="956" y2="735.0" stroke="#9beedd" stroke-opacity=".5"/>
+<text x="980" y="729.0" fill="#9beedd" font-size="30" font-weight="600">3  Universes</text>
+<text x="980" y="763.0" fill="#ffffff" font-size="19">Each set of laws runs on several seeds.</text>
+<text x="980" y="791.0" fill="#8a877f" font-size="16.5">64 founders, five genes, 6,000 ticks. Same organisms and</text>
+<text x="980" y="814.0" fill="#8a877f" font-size="16.5">update order every time.</text>
+<text x="980" y="841.0" fill="#5d5b56" font-size="14">ada/universe.mjs</text>
+<polygon points="520.0,815.0 736.5,940.0 520.0,1065.0 303.5,940.0" fill="#efe6d8" opacity=".10" filter="url(#b)"/>
+<polygon points="303.5,940.0 520.0,1065.0 520.0,1077.5 303.5,952.5" fill="#0d0f10" stroke="#efe6d8" stroke-opacity=".35"/>
+<polygon points="736.5,940.0 520.0,1065.0 520.0,1077.5 736.5,952.5" fill="#0a0c0d" stroke="#efe6d8" stroke-opacity=".35"/>
+<polygon points="520.0,815.0 736.5,940.0 520.0,1065.0 303.5,940.0" fill="#111416" stroke="#efe6d8" stroke-opacity=".8" stroke-width="1.5"/>
+<polygon points="368.4,937.5 390.1,950.0 390.1,870.0 368.4,857.5" fill="#cfc7b8"/>
+<polygon points="411.7,937.5 390.1,950.0 390.1,870.0 411.7,857.5" fill="#8f897e"/>
+<polygon points="390.1,845.0 411.7,857.5 390.1,870.0 368.4,857.5" fill="#efe6d8"/>
+<polygon points="403.1,957.5 424.7,970.0 424.7,890.0 403.1,877.5" fill="#cfc7b8"/>
+<polygon points="446.4,957.5 424.7,970.0 424.7,890.0 446.4,877.5" fill="#8f897e"/>
+<polygon points="424.7,865.0 446.4,877.5 424.7,890.0 403.1,877.5" fill="#efe6d8"/>
+<polygon points="437.7,977.5 459.4,990.0 459.4,914.0 437.7,901.5" fill="#cfc7b8"/>
+<polygon points="481.0,977.5 459.4,990.0 459.4,914.0 481.0,901.5" fill="#8f897e"/>
+<polygon points="459.4,889.0 481.0,901.5 459.4,914.0 437.7,901.5" fill="#efe6d8"/>
+<polygon points="472.4,997.5 494.0,1010.0 494.0,932.4 472.4,919.9" fill="#cfc7b8"/>
+<polygon points="515.7,997.5 494.0,1010.0 494.0,932.4 515.7,919.9" fill="#8f897e"/>
+<polygon points="494.0,907.4 515.7,919.9 494.0,932.4 472.4,919.9" fill="#efe6d8"/>
+<polygon points="507.0,1017.5 528.7,1030.0 528.7,984.4 507.0,971.9" fill="#cfc7b8"/>
+<polygon points="550.3,1017.5 528.7,1030.0 528.7,984.4 550.3,971.9" fill="#8f897e"/>
+<polygon points="528.7,959.4 550.3,971.9 528.7,984.4 507.0,971.9" fill="#efe6d8"/>
+<line x1="520.0" y1="1083.5" x2="520.0" y2="1262.0" stroke="#8a877f" stroke-dasharray="3 6" stroke-width="1.5"/>
+<line x1="744.5063509461097" y1="940.0" x2="956" y2="940.0" stroke="#efe6d8" stroke-opacity=".5"/>
+<text x="980" y="934.0" fill="#efe6d8" font-size="30" font-weight="600">4  Vital signs</text>
+<text x="980" y="968.0" fill="#ffffff" font-size="19">One life index from 0 to 100.</text>
+<text x="980" y="996.0" fill="#8a877f" font-size="16.5">Survival, a working food web, surviving lineages,</text>
+<text x="980" y="1019.0" fill="#8a877f" font-size="16.5">genetic variety, schooling.</text>
+<text x="980" y="1046.0" fill="#5d5b56" font-size="14">ada/vitals.mjs</text>
+<polygon points="520.0,1020.0 736.5,1145.0 520.0,1270.0 303.5,1145.0" fill="#8a877f" opacity=".10" filter="url(#b)"/>
+<polygon points="303.5,1145.0 520.0,1270.0 520.0,1282.5 303.5,1157.5" fill="#0d0f10" stroke="#8a877f" stroke-opacity=".35"/>
+<polygon points="736.5,1145.0 520.0,1270.0 520.0,1282.5 736.5,1157.5" fill="#0a0c0d" stroke="#8a877f" stroke-opacity=".35"/>
+<polygon points="520.0,1020.0 736.5,1145.0 520.0,1270.0 303.5,1145.0" fill="#111416" stroke="#8a877f" stroke-opacity=".8" stroke-width="1.5"/>
+<polygon points="520.0,1050.0 684.5,1145.0 679.8,1147.8 515.2,1052.8" fill="#8a877f" opacity=".7"/>
+<polygon points="495.1,1064.4 633.7,1144.4 628.9,1147.1 490.3,1067.1" fill="#8a877f" opacity=".7"/>
+<polygon points="470.2,1078.8 582.8,1143.8 578.0,1146.5 465.4,1081.5" fill="#8a877f" opacity=".7"/>
+<polygon points="445.3,1093.1 596.9,1180.6 592.1,1183.4 440.5,1095.9" fill="#8a877f" opacity=".7"/>
+<polygon points="420.4,1107.5 546.0,1180.0 541.2,1182.8 415.6,1110.2" fill="#8a877f" opacity=".7"/>
+<polygon points="395.5,1121.9 560.1,1216.9 555.3,1219.6 390.7,1124.6" fill="#8a877f" opacity=".7"/>
+<polygon points="370.6,1136.2 509.2,1216.2 504.4,1219.0 365.8,1139.0" fill="#8a877f" opacity=".7"/>
+<line x1="744.5063509461097" y1="1145.0" x2="956" y2="1145.0" stroke="#8a877f" stroke-opacity=".5"/>
+<text x="980" y="1139.0" fill="#8a877f" font-size="30" font-weight="600">5  Evidence</text>
+<text x="980" y="1173.0" fill="#ffffff" font-size="19">Every run is archived and replayable.</text>
+<text x="980" y="1201.0" fill="#8a877f" font-size="16.5">Held-out seeds decide the final score. The creator sees</text>
+<text x="980" y="1224.0" fill="#8a877f" font-size="16.5">the results and writes again.</text>
+<text x="980" y="1251.0" fill="#5d5b56" font-size="14">evidence/creation.json</text>
+<path d="M293.4936490538903,1145.0 C113.4936490538903,1025.0 113.4936490538903,485.0 291.4936490538903,329.0" fill="none" stroke="#ff5827" stroke-width="2.5"/>
+<polygon points="291.4936490538903,329.0 273.4936490538903,331.0 281.4936490538903,347.0" fill="#ff5827"/>
+<text x="153.4936490538903" y="741.0" fill="#ff5827" font-size="17" text-anchor="middle" transform="rotate(-90 153.4936490538903 735.0)">results go back to the creator</text>
+</svg>

@@ -2,6 +2,8 @@
 
 [Atlas](../README.md) · [Forecast protocol](../atlas/forecast.mjs) · [Fitted comparator](../atlas/learner.mjs) · [Recorded scores](../evidence/baselines.json)
 
+> This page covers the forecaster's seat. The creator's seat, where a model writes the laws of a universe, is described in [CREATION.md](CREATION.md).
+
 **Can an early disturbance reveal which ecological histories will diverge?** The forecaster sees 2.4% of the timeline. It assigns a probability to a change in the leading founder family at the end.
 
 The task is designed for GPT-Ada through an authorized [Voyager](https://openai.com/index/voyager/) integration. The adapter can also evaluate an independently submitted forecast. This edition contains the prompt generator, measured comparators and scoring code. A GPT-Ada result requires a connected run and a retained response.

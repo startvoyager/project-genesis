@@ -2,7 +2,7 @@
 Run from the repository root after node atlas/bestiary.mjs.
 Uses the specimen.py encoding (speed = length, size = radius, sense = rib
 twist, diet = curvature) and adds flock as the number of ribs.
-Writes plates/eternal.png, plates/eternal-founder.stl, plates/eternal-descendant.stl."""
+Writes plates/eternal-founder.stl, plates/eternal-descendant.stl."""
 import json, struct
 import numpy as np
 import matplotlib
@@ -36,7 +36,7 @@ def normals(t):
     return n / (np.linalg.norm(n, axis=1)[:, None] + 1e-12)
 
 fig = plt.figure(figsize=(16, 9), dpi=110, facecolor=ink)
-def label(x, y, s, size, color='white', font='DejaVu Sans Mono', **kw):
+def label(x, y, s, size, color='white', font='Inter', **kw):
     fig.text(x, y, s, fontsize=size, color=color, fontfamily=font, **kw)
 label(.045, .92, 'GENESIS   /   03', 14, cream)
 label(.955, .92, f"ETERNAL POOL   +   AGE {B['age']}   +   TICK {B['tick']:,}", 14, cream, ha='right')
@@ -60,8 +60,8 @@ for k, key in enumerate(['founder', 'descendant']):
     rgb = rgb.clip(0, 1)
     ax.add_collection(PolyCollection(t[:, :, :2], facecolors=rgb, edgecolors=rgb, linewidths=.4))
     x0 = .06 + .48 * k
-    label(x0, .2, ['Founder', 'Descendant'][k] + f"   /   {c['id']:,}", 22, 'white', 'DejaVu Serif')
+    label(x0, .2, ['Founder', 'Descendant'][k] + f"   /   {c['id']:,}", 22, 'white', 'Inter Display')
     label(x0, .145, f"GENERATION {c['generation']:,}     FAMILY {c['family']}     {ribs} RIBS", 12, cream if k == 0 else mint)
     label(x0, .1, '   '.join(f"{g.upper()} {d[g]:.2f}" for g in ['speed', 'sense', 'size', 'diet', 'flock']), 11, grey)
 label(.045, .045, 'LENGTH = SPEED   ·   RADIUS = SIZE   ·   TWIST = SENSE   ·   CURVE = DIET   ·   RIBS = FLOCK', 11, grey)
-fig.savefig('plates/eternal.png', facecolor=ink)
+plt.close(fig)  # portraits are now rendered by ada/portraits.py

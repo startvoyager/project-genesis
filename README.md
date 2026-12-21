@@ -1,349 +1,341 @@
-![Attractor AI · GENESIS · The counterfactual atlas](plates/genesis.png)
+<p align="center"><img src="plates/genesis.png" alt="GENESIS" width="100%"></p>
+
+<h1 align="center">GENESIS × GPT ADA</h1>
+
+<p align="center"><b>Hand a model an empty universe. Ask it to make something live.</b></p>
 
 <p align="center">
-  <a href="plates/atlas.mp4"><b>Watch the 18-second film</b></a> &nbsp; / &nbsp;
-  <a href="plates/survivors.stl"><b>Rotate the 3D model</b></a> &nbsp; / &nbsp;
-  <a href="#the-tree-of-life"><b>Tree of life</b></a> &nbsp; / &nbsp;
-  <a href="#strength-in-numbers"><b>Schools vs leviathans</b></a> &nbsp; / &nbsp;
-  <a href="#the-eternal-pool"><b>Eternal pool 24/7</b></a> &nbsp; / &nbsp;
-  <a href="docs/ADA.md"><b>GPT ADA protocol</b></a> &nbsp; / &nbsp;
-  <a href="docs/METHODS.md">Methods</a> &nbsp; / &nbsp;
-  <a href="docs/THESIS.md">Research thesis</a>
+  <a href="#how-a-universe-gets-made">How it works</a> &nbsp;·&nbsp;
+  <a href="#first-light">First light</a> &nbsp;·&nbsp;
+  <a href="#bodies-from-dna">Bodies</a> &nbsp;·&nbsp;
+  <a href="#the-tree-of-life">Tree of life</a> &nbsp;·&nbsp;
+  <a href="#strength-in-numbers">Schools</a> &nbsp;·&nbsp;
+  <a href="#the-eternal-pool">Eternal pool</a> &nbsp;·&nbsp;
+  <a href="#what-is-measured-and-what-is-open">Ledger</a>
 </p>
 
-# GENESIS × GPT ADA
+<br>
 
-> What would happen if we gave GPT ADA an empty universe and asked it to create life?
+GENESIS is an artificial-life laboratory. Digital organisms carry DNA, eat, hunt, school, divide, mutate and die. Nobody scripts what they become.
 
-GENESIS starts with a smaller question we can measure. Give 64 digital organisms food, movement and heritable DNA. Start every one of them as a grazer. **How many generations until one eats another?**
+The creator does not touch a single cell. It writes the **laws of physics**: how much food falls, what movement costs, how often a gene mutates, how many predators patrol. Then the universe runs, and we measure how alive it stayed.
 
-### New in GENESIS 03
-
-| | What you get | Open it |
-|---|---|---|
-| 🌳 | **Tree of life.** Every one of the 485 cells born in world 735, replayed and laid out in 3D. Time rises, generations step outward, every death has a recorded cause. | [STL](plates/tree-735.stl) · [interactive 3D](public/tree.html) · [data](evidence/lifespans.json) |
-| 🐟 | **Strength in numbers.** A fifth gene, `flock`, and five leviathans. Across 80 held-out worlds, does danger keep cells schooling? | [film](plates/school.mp4) · [STL](plates/school.stl) · [evidence](evidence/swarm-summary.json) |
-| ♾️ | **The eternal pool.** One world that never restarts. A scheduled run advances it at 15 ticks per second of real time and records every day. | [today](eternal/today.svg) · [chronicle](eternal/chronicle.ndjson) |
-| 🧬 | **1,463 generations later.** A founder and its deepest living descendant, sculpted from their genomes. | [founder STL](plates/eternal-founder.stl) · [descendant STL](plates/eternal-descendant.stl) |
-
-[![Parent 153 and offspring 176, rendered from their recorded genomes](plates/inheritance.png)](plates/cell-176.stl)
-
-[Rotate the parent](plates/cell-153.stl) &nbsp; / &nbsp; [Rotate the offspring](plates/cell-176.stl) &nbsp; / &nbsp; [Trace every birth](evidence/births.ndjson)
-
-## Field study &nbsp; / &nbsp; The first hunter
-
-In world **735**, founder 56 grazed. So did its child 106 and grandchild 153. At tick 2,379, cell 153 divided. Its offspring inherited the same speed and size, a slightly shorter sensory range and a change in diet that put living cells on the menu.
-
-**102 ticks later, cell 176 made the first kill in its world.**
-
-| Cell | Generation | Birth tick | Speed | Sense | Size | Diet |
-|---:|---:|---:|---:|---:|---:|---:|
-| 56 | 0 | 0 | .8744 | .5929 | .1986 | .7065 |
-| 106 | 1 | 117 | .8744 | .5929 | .1986 | .7065 |
-| 153 | 2 | 1,838 | .7182 | .5929 | .1986 | .6397 |
-| **176** | **3** | **2,379** | **.7182** | **.5488** | **.1986** | **.7958** |
-
-The [3D portraits](atlas/specimen.py) encode speed as length, size as radius, sense as rib twist and diet as curvature. Color identifies feeding mode. The simulation computes movement in two dimensions.
-
-### Does hunting last?
-
-We ran seeds 734–749 twice each for 10,000 ticks. Both runs begin with the same founders and food. Multiplying each founder’s diet by 0.72 puts every cell at or below the hunting threshold. One run copies DNA exactly. The other gives each trait a 16% chance of mutation at birth.
-
-![Successful hunts in 16 mutation-enabled worlds, ranging from zero to 139](plates/hunts.png)
-
-| Across 16 worlds | Exact inheritance | Mutation enabled |
-|---|---:|---:|
-| Grazer parents producing hunter offspring, counted by birth | 0 | 61 |
-| Worlds with a successful hunt | 0 | 11 |
-| Total successful hunts | 0 | 751 |
-| Worlds with hunters alive at tick 10,000 | 0 | 4 |
-
-World 743 recorded **139 kills** and ended with **zero hunters**. A high kill count alone tells us little about persistence. These runs measure the appearance and survival of a programmed feeding strategy. The rules already define how to hunt. Whether groups coordinate or evolve greater complexity remains open.
-
-[Inspect all 32 runs](evidence/origin.json) · [Study code](atlas/origin.mjs) · [Physics and inheritance](public/world.mjs)
-
-### Life inside the engine
-
-- **Movement.** A cell turns toward the nearest eligible target within sensory range. Speed increases travel distance and raises energy cost quadratically. Walls reflect its heading.
-- **Feeding.** Above 0.72 diet, a cell can pursue prey more than 0.16 smaller than itself. Food still competes for its attention and yields only 6 energy instead of 16.
-- **Selection.** Cells that reach 110 energy split it equally with a child if space remains. Each mutation adds up to ±0.18, bounded to the interval [0, 1]. Starvation and the 1,800-tick lifespan remove cells. Family success is measured by living descendants.
-- **Ancestry.** The world 735 journal records all 64 founders and 421 births. Follow each parent ID back to its founder. The journal includes extinct branches.
-
-~~~bash
-# From the repository root, reproduce the paired study and both meshes.
-node atlas/origin.mjs
-python3 atlas/specimen.py  # NumPy and Matplotlib
-
-# Continuous world 735 with a fresh journal and one report per second.
-node atlas/origin.mjs --live world735.ndjson
-~~~
-
-Continuous mode runs while the process is active and the population survives. Each invocation starts from the founders. Use a new journal path for each run. The published results cover the fixed 10,000-tick window.
-
-## The tree of life
-
-[![485 cells of world 735 as a 3D tree. Time rises; each step outward is a generation; orange sparks mark cells that were eaten.](plates/tree.png)](plates/tree-735.stl)
-
-World 735 is where the first hunter appeared. [`atlas/tree.mjs`](atlas/tree.mjs) replays that run, checks all 421 births against the [archived journal](evidence/births.ndjson) and records how each of the 485 lives ended.
+That creator's seat is built for **GPT ADA**. This repository holds the universe, the instruments, a first reference run without any model, and the interface a model plugs into.
 
 <table>
 <tr>
-<td width="50%"><img src="plates/tree.gif" alt="The tree of life rotating once"></td>
+<td align="center" width="25%"><h2>23</h2>laws of physics a creator can write</td>
+<td align="center" width="25%"><h2>55 → 92</h2>life index, hand-written laws against the first search</td>
+<td align="center" width="25%"><h2>1,463</h2>generations in the first 16 hours of the eternal pool</td>
+<td align="center" width="25%"><h2>10</h2>3D models and films you can open here</td>
+</tr>
+</table>
+
+<br>
+
+## How a universe gets made
+
+<p align="center"><img src="plates/system.svg" alt="Five stacked layers: creator, laws, universes, vital signs, evidence, with results flowing back to the creator" width="100%"></p>
+
+One round, in order:
+
+1. **The creator reads the record.** It receives the table of 23 laws with their allowed ranges, the definition of the life index, and the vital signs of every universe tried so far.
+2. **It writes new laws.** Six universes a round. For each one it also writes a single sentence predicting what will happen, phrased so a run can prove it wrong.
+3. **The laws are checked.** Every value must be a number inside its range. The answer is treated as data. Nothing a model writes is ever executed.
+4. **The universes run.** Each set of laws runs for 6,000 ticks on four different starting populations.
+5. **Life is measured.** One number from 0 to 100, built from five vital signs.
+6. **The results go back.** The creator sees what lived and what died, and writes again.
+
+After twenty rounds the best universe is run once on sixteen starting populations the creator never saw.
+
+<details>
+<summary><b>The five vital signs</b></summary>
+<br>
+
+| Vital sign | What it asks |
+|---|---|
+| Survival | For what share of the run was anything alive? |
+| Food web | How often did hunters and grazers exist at the same time? |
+| Lineages | How many founder families still have descendants at the end? |
+| Variety | How different are the living from one another, gene by gene? |
+| Schooling | Do grazers travel in aligned groups? |
+
+Life index = 100 × survival × (0.25 + 0.25 food web + 0.20 lineages + 0.15 variety + 0.15 schooling). The weights are our choice and are open to argument. [Definition in code](ada/vitals.mjs).
+
+</details>
+
+<details>
+<summary><b>The 23 laws</b></summary>
+<br>
+
+| Law | By hand | Range | Meaning |
+|---|---:|---:|---|
+| rain | 55 | 5 – 100 | percent chance per tick that a food particle appears |
+| foodCap | 450 | 100 – 900 | food particles the pool can hold |
+| foodEnergy | 16 | 4 – 40 | energy a grazer gains from one particle |
+| hunterFoodEnergy | 6 | 0 – 40 | energy a hunter gains from one particle |
+| huntThreshold | 0.72 | 0.3 – 0.95 | diet above which a cell may hunt |
+| sizeAdvantage | 0.16 | 0 – 0.5 | size margin a hunter needs over its prey |
+| preyYield | 0.72 | 0.1 – 1 | share of the prey's energy the hunter keeps |
+| preyCap | 48 | 10 – 120 | most energy one kill can give |
+| costBase | 0.048 | 0.01 – 0.12 | energy every cell pays per tick |
+| costSpeed | 0.085 | 0 – 0.3 | extra cost, times speed squared |
+| costSense | 0.042 | 0 – 0.15 | extra cost, times sense |
+| costSize | 0.052 | 0 – 0.15 | extra cost, times size |
+| costFlock | 0.01 | 0 – 0.08 | extra cost, times flock |
+| divideAt | 110 | 70 – 200 | energy at which a cell divides |
+| lifespan | 1,800 | 400 – 6,000 | ticks before a cell dies of age |
+| mutationRate | 16 | 0 – 60 | percent chance that a gene changes at birth |
+| mutationStep | 0.36 | 0.02 – 0.8 | full width of one mutation |
+| flockStart | 0.3 | 0 – 1 | founders draw flock from zero to this |
+| leviathans | 5 | 0 – 8 | immortal predators in the pool |
+| leviathanStride | 2.6 | 1 – 3.2 | distance a leviathan covers per tick |
+| leviathanRest | 40 | 0 – 300 | ticks a leviathan drifts after a kill |
+| shelterRadius | 50 | 10 – 120 | distance within which neighbours confuse a predator |
+| crowd | 1 | 0 – 4 | how quickly extra neighbours add protection |
+
+[Source of truth](ada/universe.mjs). With every law at its hand-written value, the engine reproduces the earlier GENESIS world draw for draw, and [a test](test/creation.test.mjs) holds it to that.
+
+</details>
+
+<details>
+<summary><b>Connect GPT ADA</b></summary>
+<br>
+
+The model creator speaks to any Responses-compatible HTTPS endpoint.
+
+~~~bash
+export ADA_URL=...      # full https endpoint
+export ADA_MODEL=...    # identifier assigned to your account
+export ADA_API_KEY=...  # never written to disk
+
+node ada/create.mjs --packet   # read exactly what the model will see
+node ada/create.mjs --model    # 20 rounds, 120 universes → evidence/creation-model.json
+~~~
+
+The run stores the model identifier the endpoint returned, every response ID and the full exchange, so a score can be traced to the model that earned it. [Creator interface](ada/model.mjs) · [Protocol](docs/CREATION.md)
+
+</details>
+
+<br>
+
+## First light
+
+Before any model sits down, the seat needs a score to beat. We ran the whole loop with a **reference creator**: a plain evolution strategy that mutates the best laws found so far. It has no language model and no ideas.
+
+<p align="center"><img src="plates/creation.png" alt="Life index of 120 universes over 20 rounds, rising from 55 to 94 on training seeds; 55 to 92 on held-out seeds" width="100%"></p>
+
+On sixteen starting populations the search never saw, the hand-written laws score **55**. The best laws it found score **92**. One of the sixteen hand-written universes went extinct. None of the found ones did.
+
+<p align="center"><img src="plates/twin.png" alt="The same founders at tick 6,000 under hand-written laws, 34 cells of one family, and under the found laws, 240 cells of 18 families with 60 hunters" width="100%"></p>
+
+Same 64 founders, same food on the first tick. On the left, one family is left and no hunter survives. On the right, eighteen families and sixty hunters share the pool.
+
+**What the search changed**
+
+| Law | By hand | Found | In plain words |
+|---|---:|---:|---|
+| costSpeed, costSense, costSize | 0.085, 0.042, 0.052 | 0, 0, 0 | Being fast, sharp-eyed or large became free |
+| rain | 55 | 84 | Half again as much food |
+| lifespan | 1,800 | 4,472 | Cells live two and a half times longer |
+| mutationRate, mutationStep | 16%, 0.36 | 32%, 0.72 | Children differ from parents far more |
+| sizeAdvantage | 0.16 | 0.05 | Hunters can take prey nearly their own size |
+| leviathanRest | 40 | 131 | Leviathans pause three times longer after a kill |
+| crowd | 1 | 0 | Schooling no longer protects anyone |
+
+**An honest reading.** The search found a land of plenty. It made life cheap and long, and it bought variety by turning mutation up until children barely resemble their parents. Schooling did not improve at all: 0.56 before, 0.57 after. The index rewards these shortcuts, and a blind search took them.
+
+That is the opening for a creator that reasons. Can GPT ADA reach the same score with laws that keep life hard? Can it explain, before the run, why a universe will live? The interface asks for that sentence every time, and the archive keeps it next to the result.
+
+[All 121 universes](evidence/creation.json) · [Loop](ada/create.mjs) · [Reference creator](ada/reference.mjs) · [Method and limits](docs/CREATION.md)
+
+<br>
+
+## Bodies from DNA
+
+<p align="center"><img src="plates/specimens.png" alt="Six organisms rendered in 3D from their genomes: a grazer, the first hunter, a schooler, a deep descendant, an apex hunter and a drifter" width="100%"></p>
+
+None of these was drawn. Each body is computed from five recorded numbers. Speed stretches it. Size thickens it. The flock gene adds ribs. Sense twists them. Past the hunting threshold the shell grows spines and the nucleus turns red.
+
+The simulation itself is flat: cells are points with a heading. The bodies are a way of seeing a genome at a glance. [Renderer](ada/portrait.c) · [Genomes](evidence/specimens.json)
+
+Printable models of four of them: [grazer 153](plates/cell-153.stl) · [hunter 176](plates/cell-176.stl) · [eternal founder](plates/eternal-founder.stl) · [eternal descendant](plates/eternal-descendant.stl)
+
+<br>
+
+## The tree of life
+
+<p align="center"><a href="plates/tree-735.stl"><img src="plates/tree.png" alt="485 cells of world 735 as a 3D tree" width="100%"></a></p>
+
+World 735 is where the first hunter appeared. This is every cell born there. Time rises. Each step outward is a generation. Each orange spark is a cell being eaten.
+
+<table>
+<tr>
+<td width="46%"><img src="plates/tree.gif" alt="The tree of life rotating"></td>
 <td>
 
-| Fate in world 735 | Cells |
+| How 485 lives ended | |
 |---|---:|
 | Starved | 228 |
-| Died of age (1,800 ticks) | 148 |
+| Died of age | 148 |
 | **Eaten by a hunter** | **76** |
-| Alive at tick 10,000 | 33 |
+| Still alive at the end | 33 |
 
-Each vertical stroke is one life, from birth to death. Each horizontal bridge is a birth. A lineage gets a wedge of the circle in proportion to its size, so a founder whose line died out keeps only a sliver.
+A lineage gets a wedge of the circle in proportion to its size. A founder whose line died out keeps a sliver.
 
-**[Rotate the STL in GitHub ↗](plates/tree-735.stl)**<br>
+**[Rotate the 3D model ↗](plates/tree-735.stl)**<br>
 **[Scrub time and select any life ↗](public/tree.html)**
 
 </td>
 </tr>
 </table>
 
-The [interactive version](public/tree.html) is served with the web app. Run `npx serve public` and open `/tree.html`. Press **Play** to grow the tree from tick 0. Select a lifeline to light up its family and read its genome.
+The replay matches the [archived birth journal](evidence/births.ndjson) birth for birth. [Every life and its fate](evidence/lifespans.json) · [Code](atlas/tree.mjs)
+
+<br>
+
+## The first hunter
+
+<p align="center"><img src="plates/mutation.png" alt="Parent 153, a grazer, and offspring 176, a hunter, rendered from their genomes" width="100%"></p>
+
+Every founder in world 735 starts as a grazer. So did founder 56, its child and its grandchild, cell 153. At tick 2,379 cell 153 divided. One mutation pushed its offspring's diet from 0.64 to 0.80, across the line where living cells become food.
+
+**102 ticks later, cell 176 made the first kill in its world.**
+
+Across 16 worlds run twice each, exact copying of DNA never produced a hunter. With mutation switched on, grazers gave birth to hunters 61 times, 11 worlds saw a kill, and hunters were still alive at the end in 4. World 743 recorded 139 kills and finished with no hunters at all.
+
+<p align="center"><img src="plates/hunts.png" alt="Successful hunts in 16 mutation-enabled worlds, from zero to 139" width="100%"></p>
+
+[All 32 runs](evidence/origin.json) · [Study](atlas/origin.mjs)
+
+<br>
 
 ## Strength in numbers
 
 > Does danger make cells stick together?
 
-Collective behaviour was the open question in the brief. GENESIS 03 adds a fifth heritable gene, **`flock`**, and the predators to test it against.
+<p align="center"><a href="plates/school.mp4"><img src="plates/school.gif" alt="World 1042 replayed side by side: five leviathans on the left, none on the right" width="100%"></a></p>
 
-[![Mean flock gene over 10,000 ticks. With five leviathans it falls from 0.15 to 0.096. Without them it falls to about 0.03.](plates/swarm.png)](evidence/swarm-summary.json)
+A fifth gene, **flock**, sets how strongly a cell steers with its neighbours. Five **leviathans**, predators that never evolve and never die, patrol the pool. A cell caught inside a school can slip away, because a predator struggles to single out one target among many. A cell alone cannot.
 
-**The gene.** A cell with flock *f* turns toward the average heading and centre of nearby cells of its own feeding mode, keeps a little distance, and pays 0.01·*f* energy per tick. Following the group means sometimes ignoring food.
+<p align="center"><img src="plates/swarm.png" alt="Mean flock gene over 10,000 ticks with and without leviathans" width="100%"></p>
 
-**The danger.** Five **leviathans** patrol the pool. They never evolve, never eat and never die. Each one chases the nearest cell, and after a kill it rests for 40 ticks. The control pool is identical, minus the leviathans.
-
-**The only benefit.** Biologists call it the *confusion effect*. A cell caught among *n* grazers within 50 units escapes with probability *f* · (1 − 1/(1+*n*)). A lone cell, or one that doesn't school, has no protection.
-
-| 80 held-out worlds, tick 10,000 | Five leviathans | Control |
+| 80 worlds held out from tuning | With leviathans | Without |
 |---|---:|---:|
-| Mean flock gene of grazers | **0.096** | 0.032 |
-| Local alignment of grazers (1 = moving in step) | **0.762** | 0.640 |
-| Worlds with more schooling than their twin | **48 / 71** | |
-| One-sided sign test | p = 0.002 | |
-| Bootstrap 95% interval, mean difference | 0.040 – 0.089 | |
-| Worlds driven extinct | 9 / 80 | 0 / 80 |
+| Flock gene among grazers at the end | **0.096** | 0.032 |
+| Grazers moving in step (1 = perfectly) | **0.76** | 0.64 |
+| Worlds that kept more schooling than their twin | **48 of 71** | |
+| Worlds wiped out | 9 | 0 |
 
-**Schooling is not invented here.** The steering rule is written in the code. Evolution only sets how strongly each lineage follows it. Founders start between 0 and 0.3. In both pools the average falls. Grazers living with leviathans end with three times as much of it.
+Two things to know. The schooling rule is written in the code, and evolution only sets how strongly each lineage follows it. And the first check, on 16 worlds, was a coin flip: 8 of 15. We added 64 more worlds without changing anything, and report all of them. [Full method](docs/SWARM.md)
 
-**We report the miss, too.** The rules were tuned on development seeds 900–915 (14 of 16 favoured schooling). The first held-out check on seeds 734–749 came back **8 of 15**, no better than a coin. We then ran 64 more seeds, 1000–1063, with nothing changed (40 of 56). The table above pools both held-out panels. The [summary](evidence/swarm-summary.json) reports every panel separately. Extinct worlds have no grazers to measure and are excluded, so survivors may flatter the result.
+<p align="center"><a href="plates/school.stl"><img src="plates/school-3d.png" alt="Space-time sculpture: grazer paths braid together while leviathan paths cut through" width="100%"></a></p>
 
-### Same world. Add danger.
+The same 600 ticks, stacked upward as a sculpture. Cells that travel together leave parallel strands. [Rotate it ↗](plates/school.stl) · [Film ↗](plates/school.mp4)
 
-[![Side-by-side replay of world 1042: five leviathans on the left, the control pool on the right](plates/school.gif)](plates/school.mp4)
-
-*World 1042, ticks 9,400–10,000. Under predation its mean flock gene reached 0.39, the highest among the held-out worlds. Its twin without leviathans ended at 0.06. The selection is deliberate, so this is the most vivid case, not a typical one.* &nbsp; [Full film ↗](plates/school.mp4)
-
-[![Space-time tubes: grazers braid together while orange leviathan tubes cut through them](plates/school-3d.png)](plates/school.stl)
-
-The [sculpture](plates/school.stl) stacks the same 600 ticks vertically. Cells that travel together leave parallel tubes. The thick orange tubes are leviathans. [Rotate it ↗](plates/school.stl)
-
-~~~bash
-node atlas/swarm.mjs          # 192 runs, about 40 seconds → evidence/swarm.json
-node atlas/swarm-stats.mjs    # paired tests → evidence/swarm-summary.json
-node atlas/swarm.mjs --live   # an endless leviathan pool, one report per second
-~~~
-
-[Full method and limits](docs/SWARM.md) · [Model code](atlas/swarm.mjs) · [Tests](test/swarm.test.mjs)
+<br>
 
 ## The eternal pool
 
-> Continuous evolution, 24/7.
+One universe never restarts. Its clock began at midnight UTC on 21 December 2026 and runs at 15 ticks for every second of real time. Four times a day a scheduled job wakes it, advances it to the present and redraws this card.
 
-One world now runs without restarting. Its clock started at **00:00 UTC on 21 December 2026** and ticks 15 times per second, the speed of the live web pool. Every six hours a [scheduled GitHub Action](.github/workflows/eternal.yml) restores the saved world, advances it to the present, commits the result and redraws the card below. If life goes extinct, the chronicle records it and a new age begins.
+<p align="center"><a href="eternal/chronicle.ndjson"><img src="eternal/today.svg" alt="The eternal pool right now" width="100%"></a></p>
 
-[![Today's eternal pool. Updated by a scheduled run.](eternal/today.svg)](eternal/chronicle.ndjson)
+After 16 hours every living cell descended from one founder, number 51, through 1,463 generations. Speed had hit the ceiling of its gene. Leviathans are still faster. If the pool ever dies out, the chronicle records the extinction and a new age begins.
 
-The eternal pool runs the full GENESIS 03 ecology: five genes, evolved hunters and five leviathans. Snapshots resume with no drift, and [a test](test/swarm.test.mjs) checks it.
+[Chronicle](eternal/chronicle.ndjson) · [Runner](atlas/eternal.mjs) · [Schedule](.github/workflows/eternal.yml)
 
-### 1,463 generations later
+<br>
 
-[![A founder and its deepest descendant after 866,950 ticks, sculpted from their genomes](plates/eternal.png)](plates/eternal-descendant.stl)
+## One missing speck of food
 
-At the first snapshot, 16 hours after the epoch, every living cell belonged to **family 51**. Its deepest descendant had reached speed 1.00, the ceiling of the gene. A leviathan is still faster, at 2.6 units per tick against 2.32. Sense rose from 0.43 to 0.97. The portraits use the [specimen encoding](atlas/specimen.py) and add one rib for every 1/16 of flock. [Founder STL](plates/eternal-founder.stl) · [Descendant STL](plates/eternal-descendant.stl) · [Genomes](evidence/bestiary.json)
+<p align="center"><a href="plates/atlas.mp4"><img src="plates/orbit.gif" alt="Two histories of the same founders diverging after one food particle is removed" width="100%"></a></p>
 
-~~~bash
-node atlas/eternal.mjs        # advance the eternal pool to now
-node atlas/bestiary.mjs && python3 atlas/bestiary.py
-~~~
+Take two identical pools. Remove one particle of food from one of them before anything moves. For 74 ticks the pools are indistinguishable. On tick 75 one cell turns the other way. By tick 5,000 the two pools have no surviving family in common.
 
-## Counterfactual atlas &nbsp; / &nbsp; The GPT ADA experiment
+We repeated this 1,024 times. **In 553 of 1,004 decisive pairs, a different family ended up on top.**
 
-The study above uses the local evolution engine. The [GPT ADA protocol](docs/ADA.md) asks the model to forecast outcomes in a separate experiment with the original, unrestricted founder diets.
+<p align="center"><a href="evidence/pairs.json"><img src="plates/matrix.png" alt="32 seeds by 32 removed particles; orange marks a change of winning family" width="100%"></a></p>
 
-**Can GPT ADA predict who inherits a world after a single speck of food disappears?**
+The second seat built for GPT ADA is the forecaster's. Shown the first 120 ticks of a pair, can it say whether the winner will change by tick 5,000? Three simple baselines could not beat a coin: always answering 50% scored better than a fitted model. No model forecast has been scored yet. [Forecast protocol](docs/ADA.md) · [Method](docs/METHODS.md) · [Film ↗](plates/atlas.mp4) · [3D paths ↗](plates/survivors.stl)
 
-GENESIS gives the new GPT ADA model 120 ticks to study two nearly identical ecosystems. Its task is to predict whether a different family will lead at tick 5,000. The remaining 4,880 ticks stay hidden until the forecast is in.
+<br>
 
-[How GPT ADA makes a forecast](docs/ADA.md) · [Explore the paired worlds](evidence/pairs.json)
+## What is measured and what is open
 
-### The first turn
-
-Two pools begin with the same 64 founders. One holds 320 food particles. In the other, we remove a single particle before the first cell moves.
-
-For 74 ticks, every cell follows the same path. On tick 75, cell 10 turns differently.
-
-**At tick 5,000, the two pools have no surviving family in common.**
-
-[![Two projections of the same starting population. Each thread traces a cell through space and time.](plates/orbit.gif)](plates/atlas.mp4)
-
-*Seed 734, particle 06. Time runs left to right. Each thread traces a sampled cell. The camera rotates around the time axis.* &nbsp; [Full film ↗](https://raw.githubusercontent.com/startvoyager/Project-Genesis/main/plates/atlas.mp4)
-
-## 01 &nbsp; / &nbsp; How often does the winner change?
-
-GENESIS is a computational experiment in artificial life. It runs a world, changes one starting condition, and measures the difference between the two histories. Anyone with Node.js can reproduce the archive.
-
-We repeated the deletion across **32 starting worlds** and **32 particle positions per world**. A family wins when it has more living descendants than any other family at tick 5,000.
-
-[![Every row represents one seed and every column one deletion. Orange marks a change of leader.](plates/matrix.png)](evidence/pairs.json)
-
-| Observation | Result | Interpretation |
-|:---|---:|:---|
-| Different leading family | **553 / 1,004** | 55.1% of comparisons with a unique winner in both pools |
-| Same leading family | 451 / 1,004 | The winner can survive large changes elsewhere in the pool. |
-| Tied endpoint | 20 / 1,024 | Excluded from the leadership calculation |
-| No shared surviving family | **12 / 1,024** | The opening sequence shows an unusually strong effect. |
-| Identical final family counts | 11 / 1,024 | The endpoint can agree even if the paths differ. |
-
-Each row shares one control. Resampling whole rows gives a **44.0%–66.5%** bootstrap interval for the leadership change rate. This measures a particular simulator under one set of rules. The interval spans 50%.
-
-[Read the summary](evidence/summary.json) &nbsp; · &nbsp; [Inspect all 64-family count vectors](evidence/pairs.json) &nbsp; · &nbsp; [Check the bootstrap](atlas/statistics.mjs)
-
-## 02 &nbsp; / &nbsp; Inside the fork
-
-![Exploded view of founder positions, intact particle layer and edited particle layer](plates/anatomy.svg)
-
-A careless simulation can manufacture a butterfly effect. If every cell draws from one random stream, the disappearance of a cell can change the next random number for every other cell.
-
-GENESIS ties steering noise to the **cell's lineage and the current tick**. A separate address determines new food. A child inherits a key derived from its parent's identity and its birth order within that family. Unrelated births leave those addresses intact.
-
-The cells still compete. They spend energy on movement and sensing, eat food or smaller prey, divide, mutate and die. The engine defines these rules. Which family ultimately occupies the pool depends on the run.
-
-[Inspect the paired engine](atlas/engine.mjs) &nbsp; · &nbsp; [Read the ecological rules](public/world.mjs) &nbsp; · &nbsp; [Trace the first difference](test/atlas.test.mjs)
-
-## 03 &nbsp; / &nbsp; Specimen 734–06
-
-[![A paired replay at tick 5,000 showing 38 cells in the control and 58 in the edited pool](plates/terminal.png)](plates/atlas.mp4)
-
-| Tick | Control | Particle 06 removed |
-|---:|:---|:---|
-| 0 | 64 founders | Same 64 founders |
-| 75 | Cell 10 follows its original path | First observed position difference |
-| 1,000 | 45 cells · 10 families · F62 leads | 40 cells · 6 families · F59 leads |
-| 3,000 | 55 cells · 3 families · F38 leads | 80 cells · 1 family · F46 leads |
-| 5,000 | **38 cells · all F38** | **58 cells · all F46** |
-
-The film follows the first pair in seed and particle order with disjoint survivors and a unique winner change. The image above shows the final 330 ticks of movement. The [3D object](plates/survivors.stl) preserves the sampled paths of all 96 endpoint survivors. Drag to rotate it in GitHub's STL viewer.
-
-### Replay it in your terminal
-
-~~~bash
-git clone https://github.com/startvoyager/project-genesis.git
-cd Project-Genesis
-node atlas/inspect.mjs 734 6
-~~~
-
-Use **← →** for ten ticks, **↑ ↓** for 500, **Home / End** for the endpoints and **Q** to leave. The inspector ranks the ten largest families across both pools. Redirecting output prints the final state.
-
-## 04 &nbsp; / &nbsp; How GPT ADA runs the forecasting experiment
-
-At tick 120, cell 10 has already taken a different path. How much should that turn change the odds?
-
-Under the [experiment protocol](docs/ADA.md), GPT ADA studies 256 labeled examples, then examines early measurements from 128 new pairs. For each pair, GPT ADA assigns a probability that the leading family will change. It also proposes a testable explanation for the pattern it sees.
-
-GENESIS replays each pair to tick 5,000 and scores the forecasts against the actual outcomes.
-
-| Stage | What the program does | Source |
+| Claim | Status | Evidence |
 |---|---|---|
-| Observe | Match cells by ancestry and measure early divergence | [Feature extractor](atlas/forecast.mjs) |
-| Predict | GPT ADA returns 128 probabilities and a testable explanation | [Model protocol](docs/ADA.md) |
-| Compare | Fit a five-feature logistic model using only calibration cases | [Learner](atlas/learner.mjs) |
-| Audit | Validate every prediction and score it against the replayed endpoint | [Scoring code](atlas/forecast.mjs) |
+| Hunting arises from grazers by mutation alone | **Measured**, 16 paired worlds | [origin.json](evidence/origin.json) |
+| One removed food particle changes the winning family in about half of worlds | **Measured**, 1,024 pairs | [pairs.json](evidence/pairs.json) |
+| Predators keep a schooling gene alive longer | **Measured**, 80 held-out worlds, first check inconclusive | [swarm-summary.json](evidence/swarm-summary.json) |
+| A search over laws raises the life index from 55 to 92 | **Measured**, 16 held-out seeds, no language model | [creation.json](evidence/creation.json) |
+| GPT ADA as creator | **Open.** Interface, validator and scoring are ready. No run is archived. | [model.mjs](ada/model.mjs) |
+| GPT ADA as forecaster | **Open.** Baselines scored. No model forecast is archived. | [baselines.json](evidence/baselines.json) |
+| New behaviour that no rule describes | **Open.** Hunting and schooling are both written into the engine. | |
 
-The simplest forecast was the hardest to beat. On 125 resolved cases, always assigning 50% scored **0.25000**. Logistic regression scored **0.25662**. Predicting the calibration frequency scored **0.25679**. Lower Brier scores are better.
+Everything marked measured can be rebuilt from this repository, and 28 tests replay the archived numbers.
 
-The [published scores](evidence/baselines.json) cover the three local baselines. The archive contains no GPT ADA forecast or score yet.
+<br>
 
-~~~bash
-# Generate the full input packet without sending data anywhere.
-node atlas/forecast.mjs brief > packet.local.json
+## Inside the repository
 
-# Run the three local comparators.
-node atlas/forecast.mjs baseline
-~~~
-
-[Run GPT ADA with your access](docs/ADA.md) &nbsp; · &nbsp; [Submit a forecast offline](docs/ADA.md#offline-interface)
-
-## 05 &nbsp; / &nbsp; Rebuild the atlas
-
-The simulation, terminal inspector, tests and forecast scorer use Node.js built-ins. The rendering tools have their own dependencies. The reference environment uses Node.js 24.24.0.
-
-~~~bash
-node --test
-node atlas/sweep.mjs 32 /tmp/genesis-check
-diff evidence/pairs.json /tmp/genesis-check/pairs.json
-~~~
+| Folder | What lives there |
+|---|---|
+| [`ada/`](ada) | The creator's seat: laws, universe engine, life index, creation loop, model interface, portrait renderer |
+| [`atlas/`](atlas) | Experiments and renderers: origin of hunting, schools, tree of life, eternal pool, paired worlds, forecasting |
+| [`public/`](public) | The live pool and the interactive 3D tree, served as a static site |
+| [`evidence/`](evidence) | Every archived result, as JSON |
+| [`plates/`](plates) | Images, films and 3D models |
+| [`eternal/`](eternal) | The saved state, chronicle and daily card of the eternal pool |
+| [`docs/`](docs) | [Creation loop](docs/CREATION.md) · [Schools](docs/SWARM.md) · [Paired worlds](docs/METHODS.md) · [Forecasting](docs/ADA.md) · [Thesis](docs/THESIS.md) |
 
 <details>
-<summary><b>Use the engine from JavaScript</b></summary>
+<summary><b>Rebuild everything</b></summary>
+<br>
+
+Node.js 22 or newer runs every experiment with no dependencies. Renderers need Python with NumPy, Matplotlib, Pillow and OpenCV, a C compiler and FFmpeg.
+
+~~~bash
+node --test                      # 28 tests
+
+node ada/create.mjs              # creation loop, reference creator, about 9 minutes
+node atlas/origin.mjs            # origin of hunting
+node atlas/swarm.mjs && node atlas/swarm-stats.mjs
+node atlas/tree.mjs
+node atlas/sweep.mjs 32 /tmp/genesis-check
+
+npm ci --prefix atlas
+gcc -O3 -march=native -ffast-math -fopenmp ada/portrait.c -lm -o /tmp/portrait
+node ada/specimens.mjs && python3 ada/portraits.py
+python3 ada/plates.py && python3 ada/diagram.py && node atlas/twin.mjs
+python3 atlas/sculpt.py && python3 atlas/sculpt.py --school && python3 atlas/swarm-plate.py
+node atlas/school.mjs && bash atlas/school.sh
+~~~
+
+</details>
+
+<details>
+<summary><b>Use the universe from JavaScript</b></summary>
+<br>
 
 ~~~js
-import { simulate, compare, endpoint } from './atlas/engine.mjs'
+import { Universe, defaults } from './ada/universe.mjs'
+import { examine } from './ada/vitals.mjs'
 
-const intact = simulate(734)
-const edited = simulate(734, 6)
+const laws = { ...defaults(), rain: 80, leviathans: 2 }
+const universe = new Universe(2000, laws)
+while (universe.tick < 6000) universe.step()
 
-console.log(endpoint(intact))         // { n: 38, leaders: [38], families: 1 }
-console.log(endpoint(edited))         // { n: 58, leaders: [46], families: 1 }
-console.log(compare(intact, edited))   // { flip: true, tv: 1 }
+console.log(universe.cells.length)
+console.log(examine(laws, [11, 12, 13, 14]))   // mean vital signs and life index
 ~~~
 
 </details>
 
-<details>
-<summary><b>Rebuild the GENESIS 03 plates and 3D models</b></summary>
-
-~~~bash
-npm ci --prefix atlas
-node atlas/tree.mjs                     # tree-735.stl, lifespans.json, public/tree-735.json
-python3 atlas/sculpt.py                 # tree.png, tree.gif
-node atlas/school.mjs && bash atlas/school.sh   # school.stl, school.mp4, school.gif
-python3 atlas/sculpt.py --school        # school-3d.png
-python3 atlas/swarm-plate.py            # swarm.png
-~~~
-
-The Python renderers need NumPy, Matplotlib, Pillow and OpenCV. All 3D files are binary STL, which GitHub shows in a rotating viewer.
-
-</details>
-
-<details>
-<summary><b>Explore the geometry and rebuild the film</b></summary>
-
-![Full-resolution projection of cell positions over time](plates/space-time.png)
-
-Every recorded point carries three coordinates — time, horizontal position and vertical position. The [recorder](atlas/record.mjs) samples both runs every ten ticks. The [renderer](atlas/studio.mjs) projects the resulting paths onto a moving camera. The [mesh exporter](atlas/mesh.mjs) builds 27,720 triangles from the surviving tracks.
-
-~~~bash
-npm ci --prefix atlas
-node atlas/architecture.mjs
-node atlas/mesh.mjs
-bash atlas/film.sh
-~~~
-
-See [rendering requirements](docs/METHODS.md#rebuild-the-plates) for fonts, sampling details and FFmpeg options.
-
-</details>
+<br>
 
 ---
 
-**Attractor AI** &nbsp; / &nbsp; [Research direction](docs/THESIS.md) &nbsp; · &nbsp; [Technical notes](docs/METHODS.md)
+<p align="center"><b>Attractor AI</b> &nbsp;·&nbsp; <a href="docs/THESIS.md">Research direction</a></p>
 
-<sub>Cover artwork is a generated interpretation of divergence. The matrix, replay, trajectories and model derive from the archived experiment.</sub>
+<p align="center"><sub>The cover is generated artwork. Every chart, film, body and 3D model below it is computed from archived runs.</sub></p>

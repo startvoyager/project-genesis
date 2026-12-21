@@ -1,0 +1,74 @@
+[
+ {
+  "name": "The grazer",
+  "note": "World 735 · cell 153 · parent of the first hunter",
+  "threshold": 0.72,
+  "dna": {
+   "speed": 0.7182355631329119,
+   "sense": 0.5928652093280107,
+   "size": 0.19862467981874943,
+   "diet": 0.6397210461460053,
+   "flock": 0
+  }
+ },
+ {
+  "name": "The first hunter",
+  "note": "World 735 · cell 176 · first kill at tick 2,481",
+  "threshold": 0.72,
+  "dna": {
+   "speed": 0.7182355631329119,
+   "sense": 0.5487989676743745,
+   "size": 0.19862467981874943,
+   "diet": 0.7957858832739293,
+   "flock": 0
+  }
+ },
+ {
+  "name": "The schooler",
+  "note": "World 1042 · cell 630 · highest flock gene alive",
+  "threshold": 0.72,
+  "dna": {
+   "speed": 0.6948103635385633,
+   "sense": 1,
+   "size": 0.5882431523688137,
+   "diet": 0.1441775119956583,
+   "flock": 0.6554828439094127
+  }
+ },
+ {
+  "name": "The long line",
+  "note": "Eternal pool · cell 48,781 · generation 1,463",
+  "threshold": 0.72,
+  "dna": {
+   "speed": 1,
+   "sense": 0.9681609112303704,
+   "size": 0.8406606477499009,
+   "diet": 0.5730146339256317,
+   "flock": 0.33316624391823996
+  }
+ },
+ {
+  "name": "The apex",
+  "note": "Created universe · cell 717 · largest hunter alive",
+  "threshold": 0.6743,
+  "dna": {
+   "speed": 0.8709657608997077,
+   "sense": 0.621399574571196,
+   "size": 1,
+   "diet": 0.7781799537177663,
+   "flock": 0
+  }
+ },
+ {
+  "name": "The drifter",
+  "note": "Created universe · cell 976 · generation 10",
+  "threshold": 0.6743,
+  "dna": {
+   "speed": 0.6964101555675035,
+   "sense": 1,
+   "size": 1,
+   "diet": 0.12037593894284218,
+   "flock": 0.060013661143183704
+  }
+ }
+]

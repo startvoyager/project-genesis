@@ -35,7 +35,7 @@ const WIDTH = 1600,
   TOP = 170;
 const cv = createCanvas(WIDTH, HEIGHT),
   g = cv.getContext("2d");
-const mono = "15px 'DejaVu Sans Mono'";
+const mono = "500 15px Inter";
 const trails = arms.map(() => new Map());
 const flash = arms.map(() => []);
 const lastAlive = arms.map(() => new Set());
@@ -45,9 +45,9 @@ for (let f = 0; f < arms[0].frames.length; f++) {
   g.fillRect(0, 0, WIDTH, HEIGHT);
   g.fillStyle = "#efe6d8";
   g.font = mono;
-  g.fillText("GENESIS   /   03", 40, 50);
+  g.fillText("GENESIS", 40, 50);
   g.textAlign = "right";
-  g.fillText("WORLD 1042   +   TICKS 9,400 – 10,000", WIDTH - 40, 50);
+  g.fillText("World 1042  ·  ticks 9,400 – 10,000", WIDTH - 40, 50);
   g.textAlign = "left";
   g.strokeStyle = "#2a2a27";
   g.beginPath();
@@ -151,10 +151,10 @@ for (let f = 0; f < arms[0].frames.length; f++) {
     const mean = grazers.reduce((s, c) => s + c[4], 0) / (grazers.length || 1);
     g.font = mono;
     g.fillStyle = k ? "#efe6d8" : "#ff5827";
-    g.fillText(k ? "●  CONTROL  /  NO LEVIATHANS" : "●  FIVE LEVIATHANS", ox, oy + PH + 40);
+    g.fillText(k ? "No leviathans" : "Five leviathans", ox, oy + PH + 40);
     g.fillStyle = "#8a877f";
     g.fillText(
-      `FLOCK GENE  ${mean.toFixed(3)}     CELLS  ${fr.cells.length}`,
+      `Flock gene ${mean.toFixed(3)}   ·   ${fr.cells.length} cells`,
       ox,
       oy + PH + 70,
     );
@@ -164,7 +164,7 @@ for (let f = 0; f < arms[0].frames.length; f++) {
   g.font = mono;
   g.fillStyle = "#8a877f";
   g.textAlign = "right";
-  g.fillText("T  " + arms[0].frames[f].tick.toLocaleString("en"), WIDTH - 40, HEIGHT - 32);
+  g.fillText("Tick " + arms[0].frames[f].tick.toLocaleString("en"), WIDTH - 40, HEIGHT - 32);
   g.textAlign = "left";
   g.fillText("Brighter cells carry more of the flock gene. Orange rings mark deaths.", 40, HEIGHT - 32);
   writeFileSync(`${out}/${String(f).padStart(4, "0")}.jpg`, cv.toBuffer("image/jpeg", 90));

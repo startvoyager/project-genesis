@@ -35,7 +35,7 @@ def normals(t):
     return n/np.linalg.norm(n,axis=1)[:,None]
 
 fig = plt.figure(figsize=(14,6),facecolor=ink)
-def label(x,y,s,size,color='white',font='DejaVu Sans Mono'):
+def label(x,y,s,size,color='white',font='Inter'):
     fig.text(x,y,s,fontsize=size,color=color,fontfamily=font)
 label(.045,.89,'GENESIS    /    DIGITAL MORPHOLOGY                                      WORLD   735',15,mint)
 for k,i in enumerate([153,176]):
@@ -55,9 +55,9 @@ for k,i in enumerate([153,176]):
     rgb += np.outer(np.maximum(0,n@[-.26,.43,.864])**21,[1,.93,.8])
     rgb = rgb.clip(0,1)
     ax.add_collection(PolyCollection(t[:,:,:2],facecolors=rgb,edgecolors=rgb,linewidths=.5))
-    label(.05+.5*k,.17,['Parent   /   153','Offspring   /   176'][k],22,'white','DejaVu Serif')
+    label(.05+.5*k,.17,['Parent   /   153','Offspring   /   176'][k],22,'white','Inter Display')
     label(.05+.5*k,.085,'DIET   %.4f     '%cells[i]['dna']['diet']+['GRAZER','HUNTER'][k],14,[mint,hot][k])
-fig.savefig('plates/inheritance.png',dpi=120)
+plt.close(fig)  # the pair portrait is now plates/mutation.png (ada/portraits.py)
 fig,ax = plt.subplots(figsize=(14,4),facecolor=ink)
 ax.set_facecolor(ink)
 for j,r in enumerate(runs):

@@ -47,8 +47,8 @@ function portrait(w, age, row) {
   const s = 0.8,
     pw = W * s,
     ph = H * s;
-  let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="${ph + 150}" viewBox="0 0 1200 ${ph + 150}" font-family="monospace"><rect width="100%" height="100%" fill="#0b0d0c"/>`;
-  svg += `<text x="40" y="44" fill="#efe6d8" font-size="16">GENESIS / ETERNAL POOL</text><text x="1160" y="44" fill="#efe6d8" font-size="16" text-anchor="end">AGE ${age.age} · TICK ${w.tick.toLocaleString("en")}</text>`;
+  let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="${ph + 150}" viewBox="0 0 1200 ${ph + 150}" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><rect width="100%" height="100%" fill="#0b0d0c"/>`;
+  svg += `<text x="40" y="44" fill="#efe6d8" font-size="16">The eternal pool</text><text x="1160" y="44" fill="#efe6d8" font-size="16" text-anchor="end">Age ${age.age} · tick ${w.tick.toLocaleString("en")}</text>`;
   svg += `<rect x="40" y="70" width="${pw}" height="${ph}" fill="#0f1a19" stroke="#2a2a27"/>`;
   for (const f of w.food) svg += `<rect x="${(40 + f.x * s - 1).toFixed(1)}" y="${(70 + f.y * s - 1).toFixed(1)}" width="2" height="2" fill="#efe6d8" opacity=".25"/>`;
   for (const c of w.cells) {
@@ -61,14 +61,14 @@ function portrait(w, age, row) {
   for (const L of w.leviathans)
     svg += `<circle cx="${(40 + L.x * s).toFixed(1)}" cy="${(70 + L.y * s).toFixed(1)}" r="10" fill="none" stroke="#ff5827" stroke-width="2" stroke-dasharray="3 2"/>`;
   const lines = [
-    ["ALIVE", row.alive],
-    ["FAMILIES", row.families],
-    ["HUNTERS", row.hunters],
-    ["DEEPEST GENERATION", row.generation],
-    ["BIRTHS THIS AGE", row.births.toLocaleString("en")],
-    ["EATEN BY HUNTERS", row.kills.toLocaleString("en")],
-    ["TAKEN BY LEVIATHANS", row.bites.toLocaleString("en")],
-    ["ESCAPES IN A SCHOOL", row.escapes.toLocaleString("en")],
+    ["Alive", row.alive],
+    ["Families", row.families],
+    ["Hunters", row.hunters],
+    ["Deepest generation", row.generation],
+    ["Births this age", row.births.toLocaleString("en")],
+    ["Eaten by hunters", row.kills.toLocaleString("en")],
+    ["Taken by leviathans", row.bites.toLocaleString("en")],
+    ["Escapes in a school", row.escapes.toLocaleString("en")],
   ];
   lines.forEach(([k, v], i) => {
     const y = 96 + i * 38;
@@ -77,7 +77,7 @@ function portrait(w, age, row) {
   const genes = Object.entries(row.mean);
   genes.forEach(([k, v], i) => {
     const y = 420 + i * 22;
-    svg += `<text x="${pw + 80}" y="${y}" fill="#8a877f" font-size="12">${k.toUpperCase()}</text><rect x="${pw + 170}" y="${y - 9}" width="${(1160 - pw - 170) * (v ?? 0)}" height="8" fill="${k === "diet" ? "#ff5827" : "#9beedd"}"/>`;
+    svg += `<text x="${pw + 80}" y="${y}" fill="#8a877f" font-size="12">${k[0].toUpperCase() + k.slice(1)}</text><rect x="${pw + 170}" y="${y - 9}" width="${(1160 - pw - 170) * (v ?? 0)}" height="8" fill="${k === "diet" ? "#ff5827" : "#9beedd"}"/>`;
   });
   svg += `<text x="40" y="${ph + 120}" fill="#8a877f" font-size="13">Updated ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC by a scheduled run. Clock: ${RATE} ticks per second since ${new Date(age.start).toISOString().slice(0, 10)}.</text>`;
   return svg + "</svg>\n";
