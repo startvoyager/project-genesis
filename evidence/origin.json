@@ -1,0 +1,451 @@
+[
+  {
+    "seed": 734,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 399,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 50,
+    "depth": 16
+  },
+  {
+    "seed": 734,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 379,
+    "crossings": 2,
+    "first": null,
+    "kills": 0,
+    "peak": 1,
+    "hunters": 0,
+    "alive": 46,
+    "depth": 17
+  },
+  {
+    "seed": 735,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 391,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 52,
+    "depth": 13
+  },
+  {
+    "seed": 735,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 421,
+    "crossings": 7,
+    "first": {
+      "tick": 2481,
+      "id": 176
+    },
+    "kills": 76,
+    "peak": 8,
+    "hunters": 6,
+    "alive": 33,
+    "depth": 16
+  },
+  {
+    "seed": 736,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 394,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 51,
+    "depth": 17
+  },
+  {
+    "seed": 736,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 405,
+    "crossings": 5,
+    "first": {
+      "tick": 6561,
+      "id": 331
+    },
+    "kills": 50,
+    "peak": 10,
+    "hunters": 2,
+    "alive": 42,
+    "depth": 16
+  },
+  {
+    "seed": 737,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 374,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 45,
+    "depth": 13
+  },
+  {
+    "seed": 737,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 385,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 49,
+    "depth": 15
+  },
+  {
+    "seed": 738,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 393,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 45,
+    "depth": 16
+  },
+  {
+    "seed": 738,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 444,
+    "crossings": 3,
+    "first": {
+      "tick": 2477,
+      "id": 178
+    },
+    "kills": 131,
+    "peak": 9,
+    "hunters": 9,
+    "alive": 41,
+    "depth": 17
+  },
+  {
+    "seed": 739,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 387,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 50,
+    "depth": 17
+  },
+  {
+    "seed": 739,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 398,
+    "crossings": 5,
+    "first": {
+      "tick": 2536,
+      "id": 179
+    },
+    "kills": 62,
+    "peak": 10,
+    "hunters": 0,
+    "alive": 43,
+    "depth": 14
+  },
+  {
+    "seed": 740,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 384,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 48,
+    "depth": 13
+  },
+  {
+    "seed": 740,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 387,
+    "crossings": 4,
+    "first": null,
+    "kills": 0,
+    "peak": 3,
+    "hunters": 0,
+    "alive": 41,
+    "depth": 15
+  },
+  {
+    "seed": 741,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 382,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 44,
+    "depth": 12
+  },
+  {
+    "seed": 741,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 400,
+    "crossings": 2,
+    "first": {
+      "tick": 235,
+      "id": 112
+    },
+    "kills": 82,
+    "peak": 24,
+    "hunters": 0,
+    "alive": 44,
+    "depth": 14
+  },
+  {
+    "seed": 742,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 378,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 52,
+    "depth": 13
+  },
+  {
+    "seed": 742,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 382,
+    "crossings": 2,
+    "first": {
+      "tick": 754,
+      "id": 132
+    },
+    "kills": 15,
+    "peak": 5,
+    "hunters": 0,
+    "alive": 48,
+    "depth": 16
+  },
+  {
+    "seed": 743,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 374,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 50,
+    "depth": 13
+  },
+  {
+    "seed": 743,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 437,
+    "crossings": 11,
+    "first": {
+      "tick": 1076,
+      "id": 132
+    },
+    "kills": 139,
+    "peak": 15,
+    "hunters": 0,
+    "alive": 41,
+    "depth": 20
+  },
+  {
+    "seed": 744,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 376,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 50,
+    "depth": 18
+  },
+  {
+    "seed": 744,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 389,
+    "crossings": 1,
+    "first": {
+      "tick": 3511,
+      "id": 158
+    },
+    "kills": 1,
+    "peak": 1,
+    "hunters": 0,
+    "alive": 54,
+    "depth": 15
+  },
+  {
+    "seed": 745,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 393,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 50,
+    "depth": 13
+  },
+  {
+    "seed": 745,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 427,
+    "crossings": 8,
+    "first": {
+      "tick": 381,
+      "id": 108
+    },
+    "kills": 113,
+    "peak": 17,
+    "hunters": 1,
+    "alive": 43,
+    "depth": 20
+  },
+  {
+    "seed": 746,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 375,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 44,
+    "depth": 16
+  },
+  {
+    "seed": 746,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 397,
+    "crossings": 5,
+    "first": {
+      "tick": 145,
+      "id": 97
+    },
+    "kills": 42,
+    "peak": 7,
+    "hunters": 0,
+    "alive": 51,
+    "depth": 14
+  },
+  {
+    "seed": 747,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 388,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 48,
+    "depth": 16
+  },
+  {
+    "seed": 747,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 383,
+    "crossings": 5,
+    "first": {
+      "tick": 179,
+      "id": 81
+    },
+    "kills": 40,
+    "peak": 6,
+    "hunters": 0,
+    "alive": 38,
+    "depth": 17
+  },
+  {
+    "seed": 748,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 392,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 53,
+    "depth": 14
+  },
+  {
+    "seed": 748,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 388,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 48,
+    "depth": 16
+  },
+  {
+    "seed": 749,
+    "mutation": 0,
+    "tick": 10000,
+    "births": 379,
+    "crossings": 0,
+    "first": null,
+    "kills": 0,
+    "peak": 0,
+    "hunters": 0,
+    "alive": 50,
+    "depth": 17
+  },
+  {
+    "seed": 749,
+    "mutation": 16,
+    "tick": 10000,
+    "births": 387,
+    "crossings": 1,
+    "first": null,
+    "kills": 0,
+    "peak": 1,
+    "hunters": 0,
+    "alive": 50,
+    "depth": 14
+  }
+]
