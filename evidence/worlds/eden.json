@@ -1,0 +1,14 @@
+{
+ "world": "eden",
+ "seed": 2002,
+ "samples": 148225,
+ "lowest": -1.32,
+ "highest": 36.596,
+ "openWater": 0.1339,
+ "landmarks": [],
+ "sha256": {
+  "height": "392b657122fdd2e8a09074e434911d09faba64b248c03d73cbe15d01ec5909dd",
+  "water": "4da7c38595ea3e89001f4705356b0c8aa258d1222b42952c2dca8f270f3cdc23",
+  "fertile": "98b96913ac2fc91b413f33b53faf08d1da6db74cc5cc7e4841cad49f525decae"
+ }
+}

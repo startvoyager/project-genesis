@@ -1,0 +1,9 @@
+{
+  "id": "abyss", "index": 1, "name": "ABYSS", "seed": 1001,
+  "summary": "A deep rift where chemistry replaces sunlight.",
+  "habitat": "swim", "size": 120, "resolution": 385, "ceiling": 34,
+  "physics": { "gravity": 1.0, "drag": 1.0, "cooling": 0.35, "darkness": 0.7 },
+  "terrain": { "kind": "rift", "relief": 15, "scale": 2.6, "riftWidth": 0.17, "erosion": 0, "vents": 9 },
+  "resources": { "rate": 3.6, "cap": 520, "energy": 14, "ventShare": 0.55, "ventSpread": 7 },
+  "ecology": { "founders": 120, "limit": 220 }
+}

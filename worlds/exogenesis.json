@@ -1,0 +1,9 @@
+{
+  "id": "exogenesis", "index": 3, "name": "EXOGENESIS", "seed": 3003,
+  "summary": "Weak gravity, dense air, and food that floats.",
+  "habitat": "glide", "size": 120, "resolution": 385, "ceiling": 30,
+  "physics": { "gravity": 0.38, "drag": 0.7, "cooling": 0, "darkness": 0.15 },
+  "terrain": { "kind": "mesa", "relief": 20, "scale": 2.1, "steps": 6, "craters": 7, "erosion": 12000, "arches": 6 },
+  "resources": { "rate": 3, "cap": 480, "energy": 14, "sporeHeight": 13, "sporeSpread": 6 },
+  "ecology": { "founders": 120, "limit": 220 }
+}
