@@ -98,6 +98,6 @@ if __name__ == '__main__':
             (bpy.ops.wm.stl_export(filepath=f'{ROOT}/assets/models/{i}.stl', export_selected_objects=True, global_scale=k) if hasattr(bpy.ops.wm, 'stl_export') else bpy.ops.export_mesh.stl(filepath=f'{ROOT}/assets/models/{i}.stl', use_selection=True, global_scale=k)); print('exported', i, len(b.data.polygons))
     if do == 'blend':
         s = fresh(); AIR.clear(); m = skin(wet=0.5, glow=2.5, fog=False, deep=0.8)
-        for k, i in enumerate(IDS): o = organism(i, where=i, mat=m); d = decimate(o, 30000); animate(o); o['root'].location = ((k % 5) * 8 - 16, (k // 5) * -8, 0)
+        for k, i in enumerate(IDS): o = organism(i, where=i, mat=m); animate(o); o['root'].location = ((k % 5) * 8 - 16, (k // 5) * -8, 0)
         s.frame_end = 48; light('SUN', (0, 0, 10), 3, (1, 0.93, 0.85), 0.1, (4, 8, 0)); s.world.use_nodes = True; camera((0, -34, 17), (0, -3, 0), 38)
         bpy.ops.wm.save_as_mainfile(filepath=f'{ROOT}/assets/models/organisms.blend', compress=True)

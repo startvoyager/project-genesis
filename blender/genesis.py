@@ -1,7 +1,7 @@
 """Shared Blender layer: loads what blender/export.mjs wrote and builds meshes,
 rigs, materials, scatter systems and cameras. Works in Blender 4.0 and later and
 with the bpy module."""
-import bpy, json, math, os, random
+import bpy, json, math, os, random, sys
 import numpy as np
 from mathutils import Vector, Euler, Matrix
 
@@ -139,6 +139,7 @@ def bump(n, height, strength=0.4, distance=0.05, normal=None):
     return n('ShaderNodeBump', in_Strength=strength, in_Distance=distance, in_Height=height, in_Normal=normal)
 
 # ---------------------------------------------------------------- organisms
+LIGHT = '--blend' in sys.argv or 'blend' in sys.argv     # shared files carry 24,000 faces a body
 def skin(name='Skin', wet=0.5, sss=0.0, glow=3.0, fog=True, deep=1.0):
     m, n = material(name)
     att = n('ShaderNodeAttribute', attribute_name='pigment'); node = n.last
@@ -199,6 +200,9 @@ def organism(id, where='Organisms', rig=True, mat=None, name=None):
     else:
         for q in parts[1:]: q.parent = o
     low = float(pos[:, 2].min())
+    if LIGHT:
+        bpy.context.view_layer.objects.active = o; d = o.modifiers.new('Decimate', 'DECIMATE'); d.ratio = min(1, 24000 / len(o.data.polygons))
+        bpy.ops.object.modifier_move_to_index(modifier='Decimate', index=0); bpy.ops.object.modifier_apply(modifier='Decimate')
     return dict(id=id, mesh=o, parts=parts, rig=arm, root=arm or o, low=low, size=np.ptp(pos, axis=0), genome=info['genome'])
 
 def animate(org, frames=48, start=1, keys=9, gain=1.0):

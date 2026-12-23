@@ -98,3 +98,13 @@ test("the sign test matches known values", () => {
 test("the observatory runs the same modules as the experiments", () => {
   for (const m of MODULES) assert.equal(readFileSync(new URL(`../public/observatory/lib/${m}`, import.meta.url), "utf8"), readFileSync(new URL(`../${m}`, import.meta.url), "utf8"), m);
 });
+test("a model-written world is validated as data before it runs", async () => {
+  const { packet, parse, trial, ask } = await import("../ada/world.mjs");
+  const p = packet(); assert.equal(p.examples.length, 3); assert.ok(p.outcomes.E.summary);
+  const world = small("exogenesis"); world.id = "candidate";
+  const got = parse("Here it is: " + JSON.stringify({ world, prediction: "Bodies get lighter." })); assert.equal(got.world.id, "candidate");
+  assert.equal(trial(got.world, 60, [1]).length, 1);
+  assert.throws(() => parse(JSON.stringify({ world: { ...world, physics: { ...world.physics, gravity: 99 } } })), RangeError);
+  assert.throws(() => parse("no answer"), /no JSON/);
+  await assert.rejects(() => ask({}), /ADA_URL/);
+});
