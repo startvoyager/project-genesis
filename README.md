@@ -4,7 +4,7 @@
 
 <p align="center"><b>One creator. Entire universes. Life evolves.</b></p>
 
-<p align="center"><a href="plates/trailer.mp4"><b>▶ Watch the trailer</b></a></p>
+<p align="center"><a href="plates/trailer.mp4"><b>▶ Watch the trailer</b></a> &nbsp;·&nbsp; <a href="media/cinematic/worlds.mp4"><b>▶ Watch the worlds film</b></a></p>
 
 <p align="center">
   <a href="https://github.com/startvoyager/project-genesis/actions/workflows/test.yml"><img src="https://github.com/startvoyager/project-genesis/actions/workflows/test.yml/badge.svg" alt="Engine verification"></a>

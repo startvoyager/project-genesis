@@ -14,6 +14,7 @@ const LOOK = {
   eden: { fog: 0xe2d6bb, far: 230, near: 26, sky: 0xaec9de, ground: 0x4b4a30, sun: 0xffdca8, power: 4.2, ambient: 1.9, from: [-60, 10, 44], low: 0x5d6a2c, high: 0x8b847a, flat: 0x7a7a35, eye: [-8, -50, 17], aim: [3, -14, 5], body: 0.85 },
   exogenesis: { fog: 0xb0715c, far: 170, near: 18, sky: 0x9a8aa8, ground: 0x4a2a22, sun: 0xffb98c, power: 4.0, ambient: 2.0, from: [50, -20, 40], low: 0x8a4a34, high: 0xb87a55, flat: 0xb98362, eye: [-26, -48, 22], aim: [0, 0, 9], body: 1.5 },
 };
+if (!document.createElement("canvas").getContext("webgl2")) { document.body.innerHTML = '<section id="title"><h1>The observatory needs WebGL.</h1><p>This browser has 3D graphics turned off. Try another browser or device, or <a href="https://github.com/startvoyager/project-genesis/blob/main/media/cinematic/worlds.mp4"><u>watch the film</u></a>.</p></section>'; throw new Error("WebGL 2 is not available"); }
 const renderer = new THREE.WebGLRenderer({ canvas: $("#view"), antialias: true });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 600); camera.up.set(0, 0, 1);
