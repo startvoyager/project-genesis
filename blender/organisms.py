@@ -17,9 +17,9 @@ def studio(id, mat=None, size=6.0, base=(0.012, 0.0125, 0.014)):
     AIR.clear(); key, rim = KEY[HOME[id]]; o = organism(id, mat=mat() if mat else skin(wet=0.25 if HOME[id] == 'eden' else 0.65, sss=0.06, glow=2.5, fog=False, deep=0.8)); animate(o); s.frame_set(8)
     eye = bpy.data.materials.get('Eye')
     k = max(o['size'][0], 1.6 * o['size'][2]) / 5; o['k'] = k
-    light('AREA', (3.5 * k, -5 * k, 5 * k), 620 * k * k, key, 2.6 * k, (0, 0, 0)); light('AREA', (-5 * k, 4.5 * k, 3.2 * k), 900 * k * k, rim, 1.6 * k, (0, 0, 0)); light('AREA', (5 * k, 4 * k, -0.6 * k), 260 * k * k, (1, 0.45, 0.2), 1.4 * k, (0, 0, 0)); light('AREA', (-3 * k, -6 * k, -1 * k), 60 * k * k, (0.7, 0.8, 1), 5 * k, (0, 0, 0))
+    light('AREA', (3.5 * k, -5 * k, 5 * k), 620 * k * k, key, 2.6 * k, (0, 0, 0)); light('AREA', (-5 * k, 4.5 * k, 3.2 * k), 900 * k * k, rim, 1.6 * k, (0, 0, 0)); light('AREA', (5 * k, 4 * k, -0.6 * k), 260 * k * k, (1, 0.45, 0.2), 1.4 * k, (0, 0, 0)); light('AREA', (-3 * k, -6 * k, (3 if HOME[id] == 'eden' else -1) * k), 60 * k * k, (0.7, 0.8, 1), 5 * k, (0, 0, 0))
     if HOME[id] == 'eden':
-        m, n = material('Plinth'); t = n.noise(14, 6, 0.6); finish(n, n('ShaderNodeBsdfPrincipled', in_Base_Color=(*base, 1), in_Roughness=n('ShaderNodeMapRange', t, 0.3, 0.7, 0.22, 0.42)), fog=False); f = mesh_object('Floor', [(-90, -90, 0), (90, -90, 0), (90, 90, 0), (-90, 90, 0)], [[0, 1, 2, 3]], 'Set'); f.location.z = o['low'] + 0.02; f.data.materials.append(m)
+        m, n = material('Plinth'); t = n.noise(14, 6, 0.6); finish(n, n('ShaderNodeBsdfPrincipled', in_Base_Color=(*base, 1), in_Roughness=n('ShaderNodeMapRange', t, 0.3, 0.7, 0.22, 0.42)), fog=False); f = mesh_object('Floor', [(-2000, -2000, 0), (2000, -2000, 0), (2000, 2000, 0), (-2000, 2000, 0)], [[0, 1, 2, 3]], 'Set'); f.location.z = o['low'] + 0.02; f.data.materials.append(m)
     return s, o
 
 def frame(o, yaw=-0.9, height=0.22, zoom=0.86, lens=70):
@@ -65,6 +65,11 @@ if __name__ == '__main__':
         for i in [id] if id else IDS:
             if '--rig' not in argv: s, o = studio(i, lambda: wire_material((0.95, 0.9, 0.82), (0.02, 0.021, 0.024))); decimate(o, 9000); frame(o); render(f'{out}/wire-{i}.png', W, round(W * 0.6), S // 2)
             s, o = studio(i, glass); skeleton(o); c = frame(o, -math.pi / 2, 0.0, 1.06); render(f'{out}/rig-{i}.png', W, round(W * 0.6), S // 2)
+    if do == 'reveal':     # one camera, skin and then skeleton, for a dissolve
+        for tag in ('skin', 'bones'):
+            s, o = studio(id, glass if tag == 'bones' else None)
+            if tag == 'bones': skeleton(o)
+            frame(o, -math.pi / 2, 0.02, 1.15); render(f'{out}/{id}-{tag}.png', W, round(W / 2.353 / 2) * 2, S)
     if do == 'turn':
         s, o = studio(id); s.render.use_persistent_data = True; n = opt('--frames', 72); d = f'{BUILD}/turn-{id}'; os.makedirs(d, exist_ok=True); c = frame(o)
         for k in range(n):
