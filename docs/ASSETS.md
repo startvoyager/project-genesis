@@ -6,7 +6,7 @@ Where every new picture and film comes from.
 
 | Kind | Meaning | Files |
 |---|---|---|
-| **Computed render** | Blender Cycles renders of geometry from the world engine and genomes. A light grade changes tone only ([finish.py](../blender/finish.py)). | [`media/renders`](../media/renders) |
+| **Computed render** | Blender Cycles renders of geometry from the world engine and genomes. A light grade changes tone only ([finish.py](../blender/finish.py)). | [`media/renders`](../media/renders); `eden-flight`, `abyss-flight`, `exogenesis-flight`, `lineage`, `reveal` and `turntable` in [`media/cinematic`](../media/cinematic). The flights were rendered at 8 to 12 frames a second and interpolated to 30. |
 | **Live capture** | Frames of the observatory page while the simulation runs | `world-formation`, `hunt`, `observatory`, `eden-live`, `abyss-live`, `exogenesis-live` in [`media/cinematic`](../media/cinematic) |
 | **Interface capture** | Screenshots of Blender 4.0.2 with a project scene open ([desk.py](../blender/desk.py)) | [`media/production`](../media/production) |
 | **Generated motion** | A video model (MAGI-2 through Higgsfield) animated one of our renders. The first frame is ours; the movement is artistic and is not simulation output. | `eden-motion`, `abyss-motion`, `exogenesis-motion` in [`media/cinematic`](../media/cinematic) |

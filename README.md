@@ -82,6 +82,8 @@ A world here is one file and one seed. The engine raises the land, lets rain cut
 
 Each picture is a Blender render of the computed world. The land, vents, arches, plants and animals all come from code. [World engine](docs/WORLD_ENGINE.md) · [World files](worlds) · [Scene files](assets/worlds)
 
+Move through them in Blender: [Eden](media/cinematic/eden-flight.mp4) · [Abyss](media/cinematic/abyss-flight.mp4) · [Exogenesis](media/cinematic/exogenesis-flight.mp4)
+
 <br>
 
 <a name="ten-bodies"></a>
