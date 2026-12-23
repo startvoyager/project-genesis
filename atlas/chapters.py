@@ -33,7 +33,7 @@ for n, (slug, title, sub) in enumerate(chapters, 1):
 
 # ---- counters ----
 stats = [('29', ' of 32', 'worlds where fear evolved', 'with no rule for it'), ('92', ' from 55', 'life index after the first', 'search over 23 laws'),
-         ('1463', '', 'generations in the eternal', 'pool’s first 16 hours'), ('38', '', 'tests replay the archive', 'on every push')]
+         ('4092', '', 'generations before the eternal', 'pool’s first extinction'), ('55', '', 'tests replay the archive', 'on every push')]
 W, H, DH, DW = 1600, 300, 110, 62
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>', f'<rect width="{W}" height="{H}" rx="26" fill="#08090a"/>',
      f'<defs><clipPath id="win"><rect x="0" y="0" width="{W}" height="{DH}"/></clipPath></defs>']

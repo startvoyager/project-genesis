@@ -195,7 +195,7 @@ function card() {
   ${Object.keys(BODY).map((g) => bar(g, false, "")).join("")}${Object.keys(BEHAVIOUR).map((g) => bar(g, true, "drive")).join("")}`;
   $("#follow").onclick = () => { S.follow = !S.follow; card(); }; $("#close").onclick = () => { S.selected = null; S.follow = false; card(); };
 }
-function select(id) { const c = W.frames.at(-1 - S.back)?.cells.find((x) => x[0] === id)?.[7]; if (!c) return; S.selected = c; S.follow = true; dress(c, 120, card); card(); const o = W.bodies.get(id); if (o) { const d = camera.position.clone().sub(controls.target).normalize().multiplyScalar(9); controls.target.copy(o.position); camera.position.copy(o.position).add(d); } }
+function select(id) { const c = W.frames.at(-1 - S.back)?.cells.find((x) => x[0] === id)?.[7]; if (!c) return; S.selected = c; S.follow = true; dress(c, 120, card); card(); const o = W.bodies.get(id); if (o) { const d = camera.position.clone().sub(controls.target).normalize().multiplyScalar(13); controls.target.copy(o.position); camera.position.copy(o.position).add(d); } }
 let down = null; const ray = new THREE.Raycaster();
 renderer.domElement.addEventListener("pointerdown", (e) => (down = [e.clientX, e.clientY]));
 renderer.domElement.addEventListener("pointerup", (e) => { if (!W || !down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 5) return; ray.setFromCamera(new THREE.Vector2((e.clientX / innerWidth) * 2 - 1, 1 - (e.clientY / innerHeight) * 2), camera); const v = new THREE.Vector3(); let best = null, d = Infinity; for (const o of W.bodies.values()) if (o.visible) { v.copy(o.position); const q = ray.ray.distanceToPoint(v), far = v.distanceTo(camera.position); if (q < Math.max(1.4, far * 0.025) && far < d) { best = o; d = far; } } if (best) select(best.userData.id); });
@@ -215,6 +215,8 @@ function frame(dt) {
   if (S.playing) { debt += dt * 14 * S.speed; for (let k = 0; debt >= 1 && k < 24; k++, debt--) advance(); debt = Math.min(debt, 2); clock.value += dt; }
   place(0, dt); if (S.selected && Math.floor(before / 500) !== Math.floor((before + dt * 1000) / 500)) card();
   const o = S.selected && W.bodies.get(S.selected.id); if (o && S.follow) { const d = o.position.clone().sub(controls.target).multiplyScalar(Math.min(1, dt * 5)); controls.target.add(d); camera.position.add(d); }
+  // A passer-by right in front of the lens steps aside.
+  for (const [id, b] of W.bodies) if (b.visible && id !== S.selected?.id && b.position.distanceTo(camera.position) < 3.4) b.visible = false;
   controls.update(); const floor = sample(W.world.height, W.world.n, W.world.size, camera.position.x, camera.position.y); if (camera.position.z < floor + 0.8) camera.position.z = floor + 0.8;
   W.dome.position.copy(camera.position); W.sun.target.position.copy(controls.target); W.sun.position.copy(controls.target).add(X.set(...W.look.from)); renderer.render(W.scene, camera);
 }
