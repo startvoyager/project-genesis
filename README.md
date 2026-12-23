@@ -10,6 +10,15 @@
   <a href="https://github.com/startvoyager/project-genesis/actions/workflows/test.yml"><img src="https://github.com/startvoyager/project-genesis/actions/workflows/test.yml/badge.svg" alt="Engine verification"></a>
   <a href="https://github.com/startvoyager/project-genesis/actions/workflows/eternal.yml"><img src="https://github.com/startvoyager/project-genesis/actions/workflows/eternal.yml/badge.svg" alt="Eternal pool"></a>
   <a href="https://startvoyager.github.io/project-genesis/minds.html"><img src="https://img.shields.io/badge/live-watch%20minds%20evolve-ff5827" alt="Live evolution viewer"></a>
+  <a href="https://startvoyager.github.io/project-genesis/observatory.html"><img src="https://img.shields.io/badge/live-enter%20the%20observatory-ff5827" alt="Live 3D observatory"></a>
+</p>
+
+<p align="center">
+  <a href="#three-worlds">Three worlds</a> &nbsp;·&nbsp;
+  <a href="#ten-bodies">Ten bodies</a> &nbsp;·&nbsp;
+  <a href="#five-questions">Five questions</a> &nbsp;·&nbsp;
+  <a href="#the-observatory">Observatory</a> &nbsp;·&nbsp;
+  <a href="#built-in-blender">Blender</a>
 </p>
 
 <p align="center">
@@ -34,7 +43,7 @@ GPT-Ada occupies the creator layer: the creation protocol asks it to define the 
 
 The repository includes executable evolution engines, a GPT-Ada creation and forecasting interface, archived simulation studies, 3D genome-derived organisms, interactive visualizations and a persistent universe.
 
-<p align="center"><img src="plates/stats.svg" alt="29 of 32 worlds evolved fear. Life index 92, from 55. 1,463 generations. 38 engine checks." width="100%"></p>
+<p align="center"><img src="plates/stats.svg" alt="29 of 32 worlds evolved fear. Life index 92, from 55. 4,092 generations before the first extinction. 55 tests." width="100%"></p>
 
 <table>
 <tr>
@@ -48,6 +57,185 @@ The repository includes executable evolution engines, a GPT-Ada creation and for
 <td align="center"><b>485 lives as one sculpture</b></td>
 </tr>
 </table>
+
+<br>
+
+<a name="three-worlds"></a>
+
+## Three worlds
+
+<p align="center"><a href="media/cinematic/worlds.mp4"><img src="media/cinematic/world-formation.webp" alt="A bare valley rises, erodes, fills with water, turns green and fills with animals" width="100%"></a></p>
+
+A world here is one file and one seed. The engine raises the land, lets rain cut it, fills the rivers, decides where food can grow and then lets go. The picture above is that process, recorded live from Eden. [Watch the film](media/cinematic/worlds.mp4), 42 seconds with sound.
+
+<p align="center"><img src="media/renders/abyss-school.jpg" alt="Abyss: a hunter closes on a school of glowing swimmers above hydrothermal vents" width="100%"></p>
+
+**Abyss.** No sunlight. Minerals leak from nine vents and drift upward, and everything alive follows them. Dark water shortens sight, so an animal that carries its own light sees further and pays for it.
+
+<p align="center"><img src="media/renders/eden-herd.jpg" alt="Eden: grazers and an armored animal beside a river below eroded mountains" width="100%"></p>
+
+**Eden.** Rain carved these ridges before anything lived here. Plants grow only where water reaches, and climbing costs energy, so the river decides where the herds go.
+
+<p align="center"><img src="media/renders/exogenesis-wide.jpg" alt="Exogenesis: gliding animals pass through a stone arch under a ringed planet" width="100%"></p>
+
+**Exogenesis.** Gravity is 0.38 of Eden's. Food floats. A wide body can hang in the air almost for free, and a heavy one pays for every second it stays up.
+
+Each picture is a Blender render of the computed world. The land, vents, arches, plants and animals all come from code. [World engine](docs/WORLD_ENGINE.md) · [World files](worlds) · [Scene files](assets/worlds)
+
+<br>
+
+<a name="ten-bodies"></a>
+
+## Ten bodies
+
+<p align="center"><img src="media/renders/organisms.jpg" alt="Ten organisms rendered from their genomes" width="100%"></p>
+
+<p align="center"><a href="media/cinematic/reveal.mp4"><img src="media/cinematic/reveal.webp" alt="The skin of Ferox dissolves and shows the skeleton inside" width="100%"></a></p>
+
+Twenty-four genes go in. A closed mesh with a skeleton comes out. Nineteen genes set the body and five set how it steers. The same genes also set mass, speed, sight and appetite, so a stronger jaw is a heavier jaw.
+
+<table>
+<tr>
+<td width="50%"><img src="media/renders/wire-testudo.jpg" alt="Mesh topology of Castellan"></td>
+<td width="50%"><img src="media/renders/rig-testudo.jpg" alt="The skeleton inside Castellan, grown from the same genes"></td>
+</tr>
+<tr>
+<td align="center"><b>The surface</b></td>
+<td align="center"><b>The skeleton, from the same genes</b></td>
+</tr>
+</table>
+
+These ten were written by hand to show what the system can grow. Evolved bodies come next.
+
+Download any of them as a rigged, animated [GLB](assets/models) or a printable [STL](assets/models). [How a genome becomes a body](docs/MORPHOGENESIS.md)
+
+<details>
+<summary><b>All ten, one by one</b></summary>
+<br>
+
+<table>
+<tr>
+<td width="50%"><img src="media/renders/organism-protos.jpg" alt="Protos"></td>
+<td width="50%"><img src="media/renders/rig-protos.jpg" alt="Profile and skeleton of Protos"></td>
+</tr>
+<tr><td colspan="2"><b>Protos.</b> A single cell. Bristles waft particles into a soft hull. <a href="assets/models/protos.glb">GLB</a> · <a href="assets/models/protos.stl">STL</a> · <a href="media/renders/wire-protos.jpg">topology</a></td></tr>
+<tr>
+<td width="50%"><img src="media/renders/organism-catena.jpg" alt="Catena"></td>
+<td width="50%"><img src="media/renders/rig-catena.jpg" alt="Profile and skeleton of Catena"></td>
+</tr>
+<tr><td colspan="2"><b>Catena.</b> A chain of chambers, the simplest step from one cell to many. <a href="assets/models/catena.glb">GLB</a> · <a href="assets/models/catena.stl">STL</a> · <a href="media/renders/wire-catena.jpg">topology</a></td></tr>
+<tr>
+<td width="50%"><img src="media/renders/organism-velella.jpg" alt="Velella"></td>
+<td width="50%"><img src="media/renders/rig-velella.jpg" alt="Profile and skeleton of Velella"></td>
+</tr>
+<tr><td colspan="2"><b>Velella.</b> Three pairs of fins and a heavy tail. It cruises between plumes. <a href="assets/models/velella.glb">GLB</a> · <a href="assets/models/velella.stl">STL</a> · <a href="media/renders/wire-velella.jpg">topology</a></td></tr>
+<tr>
+<td width="50%"><img src="media/renders/organism-corona.jpg" alt="Corona"></td>
+<td width="50%"><img src="media/renders/rig-corona.jpg" alt="Profile and skeleton of Corona"></td>
+</tr>
+<tr><td colspan="2"><b>Corona.</b> Nine trailing arms and a crown of bristles that sieves the water. <a href="assets/models/corona.glb">GLB</a> · <a href="assets/models/corona.stl">STL</a> · <a href="media/renders/wire-corona.jpg">topology</a></td></tr>
+<tr>
+<td width="50%"><img src="media/renders/organism-charon.jpg" alt="Charon"></td>
+<td width="50%"><img src="media/renders/rig-charon.jpg" alt="Profile and skeleton of Charon"></td>
+</tr>
+<tr><td colspan="2"><b>Charon.</b> Long mandibles and two pairs of eyes. The ambush hunter of the rift. <a href="assets/models/charon.glb">GLB</a> · <a href="assets/models/charon.stl">STL</a> · <a href="media/renders/wire-charon.jpg">topology</a></td></tr>
+<tr>
+<td width="50%"><img src="media/renders/organism-bovid.jpg" alt="Tessera"></td>
+<td width="50%"><img src="media/renders/rig-bovid.jpg" alt="Profile and skeleton of Tessera"></td>
+</tr>
+<tr><td colspan="2"><b>Tessera.</b> Three pairs of legs under a deep gut. <a href="assets/models/bovid.glb">GLB</a> · <a href="assets/models/bovid.stl">STL</a> · <a href="media/renders/wire-bovid.jpg">topology</a></td></tr>
+<tr>
+<td width="50%"><img src="media/renders/organism-ferox.jpg" alt="Ferox"></td>
+<td width="50%"><img src="media/renders/rig-ferox.jpg" alt="Profile and skeleton of Ferox"></td>
+</tr>
+<tr><td colspan="2"><b>Ferox.</b> Long legs, narrow trunk, jaws first. <a href="assets/models/ferox.glb">GLB</a> · <a href="assets/models/ferox.stl">STL</a> · <a href="media/renders/wire-ferox.jpg">topology</a></td></tr>
+<tr>
+<td width="50%"><img src="media/renders/organism-testudo.jpg" alt="Castellan"></td>
+<td width="50%"><img src="media/renders/rig-testudo.jpg" alt="Profile and skeleton of Castellan"></td>
+</tr>
+<tr><td colspan="2"><b>Castellan.</b> Dorsal plates and paired spikes. Slow and hard to open. <a href="assets/models/testudo.glb">GLB</a> · <a href="assets/models/testudo.stl">STL</a> · <a href="media/renders/wire-testudo.jpg">topology</a></td></tr>
+<tr>
+<td width="50%"><img src="media/renders/organism-aeolid.jpg" alt="Aeolid"></td>
+<td width="50%"><img src="media/renders/rig-aeolid.jpg" alt="Profile and skeleton of Aeolid"></td>
+</tr>
+<tr><td colspan="2"><b>Aeolid.</b> Four pairs of flat limbs that act as sails. <a href="assets/models/aeolid.glb">GLB</a> · <a href="assets/models/aeolid.stl">STL</a> · <a href="media/renders/wire-aeolid.jpg">topology</a></td></tr>
+<tr>
+<td width="50%"><img src="media/renders/organism-oculus.jpg" alt="Oculus"></td>
+<td width="50%"><img src="media/renders/rig-oculus.jpg" alt="Profile and skeleton of Oculus"></td>
+</tr>
+<tr><td colspan="2"><b>Oculus.</b> Radial arms, six eyes at the crown. <a href="assets/models/oculus.glb">GLB</a> · <a href="assets/models/oculus.stl">STL</a> · <a href="media/renders/wire-oculus.jpg">topology</a></td></tr>
+</table>
+
+</details>
+
+<br>
+
+<a name="five-questions"></a>
+
+## Five questions
+
+Before the runs, the rules were frozen. Then each question got fresh seeds.
+
+<p align="center"><a href="media/cinematic/lineage.mp4"><img src="media/renders/lineage-strip.jpg" alt="Seven ancestors from one line of descent, founder on the left, 38 generations on the right" width="100%"></a></p>
+
+**How far can one family travel?** This is one line of descent, founder on the left. Thirty-eight generations later the legs are longer, the crown has opened and the pigment has faded. Every body was grown from its archived genome.
+
+<p align="center"><img src="plates/w3-together.png" alt="Evolved steering weights and the number caught in the same trial" width="100%"></p>
+
+**Do hunted animals learn to stay together?** No. They learn to run. Fear appeared in 12 of 15 hunted populations and saved lives in the trial. The pull toward neighbours stayed at zero.
+
+<p align="center"><img src="plates/w3-twins.png" alt="Distance between twin worlds over time, for one missing plant and for stronger gravity" width="100%"></p>
+
+**What changes history more, a law or an accident?** We gave one Eden 60% more gravity and took a single plant from another. The missing plant moved evolution further. Gravity still left a mark: its animals ended lighter in 12 of 15 seeds.
+
+| Question | Answer | Evidence |
+|---|---|---|
+| Does hunting appear where there was none? | In 3 of 16 worlds with mutation, in 0 of 16 without | [A](evidence/simulation3d/A.json) |
+| Do hunted animals flock? | They flee. They do not flock. | [B](evidence/simulation3d/B.json) |
+| How far does one lineage change? | Up to 38 generations recorded, body by body | [C](evidence/simulation3d/C.json) |
+| Do worlds shape bodies? | Exogenesis made thinner bodies in 11 of 12 seeds. No sign of local adaptation. | [D](evidence/simulation3d/D.json) |
+| Law or accident? | Accident, in 12 of 15 seeds | [E](evidence/simulation3d/E.json) |
+
+[Methods, figures and limits](docs/WORLD_EXPERIMENTS.md)
+
+<br>
+
+<a name="the-observatory"></a>
+
+## The observatory
+
+<p align="center"><a href="https://startvoyager.github.io/project-genesis/observatory.html"><img src="media/cinematic/observatory.webp" alt="The observatory: orbiting Exogenesis, selecting an animal and reading its genome" width="100%"></a></p>
+
+**[Open it in your browser.](https://startvoyager.github.io/project-genesis/observatory.html)** Each world continues from a population that has already evolved for 6,000 ticks. Fly through it, speed up time, rewind it. Select an animal to follow it and read its genes.
+
+It is not a recording. The page runs the same code as the experiments and grows every body on your machine from its genome.
+
+<p align="center"><img src="media/cinematic/hunt.webp" alt="A hunter catches its prey in Abyss, recorded from the live simulation" width="100%"></p>
+
+A kill in Abyss at tick 6,046. Nobody scripted it. Hunter 516 descends from founder 68, and its appetite is in its genes.
+
+<br>
+
+<a name="built-in-blender"></a>
+
+## Built in Blender
+
+<p align="center"><img src="media/production/final.webp" alt="The Eden scene in the Blender viewport with rendered shading" width="100%"></p>
+
+The scenes are ordinary Blender files, assembled by Python. Open one and everything is there: the terrain, the rigs, the plant systems and the lights.
+
+<table>
+<tr>
+<td width="50%"><img src="media/production/wire.webp" alt="Castellan in edit mode"></td>
+<td width="50%"><img src="media/production/rig.webp" alt="The Ferox rig in pose mode"></td>
+</tr>
+<tr>
+<td width="50%"><img src="media/production/nodes.webp" alt="The Geometry Nodes tree that scatters grass"></td>
+<td width="50%"><img src="media/production/environment.webp" alt="Eden in solid shading"></td>
+</tr>
+</table>
+
+Grass grows where the engine says the soil is moist, the slope is gentle and the river is not. [Scene code](blender) · [Eden](assets/worlds/eden.blend) · [Abyss](assets/worlds/abyss.blend) · [Exogenesis](assets/worlds/exogenesis.blend) · [What made each picture](docs/ASSETS.md)
 
 <br>
 
@@ -3136,6 +3324,8 @@ One universe never restarts. Its clock began at midnight UTC on 21 December 2026
 
 After 16 hours every living cell descended from one founder, number 51, through 1,463 generations. Speed had hit the ceiling of its gene. Leviathans are still faster. If the pool ever dies out, the chronicle records the extinction and a new age begins.
 
+**It has happened twice.** The first age ended at tick 2,670,392, after more than 4,000 generations and 149,498 births. The line of founder 51 was the last. The second age lasted 364,387 ticks. The third is running now.
+
 [Chronicle](eternal/chronicle.ndjson) · [Runner](atlas/eternal.mjs) · [Schedule](.github/workflows/eternal.yml)
 
 <br>
@@ -3167,6 +3357,10 @@ GPT-Ada also has a dedicated forecasting interface. Given the first 120 ticks of
 | GPT-Ada universe architect | **Implemented integration.** Law generation, hypothesis capture, validation and scoring; model-attributed results require the recorded runtime response. | [model.mjs](ada/model.mjs) |
 | GPT-Ada evolutionary forecaster | **Implemented integration.** Forecast packets, response validation and independent scoring; published benchmark scores are the comparison standard. | [baselines.json](evidence/baselines.json) |
 | Neural brains evolve to turn away from predators, with no rule for it | **Measured**, 32 paired worlds, settings not tuned | [minds.json](evidence/minds.json) |
+| Hunted animals in the 3D worlds evolve to flee, and do not evolve to flock | **Measured**, 16 paired seeds | [B.json](evidence/simulation3d/B.json) |
+| One missing plant changes evolution more than 60% stronger gravity | **Measured**, 16 paired seeds, 8,000 ticks | [E.json](evidence/simulation3d/E.json) |
+| Populations adapt to their own world | **Not found**, 12 seeds with transplants | [D.json](evidence/simulation3d/D.json) |
+| GPT-Ada designs a 3D world | **Implemented integration.** Packet, validation and trial runs; no connected run archived. | [world.mjs](ada/world.mjs) |
 | A free signal comes to mean something between cells | **Measured:** no emergent signalling in 32 paired worlds | [voices.json](evidence/voices.json) |
 
 
@@ -3178,6 +3372,13 @@ Every measured result is reproducible from the archived data and execution code.
 
 | Folder | What lives there |
 |---|---|
+| [`worlds/`](worlds) | World files, terrain, erosion, water and landmarks |
+| [`morphogenesis/`](morphogenesis) | Genome, body plan, meshing, skeleton and traits |
+| [`simulation3d/`](simulation3d) | The spatial ecosystem and its five experiments |
+| [`blender/`](blender) | Scene, rig, render and export scripts |
+| [`assets/`](assets) | Blender scenes, rigged GLB and printable STL files |
+| [`media/`](media) | Renders, interface captures, films |
+| [`skills/`](skills) | Working instructions for contributors and coding agents |
 | [`minds/`](minds) | Neural brains: the fear study, plates, and the engine in [`public/mind.mjs`](public/mind.mjs) |
 | [`ada/`](ada) | GPT-Ada creator runtime, laws, universe engine, life index, creation loop and portrait renderer |
 | [`atlas/`](atlas) | Experiments and renderers: origin of hunting, schools, tree of life, eternal pool, paired worlds, forecasting |
@@ -3185,7 +3386,7 @@ Every measured result is reproducible from the archived data and execution code.
 | [`evidence/`](evidence) | Every archived result, as JSON |
 | [`plates/`](plates) | Images, films and 3D models |
 | [`eternal/`](eternal) | The saved state, chronicle and daily card of the eternal pool |
-| [`docs/`](docs) | [Creation loop](docs/CREATION.md) · [Schools](docs/SWARM.md) · [Paired worlds](docs/METHODS.md) · [Forecasting](docs/ADA.md) · [Thesis](docs/THESIS.md) |
+| [`docs/`](docs) | [World engine](docs/WORLD_ENGINE.md) · [Morphogenesis](docs/MORPHOGENESIS.md) · [Spatial experiments](docs/WORLD_EXPERIMENTS.md) · [Asset record](docs/ASSETS.md) · [Creation loop](docs/CREATION.md) · [Schools](docs/SWARM.md) · [Paired worlds](docs/METHODS.md) · [Forecasting](docs/ADA.md) · [Thesis](docs/THESIS.md) |
 
 <details>
 <summary><b>Rebuild everything</b></summary>
@@ -3195,6 +3396,11 @@ Node.js 22 or newer runs every experiment with no dependencies. Renderers need P
 
 ~~~bash
 node --test                      # engine verification
+
+node blender/export.mjs          # rebuild the three worlds and ten bodies
+node simulation3d/experiments.mjs  # five spatial experiments, about half an hour
+node simulation3d/record.mjs     # observatory data
+python3 blender/worlds.py eden herd  # one Blender still (needs bpy or Blender)
 
 node minds/study.mjs             # fear study, 64 runs, about 4 minutes
 node minds/voices.mjs            # signalling study, 64 runs, about 8 minutes
