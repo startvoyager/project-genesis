@@ -14,3 +14,7 @@ if __name__ == '__main__':
     for f in sorted(glob.glob('build/*.png')):
         n = os.path.basename(f)[:-4]; k = n.split('-')[0]
         if k in GRADE: cv2.imwrite(f'media/renders/{n}.jpg', grade(cv2.imread(f), k), [cv2.IMWRITE_JPEG_QUALITY, 90])
+    # Ten portraits on one plate.
+    ids = ['protos', 'catena', 'velella', 'corona', 'charon', 'aeolid', 'oculus', 'bovid', 'ferox', 'testudo']; tiles = [cv2.imread(f'media/renders/organism-{i}.jpg') for i in ids]
+    if all(t is not None for t in tiles):
+        S = (400, 240); plate = np.vstack([np.hstack([cv2.resize(t, S, interpolation=cv2.INTER_AREA) for t in tiles[a:a + 5]]) for a in (0, 5)]); cv2.imwrite('media/renders/organisms.jpg', plate, [cv2.IMWRITE_JPEG_QUALITY, 91])

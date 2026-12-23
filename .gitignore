@@ -5,3 +5,4 @@ node_modules/
 *.local.json
 build/
 *.blend1
+__pycache__/

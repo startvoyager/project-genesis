@@ -23,7 +23,7 @@ def studio(id, mat=None, size=6.0, base=(0.012, 0.0125, 0.014)):
     return s, o
 
 def frame(o, yaw=-0.9, height=0.22, zoom=0.86, lens=70):
-    k = o['k']; d = 13.2 * k * zoom * lens / 70; c = Vector((0, 0, (o['low'] + o['size'][2] / 2) if o['id'] in ('bovid', 'ferox', 'testudo') else 0.0)); l = c + Vector((math.cos(yaw) * d, math.sin(yaw) * d, height * d))
+    k = o['k']; zoom *= 1.2 if o['id'] in ('bovid', 'testudo') else 1.08 if o['id'] == 'oculus' else 1; d = 13.2 * k * zoom * lens / 70; c = Vector((0, 0, (o['low'] + o['size'][2] / 2) if o['id'] in ('bovid', 'ferox', 'testudo') else 0.0)); l = c + Vector((math.cos(yaw) * d, math.sin(yaw) * d, height * d))
     return camera(l, c, lens, d * 0.97, 2.0)
 
 def wire_material(color, back):
@@ -63,8 +63,8 @@ if __name__ == '__main__':
         for i in [id] if id else IDS: s, o = studio(i); frame(o); render(f'{out}/organism-{i}.png', W, round(W * 0.6), S)
     if do == 'anatomy':
         for i in [id] if id else IDS:
-            s, o = studio(i, lambda: wire_material((0.95, 0.9, 0.82), (0.02, 0.021, 0.024))); decimate(o, 9000); frame(o); render(f'{out}/wire-{i}.png', W, round(W * 0.6), S // 2)
-            s, o = studio(i, glass); skeleton(o); c = frame(o, -math.pi / 2, 0.0); render(f'{out}/rig-{i}.png', W, round(W * 0.6), S // 2)
+            if '--rig' not in argv: s, o = studio(i, lambda: wire_material((0.95, 0.9, 0.82), (0.02, 0.021, 0.024))); decimate(o, 9000); frame(o); render(f'{out}/wire-{i}.png', W, round(W * 0.6), S // 2)
+            s, o = studio(i, glass); skeleton(o); c = frame(o, -math.pi / 2, 0.0, 1.06); render(f'{out}/rig-{i}.png', W, round(W * 0.6), S // 2)
     if do == 'turn':
         s, o = studio(id); s.render.use_persistent_data = True; n = opt('--frames', 72); d = f'{BUILD}/turn-{id}'; os.makedirs(d, exist_ok=True); c = frame(o)
         for k in range(n):
